@@ -10287,6 +10287,20 @@
         "url": "https://remanga.org/card/222049"
       },
       {
+        "id": 242730,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_2e396499ff0a4335.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242730"
+      },
+      {
+        "id": 242729,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_f3ef632658f54dab.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242729"
+      },
+      {
         "id": 241868,
         "title": "Мистер Сильвер",
         "cover": "https://remanga.org/media/card-item/cover_c6c0cce4aaf94400.webp",
@@ -12359,6 +12373,20 @@
         "url": "https://remanga.org/card/3178"
       },
       {
+        "id": 242728,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_98dee20416af4c92.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242728"
+      },
+      {
+        "id": 242727,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_a8c4fef46c904c49.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242727"
+      },
+      {
         "id": 241867,
         "title": "Мистер Сильвер",
         "cover": "https://remanga.org/media/card-item/cover_858cb2caec884b1b.webp",
@@ -14340,6 +14368,20 @@
         "url": "https://remanga.org/card/362"
       },
       {
+        "id": 242726,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_284948f5405a4bef.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242726"
+      },
+      {
+        "id": 242725,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_54290636698c4cbb.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242725"
+      },
+      {
         "id": 241853,
         "title": "Мистер Сильвер",
         "cover": "https://remanga.org/media/card-item/cover_7bf592d8ad744c05.webp",
@@ -16300,6 +16342,20 @@
         "url": "https://remanga.org/card/26480"
       },
       {
+        "id": 242724,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_1f437e98fd7f4f88.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/242724"
+      },
+      {
+        "id": 242723,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_1bd81d618064411d.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/242723"
+      },
+      {
         "id": 241852,
         "title": "Мистер Сильвер",
         "cover": "https://remanga.org/media/card-item/cover_62c76540a76342c7.webp",
@@ -18237,6 +18293,20 @@
         "cover": "https://remanga.org/media/card-item/cover_40066f5f.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/55088"
+      },
+      {
+        "id": 242722,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_6f0b9e70f5914d7e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242722"
+      },
+      {
+        "id": 242721,
+        "title": "Сяоцзяцзюй",
+        "cover": "https://remanga.org/media/card-item/cover_ec02fd3cb88b42f9.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242721"
       },
       {
         "id": 241833,
@@ -22547,7 +22617,7 @@
       {
         "id": 242598,
         "title": "Ласия",
-        "cover": "https://remanga.org/media/card-item/cover_160c22f288824523.webp",
+        "cover": "https://remanga.org/media/card-item/cover_2eaf34936d0f452a.webp",
         "rarity": "rank_d",
         "url": "https://remanga.org/card/242598"
       },
@@ -40587,6 +40657,13 @@
         "url": "https://remanga.org/card/201582"
       },
       {
+        "id": 242691,
+        "title": "Карина",
+        "cover": "https://remanga.org/media/card-item/cover_4e9486535fac4f23.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242691"
+      },
+      {
         "id": 239182,
         "title": "Хоукисей",
         "cover": "https://remanga.org/media/card-item/cover_99c80e40557541c5.webp",
@@ -42876,6 +42953,13 @@
         "url": "https://remanga.org/card/1104"
       },
       {
+        "id": 242690,
+        "title": "Карина",
+        "cover": "https://remanga.org/media/card-item/cover_b2ac03de9dd847b4.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242690"
+      },
+      {
         "id": 239181,
         "title": "Хоукисей",
         "cover": "https://remanga.org/media/card-item/cover_644e3ee7f0304da0.webp",
@@ -44505,6 +44589,13 @@
         "cover": "https://remanga.org/media/card-item/cover_6be1d807dc224ffe.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/3385"
+      },
+      {
+        "id": 242689,
+        "title": "Карина",
+        "cover": "https://remanga.org/media/card-item/cover_04f3d7557c6144ed.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242689"
       },
       {
         "id": 239180,
@@ -46138,6 +46229,13 @@
         "url": "https://remanga.org/card/309"
       },
       {
+        "id": 242688,
+        "title": "Карина",
+        "cover": "https://remanga.org/media/card-item/cover_f106f379fa414510.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/242688"
+      },
+      {
         "id": 239074,
         "title": "Хоукисей",
         "cover": "https://remanga.org/media/card-item/cover_5ce68cdbb9a94f3b.webp",
@@ -47648,6 +47746,13 @@
         "cover": "https://remanga.org/media/card-item/cover_e9c6c171882941d8.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/1090"
+      },
+      {
+        "id": 242687,
+        "title": "Карина",
+        "cover": "https://remanga.org/media/card-item/cover_3458b86ad5144ae9.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242687"
       },
       {
         "id": 239073,
@@ -144600,6 +144705,27 @@
     "display": "tenofmoses",
     "author_id": 3176212,
     "cards": [
+      {
+        "id": 242738,
+        "title": "Card 242738",
+        "cover": "https://remanga.org/media/card-item/cover_74895420419743b2.webp",
+        "rarity": "rank_re",
+        "url": "https://remanga.org/card/242738"
+      },
+      {
+        "id": 242737,
+        "title": "Card 242737",
+        "cover": "https://remanga.org/media/card-item/cover_3cbe8c08f938423d.webp",
+        "rarity": "rank_re",
+        "url": "https://remanga.org/card/242737"
+      },
+      {
+        "id": 242736,
+        "title": "Card 242736",
+        "cover": "https://remanga.org/media/card-item/cover_b7c83b79be934924.webp",
+        "rarity": "rank_re",
+        "url": "https://remanga.org/card/242736"
+      },
       {
         "id": 239010,
         "title": "Card 239010",
