@@ -22230,6 +22230,13 @@
     "author_id": 102335,
     "cards": [
       {
+        "id": 242621,
+        "title": "Ласия",
+        "cover": "https://remanga.org/media/card-item/cover_796d8119243d41cc.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242621"
+      },
+      {
         "id": 240808,
         "title": "Красавица Джейсон",
         "cover": "https://remanga.org/media/card-item/cover_e8f636c6035e42e7.webp",
@@ -22377,6 +22384,13 @@
         "url": "https://remanga.org/card/101396"
       },
       {
+        "id": 242617,
+        "title": "Ласия",
+        "cover": "https://remanga.org/media/card-item/cover_56d9c46eae80444e.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242617"
+      },
+      {
         "id": 240795,
         "title": "Красавица Джейсон",
         "cover": "https://remanga.org/media/card-item/cover_6bbe0d3569a44996.webp",
@@ -22522,6 +22536,20 @@
         "cover": "https://remanga.org/media/card-item/cover_ab2dec7a.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/101395"
+      },
+      {
+        "id": 242651,
+        "title": "Ангелизе Рейтер",
+        "cover": "https://remanga.org/media/card-item/cover_fc8638d4bc5e4968.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242651"
+      },
+      {
+        "id": 242598,
+        "title": "Ласия",
+        "cover": "https://remanga.org/media/card-item/cover_160c22f288824523.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242598"
       },
       {
         "id": 240752,
@@ -22886,6 +22914,13 @@
         "cover": "https://remanga.org/media/card-item/cover_ef866304352d4723.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/100358"
+      },
+      {
+        "id": 242633,
+        "title": "Ту Лили",
+        "cover": "https://remanga.org/media/card-item/cover_39f6192e82cb4e75.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242633"
       },
       {
         "id": 242280,
@@ -33533,6 +33568,13 @@
     "author_id": 141395,
     "cards": [
       {
+        "id": 242591,
+        "title": "Ёрусе",
+        "cover": "https://remanga.org/media/card-item/cover_4ddded616bfd4d22.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242591"
+      },
+      {
         "id": 242322,
         "title": "Ёрусе",
         "cover": "https://remanga.org/media/card-item/cover_b0f4efd585fe42e1.webp",
@@ -33804,6 +33846,13 @@
         "cover": "https://remanga.org/media/card-item/cover_91c18844.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/77906"
+      },
+      {
+        "id": 242589,
+        "title": "Ёрусе",
+        "cover": "https://remanga.org/media/card-item/cover_9002f300f2b944f3.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242589"
       },
       {
         "id": 242321,
@@ -34091,6 +34140,13 @@
         "cover": "https://remanga.org/media/card-item/cover_c39580c2.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/76238"
+      },
+      {
+        "id": 242588,
+        "title": "Ёрусе",
+        "cover": "https://remanga.org/media/card-item/cover_04f71b315e74405a.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242588"
       },
       {
         "id": 242320,
@@ -34399,6 +34455,13 @@
         "cover": "https://remanga.org/media/card-item/cover_dca48809.webp",
         "rarity": "rank_d",
         "url": "https://remanga.org/card/76237"
+      },
+      {
+        "id": 242587,
+        "title": "Ёрусе",
+        "cover": "https://remanga.org/media/card-item/cover_4570f6e4297f4072.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/242587"
       },
       {
         "id": 242319,
@@ -34714,6 +34777,13 @@
         "cover": "https://remanga.org/media/card-item/cover_21c89ef1.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/76236"
+      },
+      {
+        "id": 242586,
+        "title": "Ёрусе",
+        "cover": "https://remanga.org/media/card-item/cover_31a545aa07de46d0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242586"
       },
       {
         "id": 242318,
@@ -82501,7 +82571,7 @@
       {
         "id": 150479,
         "title": "Эрис",
-        "cover": "https://remanga.org/media/card-item/cover_c5b6071733b14b8e.webp",
+        "cover": "https://remanga.org/media/card-item/cover_4a94369f5e6a4582.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/150479"
       },
@@ -84205,6 +84275,20 @@
     "display": "RokYwka",
     "author_id": 1339341,
     "cards": [
+      {
+        "id": 242615,
+        "title": "Черноволосая девушка",
+        "cover": "https://remanga.org/media/card-item/cover_e3467435cc7341b7.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242615"
+      },
+      {
+        "id": 242613,
+        "title": "Черноволосая девушка",
+        "cover": "https://remanga.org/media/card-item/cover_f2f2bdfed5d2421f.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242613"
+      },
       {
         "id": 242384,
         "title": "Джису Ли",
@@ -87867,6 +87951,20 @@
         "url": "https://remanga.org/card/134526"
       },
       {
+        "id": 242612,
+        "title": "Черноволосая девушка",
+        "cover": "https://remanga.org/media/card-item/cover_54b0ff1838004c46.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242612"
+      },
+      {
+        "id": 242608,
+        "title": "Черноволосая девушка",
+        "cover": "https://remanga.org/media/card-item/cover_920a90698ad34e6e.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242608"
+      },
+      {
         "id": 242382,
         "title": "Джису Ли",
         "cover": "https://remanga.org/media/card-item/cover_3260a277b4f743b1.webp",
@@ -91477,6 +91575,20 @@
         "cover": "https://remanga.org/media/card-item/cover_d92419408046496b.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/51589"
+      },
+      {
+        "id": 242604,
+        "title": "Черноволосая девушка",
+        "cover": "https://remanga.org/media/card-item/cover_c2fec812b0b942a3.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242604"
+      },
+      {
+        "id": 242601,
+        "title": "Черноволосая девушка",
+        "cover": "https://remanga.org/media/card-item/cover_78612bb378654e19.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242601"
       },
       {
         "id": 242380,
