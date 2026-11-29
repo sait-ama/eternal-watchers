@@ -10287,6 +10287,13 @@
         "url": "https://remanga.org/card/222049"
       },
       {
+        "id": 242905,
+        "title": "Киллуа Золдик",
+        "cover": "https://remanga.org/media/card-item/cover_f6b11b82674a4381.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242905"
+      },
+      {
         "id": 242748,
         "title": "Хорнет",
         "cover": "https://remanga.org/media/card-item/cover_84bdcae676084aa2.webp",
@@ -12380,6 +12387,13 @@
         "url": "https://remanga.org/card/3178"
       },
       {
+        "id": 242904,
+        "title": "Киллуа Золдик",
+        "cover": "https://remanga.org/media/card-item/cover_30a6c18bb8b24304.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242904"
+      },
+      {
         "id": 242728,
         "title": "Сяоцзяцзюй",
         "cover": "https://remanga.org/media/card-item/cover_98dee20416af4c92.webp",
@@ -14375,6 +14389,13 @@
         "url": "https://remanga.org/card/362"
       },
       {
+        "id": 242903,
+        "title": "Киллуа Золдик",
+        "cover": "https://remanga.org/media/card-item/cover_d1e2bd7882f0443b.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242903"
+      },
+      {
         "id": 242746,
         "title": "Хорнет",
         "cover": "https://remanga.org/media/card-item/cover_b797d9979a2f40f5.webp",
@@ -16356,9 +16377,23 @@
         "url": "https://remanga.org/card/26480"
       },
       {
+        "id": 242971,
+        "title": "Кадзуха",
+        "cover": "https://remanga.org/media/card-item/cover_51f0ccb69150431f.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/242971"
+      },
+      {
+        "id": 242902,
+        "title": "Киллуа Золдик",
+        "cover": "https://remanga.org/media/card-item/cover_566a9c86980949b1.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/242902"
+      },
+      {
         "id": 242745,
         "title": "Хорнет",
-        "cover": "https://remanga.org/media/card-item/cover_d682f13844bf4302.webp",
+        "cover": "https://remanga.org/media/card-item/cover_870fc456602744c8.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/242745"
       },
@@ -18314,6 +18349,13 @@
         "cover": "https://remanga.org/media/card-item/cover_40066f5f.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/55088"
+      },
+      {
+        "id": 242970,
+        "title": "Кадзуха",
+        "cover": "https://remanga.org/media/card-item/cover_adaf1566a36e4278.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242970"
       },
       {
         "id": 242744,
@@ -34877,6 +34919,27 @@
         "url": "https://remanga.org/card/76236"
       },
       {
+        "id": 242945,
+        "title": "402",
+        "cover": "https://remanga.org/media/card-item/cover_8daec236f2cb4c85.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242945"
+      },
+      {
+        "id": 242944,
+        "title": "402",
+        "cover": "https://remanga.org/media/card-item/cover_51e8f95b7c7241af.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242944"
+      },
+      {
+        "id": 242942,
+        "title": "402",
+        "cover": "https://remanga.org/media/card-item/cover_e1e09d7a1b86440a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242942"
+      },
+      {
         "id": 242586,
         "title": "Ёрусе",
         "cover": "https://remanga.org/media/card-item/cover_31a545aa07de46d0.webp",
@@ -47774,6 +47837,55 @@
         "cover": "https://remanga.org/media/card-item/cover_e9c6c171882941d8.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/1090"
+      },
+      {
+        "id": 242871,
+        "title": "Нин Гуан",
+        "cover": "https://remanga.org/media/card-item/cover_b3df298ff3144999.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242871"
+      },
+      {
+        "id": 242870,
+        "title": "Эмбер",
+        "cover": "https://remanga.org/media/card-item/cover_29dbcdf6f9424983.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242870"
+      },
+      {
+        "id": 242847,
+        "title": "Е Лань",
+        "cover": "https://remanga.org/media/card-item/cover_3a9af7f44d7f4d8b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242847"
+      },
+      {
+        "id": 242843,
+        "title": "Камисато Аяка",
+        "cover": "https://remanga.org/media/card-item/cover_2a34c4298f9a4c8f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242843"
+      },
+      {
+        "id": 242842,
+        "title": "Бай Джу",
+        "cover": "https://remanga.org/media/card-item/cover_5575634c631f4e1f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242842"
+      },
+      {
+        "id": 242841,
+        "title": "Кли",
+        "cover": "https://remanga.org/media/card-item/cover_9a14b3680a00480d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242841"
+      },
+      {
+        "id": 242839,
+        "title": "Сахароза",
+        "cover": "https://remanga.org/media/card-item/cover_20c90c7630c346b7.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242839"
       },
       {
         "id": 242795,
@@ -84423,6 +84535,13 @@
     "author_id": 1339341,
     "cards": [
       {
+        "id": 242924,
+        "title": "Ука",
+        "cover": "https://remanga.org/media/card-item/cover_e1ca8f84fda14358.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/242924"
+      },
+      {
         "id": 242615,
         "title": "Черноволосая девушка",
         "cover": "https://remanga.org/media/card-item/cover_e3467435cc7341b7.webp",
@@ -88098,6 +88217,20 @@
         "url": "https://remanga.org/card/134526"
       },
       {
+        "id": 242926,
+        "title": "SCP-076-2",
+        "cover": "https://remanga.org/media/card-item/cover_3b7f4c7cab204eee.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242926"
+      },
+      {
+        "id": 242923,
+        "title": "Ука",
+        "cover": "https://remanga.org/media/card-item/cover_c1bf8c06dba04c70.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/242923"
+      },
+      {
         "id": 242612,
         "title": "Черноволосая девушка",
         "cover": "https://remanga.org/media/card-item/cover_54b0ff1838004c46.webp",
@@ -91722,6 +91855,13 @@
         "cover": "https://remanga.org/media/card-item/cover_d92419408046496b.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/51589"
+      },
+      {
+        "id": 242922,
+        "title": "Ука",
+        "cover": "https://remanga.org/media/card-item/cover_a0f2c8bac860440b.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/242922"
       },
       {
         "id": 242604,
@@ -95413,6 +95553,13 @@
         "url": "https://remanga.org/card/57540"
       },
       {
+        "id": 242928,
+        "title": "SCP-953",
+        "cover": "https://remanga.org/media/card-item/cover_f3110b918edc4f26.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/242928"
+      },
+      {
         "id": 242520,
         "title": "Черноволосая девушка",
         "cover": "https://remanga.org/media/card-item/cover_9603251999464571.webp",
@@ -99100,6 +99247,20 @@
         "cover": "https://remanga.org/media/card-item/cover_3e934d27049840b7.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/56452"
+      },
+      {
+        "id": 242929,
+        "title": "SCP-096",
+        "cover": "https://remanga.org/media/card-item/cover_11bdd2ed840a4092.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242929"
+      },
+      {
+        "id": 242927,
+        "title": "SCP-953",
+        "cover": "https://remanga.org/media/card-item/cover_5143064bc375406e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/242927"
       },
       {
         "id": 242517,
@@ -153009,7 +153170,7 @@
       {
         "id": 117131,
         "title": "Каламитас",
-        "cover": "https://remanga.org/media/card-item/cover_c0fbe6f053934b55.webp",
+        "cover": "https://remanga.org/media/card-item/cover_1bdbb618197845fb.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/117131"
       },
