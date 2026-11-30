@@ -1273,6 +1273,15 @@
           "weekly": 0,
           "baseline": 101131
         },
+        "marlya": {
+          "display": "MarLya",
+          "profile": "https://remanga.org/user/209369/about",
+          "avatar": "avatars/marlya.jpg",
+          "initial": 0,
+          "current": 76000,
+          "weekly": 1000,
+          "baseline": 75000
+        },
         "oblakatt": {
           "display": "OblakaT_T",
           "profile": "https://remanga.org/user/474087/about",
@@ -1281,15 +1290,6 @@
           "current": 88066,
           "weekly": 0,
           "baseline": 88066
-        },
-        "marlya": {
-          "display": "MarLya",
-          "profile": "https://remanga.org/user/209369/about",
-          "avatar": "avatars/marlya.jpg",
-          "initial": 0,
-          "current": 75000,
-          "weekly": 0,
-          "baseline": 75000
         },
         "etoromantic": {
           "display": "etoRomantic",
