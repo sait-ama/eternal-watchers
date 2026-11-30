@@ -22692,6 +22692,13 @@
         "url": "https://remanga.org/card/101395"
       },
       {
+        "id": 243329,
+        "title": "Ту Лили",
+        "cover": "https://remanga.org/media/card-item/cover_79d161fd80194e27.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243329"
+      },
+      {
         "id": 242651,
         "title": "Ангелизе Рейтер",
         "cover": "https://remanga.org/media/card-item/cover_fc8638d4bc5e4968.webp",
@@ -91953,6 +91960,20 @@
         "cover": "https://remanga.org/media/card-item/cover_d92419408046496b.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/51589"
+      },
+      {
+        "id": 243331,
+        "title": "Меченый",
+        "cover": "https://remanga.org/media/card-item/cover_c2db8e1e0ce748d8.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243331"
+      },
+      {
+        "id": 243330,
+        "title": "Меченый",
+        "cover": "https://remanga.org/media/card-item/cover_1bd35bc065f24a5c.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243330"
       },
       {
         "id": 243032,
