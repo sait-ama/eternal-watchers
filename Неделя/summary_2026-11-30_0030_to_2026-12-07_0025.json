@@ -1435,6 +1435,15 @@
           "weekly": 0,
           "baseline": 61528
         },
+        "fox94": {
+          "display": "Fox94",
+          "profile": "https://remanga.org/user/158404/about",
+          "avatar": "avatars/fox94.jpg",
+          "initial": 10750,
+          "current": 71100,
+          "weekly": 750,
+          "baseline": 70350
+        },
         "dpygчitatelei": {
           "display": "Друг_Читателей",
           "profile": "https://remanga.org/user/616372/about",
@@ -1443,15 +1452,6 @@
           "current": 70001,
           "weekly": 0,
           "baseline": 70001
-        },
-        "fox94": {
-          "display": "Fox94",
-          "profile": "https://remanga.org/user/158404/about",
-          "avatar": "avatars/fox94.jpg",
-          "initial": 10750,
-          "current": 70350,
-          "weekly": 0,
-          "baseline": 70350
         },
         "samurafs": {
           "display": "SamuraFs",
