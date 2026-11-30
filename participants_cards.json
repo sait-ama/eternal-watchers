@@ -84619,6 +84619,13 @@
     "author_id": 1339341,
     "cards": [
       {
+        "id": 243275,
+        "title": "SCP-953",
+        "cover": "https://remanga.org/media/card-item/cover_23cac9ef4246434b.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/243275"
+      },
+      {
         "id": 242924,
         "title": "Ука",
         "cover": "https://remanga.org/media/card-item/cover_e1ca8f84fda14358.webp",
@@ -88299,6 +88306,13 @@
         "cover": "https://remanga.org/media/card-item/cover_0c9862133a394179.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/134526"
+      },
+      {
+        "id": 243274,
+        "title": "SCP-953",
+        "cover": "https://remanga.org/media/card-item/cover_0505efe76dcf49c2.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243274"
       },
       {
         "id": 242926,
@@ -95642,6 +95656,27 @@
         "cover": "https://remanga.org/media/card-item/cover_50608ffa14234e28.webp",
         "rarity": "rank_d",
         "url": "https://remanga.org/card/57540"
+      },
+      {
+        "id": 243276,
+        "title": "SCP-096",
+        "cover": "https://remanga.org/media/card-item/cover_bafd112e4daa4e7c.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243276"
+      },
+      {
+        "id": 243273,
+        "title": "Меченый",
+        "cover": "https://remanga.org/media/card-item/cover_d5e8a8fbac424368.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243273"
+      },
+      {
+        "id": 243272,
+        "title": "Меченый",
+        "cover": "https://remanga.org/media/card-item/cover_2159a1ae62484e44.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243272"
       },
       {
         "id": 242928,
