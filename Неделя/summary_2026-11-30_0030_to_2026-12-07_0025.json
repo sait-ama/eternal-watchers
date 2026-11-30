@@ -1327,6 +1327,15 @@
           "weekly": 0,
           "baseline": 303297
         },
+        "kost9n": {
+          "display": "KOST9N",
+          "profile": "https://remanga.org/user/48794/about",
+          "avatar": "avatars/kost9n.jpg",
+          "initial": 11000,
+          "current": 80655,
+          "weekly": 1000,
+          "baseline": 79655
+        },
         "ewdgham021": {
           "display": "EW.DG_Ham021",
           "profile": "https://remanga.org/user/27288/about",
@@ -1353,15 +1362,6 @@
           "current": 75945,
           "weekly": 0,
           "baseline": 75945
-        },
-        "kost9n": {
-          "display": "KOST9N",
-          "profile": "https://remanga.org/user/48794/about",
-          "avatar": "avatars/kost9n.jpg",
-          "initial": 11000,
-          "current": 79655,
-          "weekly": 0,
-          "baseline": 79655
         },
         "nirol": {
           "display": "Nirol",
