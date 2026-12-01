@@ -844,16 +844,16 @@
     {
       "start_key": "2026-11-30_0030",
       "end_key": "2026-12-07_0025",
-      "baseline": 28630,
-      "min_seen": 28630,
-      "current": 28630,
+      "baseline": 0,
+      "min_seen": 0,
+      "current": 0,
       "weekly": 0,
       "period_ru": "с 30.11 по 07.12",
       "guild": "Eternal Watchers",
       "display": "Pepegaronni",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-01T13:50:07.506613+03:00"
+      "profile": "https://remanga.org/user/27168/about",
+      "avatar": "avatars/pepegaronni.jpg",
+      "ts": "2026-12-01T13:54:11.039465+03:00"
     }
   ]
 }
