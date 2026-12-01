@@ -33771,6 +33771,13 @@
     "author_id": 141395,
     "cards": [
       {
+        "id": 243583,
+        "title": "402",
+        "cover": "https://remanga.org/media/card-item/cover_c73464d65f2e41f8.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/243583"
+      },
+      {
         "id": 243471,
         "title": "402",
         "cover": "https://remanga.org/media/card-item/cover_22e368c58cdd41db.webp",
@@ -34063,6 +34070,13 @@
         "cover": "https://remanga.org/media/card-item/cover_91c18844.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/77906"
+      },
+      {
+        "id": 243582,
+        "title": "402",
+        "cover": "https://remanga.org/media/card-item/cover_98bb8aadf0834546.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243582"
       },
       {
         "id": 243470,
@@ -92102,6 +92116,20 @@
         "url": "https://remanga.org/card/51589"
       },
       {
+        "id": 243568,
+        "title": "SCP-953",
+        "cover": "https://remanga.org/media/card-item/cover_e9db547241224d27.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243568"
+      },
+      {
+        "id": 243550,
+        "title": "SCP-096",
+        "cover": "https://remanga.org/media/card-item/cover_ace49e59aafc4303.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243550"
+      },
+      {
         "id": 243420,
         "title": "SCP-2747",
         "cover": "https://remanga.org/media/card-item/cover_934e7bab669e4bc1.webp",
@@ -95826,6 +95854,20 @@
         "url": "https://remanga.org/card/57540"
       },
       {
+        "id": 243539,
+        "title": "Робо Форчун",
+        "cover": "https://remanga.org/media/card-item/cover_1ae36dd447da4d6a.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243539"
+      },
+      {
+        "id": 243523,
+        "title": "SCP-953",
+        "cover": "https://remanga.org/media/card-item/cover_1e8ba1d8798a4eba.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243523"
+      },
+      {
         "id": 243276,
         "title": "SCP-096",
         "cover": "https://remanga.org/media/card-item/cover_bafd112e4daa4e7c.webp",
@@ -99541,6 +99583,13 @@
         "cover": "https://remanga.org/media/card-item/cover_3e934d27049840b7.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/56452"
+      },
+      {
+        "id": 243538,
+        "title": "Робо Форчун",
+        "cover": "https://remanga.org/media/card-item/cover_01e27dea8e9341b6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/243538"
       },
       {
         "id": 243357,
@@ -163439,6 +163488,13 @@
     "display": "ЛохОбыкновенный",
     "author_id": 1496494,
     "cards": [
+      {
+        "id": 243558,
+        "title": "Джейн Доу",
+        "cover": "https://remanga.org/media/card-item/cover_a4d83714629143d9.webm",
+        "rarity": "rank_s",
+        "url": "https://remanga.org/card/243558"
+      },
       {
         "id": 157314,
         "title": "Марин Хошо",
