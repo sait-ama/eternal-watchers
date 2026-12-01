@@ -846,14 +846,14 @@
       "end_key": "2026-12-07_0025",
       "baseline": 118822,
       "min_seen": 118822,
-      "current": 118822,
+      "current": 48130,
       "weekly": 0,
       "period_ru": "с 30.11 по 07.12",
       "guild": "Eternal Watchers",
       "display": "EW_Taya_",
-      "profile": "https://remanga.org/user/2325061/about",
-      "avatar": "avatars/ewtaya.jpg",
-      "ts": "2026-12-01T12:29:10.925674+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-01T12:35:34.161789+03:00"
     }
   ]
 }

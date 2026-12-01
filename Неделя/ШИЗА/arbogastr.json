@@ -846,14 +846,14 @@
       "end_key": "2026-12-07_0025",
       "baseline": 9507,
       "min_seen": 9507,
-      "current": 9507,
+      "current": 4010,
       "weekly": 0,
       "period_ru": "с 30.11 по 07.12",
       "guild": "ШИЗА",
       "display": "Arbogastr",
-      "profile": "https://remanga.org/user/993371/about",
-      "avatar": "avatars/arbogastr.jpg",
-      "ts": "2026-12-01T12:29:13.419406+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-01T12:35:36.672536+03:00"
     }
   ]
 }
