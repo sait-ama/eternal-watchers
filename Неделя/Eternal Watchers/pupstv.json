@@ -846,14 +846,14 @@
       "end_key": "2026-12-07_0025",
       "baseline": 43000,
       "min_seen": 43000,
-      "current": 12000,
+      "current": 43000,
       "weekly": 0,
       "period_ru": "с 30.11 по 07.12",
       "guild": "Eternal Watchers",
       "display": "PupsTv",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-01T12:35:34.161789+03:00"
+      "profile": "https://remanga.org/user/117177/about",
+      "avatar": "avatars/pupstv.jpg",
+      "ts": "2026-12-01T12:39:10.966085+03:00"
     }
   ]
 }
