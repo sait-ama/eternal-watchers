@@ -33771,6 +33771,13 @@
     "author_id": 141395,
     "cards": [
       {
+        "id": 243471,
+        "title": "402",
+        "cover": "https://remanga.org/media/card-item/cover_22e368c58cdd41db.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/243471"
+      },
+      {
         "id": 243407,
         "title": "402",
         "cover": "https://remanga.org/media/card-item/cover_c177f07dd4d14d94.webp",
@@ -34056,6 +34063,13 @@
         "cover": "https://remanga.org/media/card-item/cover_91c18844.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/77906"
+      },
+      {
+        "id": 243470,
+        "title": "402",
+        "cover": "https://remanga.org/media/card-item/cover_575985bfe1c94e39.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243470"
       },
       {
         "id": 243395,
@@ -134434,6 +134448,3121 @@
         "cover": "https://remanga.org/media/card-item/cover_cdba1b03738646ca.webp",
         "rarity": "rank_f",
         "url": "https://remanga.org/card/210216"
+      },
+      {
+        "id": 210210,
+        "title": "Ниниан",
+        "cover": "https://remanga.org/media/card-item/cover_c2325f75239a4f67.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/210210"
+      },
+      {
+        "id": 209681,
+        "title": "Селика",
+        "cover": "https://remanga.org/media/card-item/cover_bedbda1ddd4946f6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209681"
+      },
+      {
+        "id": 209676,
+        "title": "Селика",
+        "cover": "https://remanga.org/media/card-item/cover_3167949c81744151.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209676"
+      },
+      {
+        "id": 209595,
+        "title": "Селика",
+        "cover": "https://remanga.org/media/card-item/cover_f39bda1174944009.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209595"
+      },
+      {
+        "id": 209590,
+        "title": "Леда",
+        "cover": "https://remanga.org/media/card-item/cover_095a1cbf21e14640.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209590"
+      },
+      {
+        "id": 209392,
+        "title": "Айк",
+        "cover": "https://remanga.org/media/card-item/cover_b5a8b870a09747f1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209392"
+      },
+      {
+        "id": 209187,
+        "title": "Айк",
+        "cover": "https://remanga.org/media/card-item/cover_11dd72cfbde3490e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209187"
+      },
+      {
+        "id": 209182,
+        "title": "Айк",
+        "cover": "https://remanga.org/media/card-item/cover_071609c9cf004d3f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209182"
+      },
+      {
+        "id": 209035,
+        "title": "Диаманд",
+        "cover": "https://remanga.org/media/card-item/cover_d99fa065e06b48fd.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209035"
+      },
+      {
+        "id": 209029,
+        "title": "Диаманд",
+        "cover": "https://remanga.org/media/card-item/cover_6eb4f72436a54787.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/209029"
+      },
+      {
+        "id": 208467,
+        "title": "Лукина",
+        "cover": "https://remanga.org/media/card-item/cover_e78668e058194d04.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/208467"
+      },
+      {
+        "id": 208421,
+        "title": "Лукина",
+        "cover": "https://remanga.org/media/card-item/cover_4143f6fe86b54e44.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/208421"
+      },
+      {
+        "id": 208415,
+        "title": "Лукина",
+        "cover": "https://remanga.org/media/card-item/cover_9e7306b9057b4e5e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/208415"
+      },
+      {
+        "id": 208051,
+        "title": "Хильда Гонерил",
+        "cover": "https://remanga.org/media/card-item/cover_f06d5b0458494254.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/208051"
+      },
+      {
+        "id": 208046,
+        "title": "Хильда Гонерил",
+        "cover": "https://remanga.org/media/card-item/cover_7ddcf6ee2b3c4b5e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/208046"
+      },
+      {
+        "id": 207989,
+        "title": "Хильда Гонерил",
+        "cover": "https://remanga.org/media/card-item/cover_5adac27eb7634853.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/207989"
+      },
+      {
+        "id": 207821,
+        "title": "Сильвен Жозе Готье",
+        "cover": "https://remanga.org/media/card-item/cover_aae67191aeb84aff.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/207821"
+      },
+      {
+        "id": 207728,
+        "title": "Сильвен Жозе Готье",
+        "cover": "https://remanga.org/media/card-item/cover_9533271cd2aa4a8c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/207728"
+      },
+      {
+        "id": 207723,
+        "title": "Сильвен Жозе Готье",
+        "cover": "https://remanga.org/media/card-item/cover_7e1031433b5e4e16.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/207723"
+      },
+      {
+        "id": 207133,
+        "title": "Шамир Невранд",
+        "cover": "https://remanga.org/media/card-item/cover_c145bcf82d954a14.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/207133"
+      },
+      {
+        "id": 206938,
+        "title": "Шамир Невранд",
+        "cover": "https://remanga.org/media/card-item/cover_ccb6ab078bbd47e4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206938"
+      },
+      {
+        "id": 206933,
+        "title": "Шамир Невранд",
+        "cover": "https://remanga.org/media/card-item/cover_c08f760516a94b61.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206933"
+      },
+      {
+        "id": 206453,
+        "title": "Лучио",
+        "cover": "https://remanga.org/media/card-item/cover_61aca8f7cda04480.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206453"
+      },
+      {
+        "id": 206452,
+        "title": "Лучио",
+        "cover": "https://remanga.org/media/card-item/cover_9c4d684646e24c47.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206452"
+      },
+      {
+        "id": 206426,
+        "title": "Лучио",
+        "cover": "https://remanga.org/media/card-item/cover_818c176d3469478e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206426"
+      },
+      {
+        "id": 206259,
+        "title": "Кира",
+        "cover": "https://remanga.org/media/card-item/cover_7aa5ef02f49c4c1c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206259"
+      },
+      {
+        "id": 206027,
+        "title": "Сакири",
+        "cover": "https://remanga.org/media/card-item/cover_d9723db9b2b64034.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206027"
+      },
+      {
+        "id": 206026,
+        "title": "Сакири",
+        "cover": "https://remanga.org/media/card-item/cover_3ff26ba009c3489d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206026"
+      },
+      {
+        "id": 206025,
+        "title": "Сакири",
+        "cover": "https://remanga.org/media/card-item/cover_a19650977df64558.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/206025"
+      },
+      {
+        "id": 205866,
+        "title": "Даффодил",
+        "cover": "https://remanga.org/media/card-item/cover_a2c124402d464105.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/205866"
+      },
+      {
+        "id": 205865,
+        "title": "Даффодил",
+        "cover": "https://remanga.org/media/card-item/cover_ca55130019ef40d5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/205865"
+      },
+      {
+        "id": 205864,
+        "title": "Даффодил",
+        "cover": "https://remanga.org/media/card-item/cover_87ca71d829b149e5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/205864"
+      },
+      {
+        "id": 205848,
+        "title": "Наналли",
+        "cover": "https://remanga.org/media/card-item/cover_3eb1db7543c749cc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/205848"
+      },
+      {
+        "id": 205847,
+        "title": "Байканг",
+        "cover": "https://remanga.org/media/card-item/cover_e5114e368ad14273.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/205847"
+      },
+      {
+        "id": 205841,
+        "title": "Минт",
+        "cover": "https://remanga.org/media/card-item/cover_c14876fa1a5d4fd2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/205841"
+      },
+      {
+        "id": 205830,
+        "title": "Минт",
+        "cover": "https://remanga.org/media/card-item/cover_5044bfe0f5604ca0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/205830"
+      },
+      {
+        "id": 204112,
+        "title": "Юкико Амаги",
+        "cover": "https://remanga.org/media/card-item/cover_b58f5d75fcfd4472.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/204112"
+      },
+      {
+        "id": 203851,
+        "title": "Рисэ Куджикава",
+        "cover": "https://remanga.org/media/card-item/cover_62a5ca7f2fd545cd.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/203851"
+      },
+      {
+        "id": 203561,
+        "title": "Тору Адачи",
+        "cover": "https://remanga.org/media/card-item/cover_f67b2f4040da4853.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/203561"
+      },
+      {
+        "id": 203500,
+        "title": "Тору Адачи",
+        "cover": "https://remanga.org/media/card-item/cover_952968f3ae844629.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/203500"
+      },
+      {
+        "id": 203495,
+        "title": "Тору Адачи",
+        "cover": "https://remanga.org/media/card-item/cover_70382214996b43b3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/203495"
+      },
+      {
+        "id": 203159,
+        "title": "Йоскэ Ханамура",
+        "cover": "https://remanga.org/media/card-item/cover_530ef87e720e4810.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/203159"
+      },
+      {
+        "id": 202999,
+        "title": "Йоскэ Ханамура",
+        "cover": "https://remanga.org/media/card-item/cover_173faa2817e241dc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/202999"
+      },
+      {
+        "id": 202998,
+        "title": "Йоскэ Ханамура",
+        "cover": "https://remanga.org/media/card-item/cover_fcf0b88c21f54450.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/202998"
+      },
+      {
+        "id": 202524,
+        "title": "Лавенза",
+        "cover": "https://remanga.org/media/card-item/cover_e07a61d8d1fe4fc7.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/202524"
+      },
+      {
+        "id": 202523,
+        "title": "Лавенза",
+        "cover": "https://remanga.org/media/card-item/cover_8310c41ed4824e42.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/202523"
+      },
+      {
+        "id": 202522,
+        "title": "Лавенза",
+        "cover": "https://remanga.org/media/card-item/cover_314174eb776941e2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/202522"
+      },
+      {
+        "id": 199546,
+        "title": "Кира",
+        "cover": "https://remanga.org/media/card-item/cover_1cb69753e28e4d1a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/199546"
+      },
+      {
+        "id": 199541,
+        "title": "Кира",
+        "cover": "https://remanga.org/media/card-item/cover_a342ea645c0641e6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/199541"
+      },
+      {
+        "id": 199379,
+        "title": "Клекен",
+        "cover": "https://remanga.org/media/card-item/cover_cd5188caf8c440c7.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/199379"
+      },
+      {
+        "id": 199105,
+        "title": "Клекен",
+        "cover": "https://remanga.org/media/card-item/cover_78292bcccaf94ddf.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/199105"
+      },
+      {
+        "id": 198949,
+        "title": "Бернадетта фон Барли",
+        "cover": "https://remanga.org/media/card-item/cover_230d592b8dc946d5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/198949"
+      },
+      {
+        "id": 198948,
+        "title": "Бернадетта фон Барли",
+        "cover": "https://remanga.org/media/card-item/cover_f6f8d60fc1114c57.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/198948"
+      },
+      {
+        "id": 198947,
+        "title": "Бернадетта фон Барли",
+        "cover": "https://remanga.org/media/card-item/cover_6ad607e9b2fe447b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/198947"
+      },
+      {
+        "id": 198040,
+        "title": "Рен",
+        "cover": "https://remanga.org/media/card-item/cover_cdb208c0266945cf.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/198040"
+      },
+      {
+        "id": 198039,
+        "title": "Рен",
+        "cover": "https://remanga.org/media/card-item/cover_9aa75519472b492e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/198039"
+      },
+      {
+        "id": 198038,
+        "title": "Рен",
+        "cover": "https://remanga.org/media/card-item/cover_65fd6b3ca14048b5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/198038"
+      },
+      {
+        "id": 197819,
+        "title": "Арая",
+        "cover": "https://remanga.org/media/card-item/cover_ab4e606f39434abe.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/197819"
+      },
+      {
+        "id": 197616,
+        "title": "Арая",
+        "cover": "https://remanga.org/media/card-item/cover_e3783909cb4d4c8b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/197616"
+      },
+      {
+        "id": 197615,
+        "title": "Арая",
+        "cover": "https://remanga.org/media/card-item/cover_531873e64b1f4f77.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/197615"
+      },
+      {
+        "id": 196844,
+        "title": "Риен",
+        "cover": "https://remanga.org/media/card-item/cover_530051efbdda4496.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/196844"
+      },
+      {
+        "id": 196621,
+        "title": "Шаррон",
+        "cover": "https://remanga.org/media/card-item/cover_4736b8734fdc4580.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/196621"
+      },
+      {
+        "id": 196532,
+        "title": "Эдмон Дантес",
+        "cover": "https://remanga.org/media/card-item/cover_8f768c5e0d194ebb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/196532"
+      },
+      {
+        "id": 196457,
+        "title": "Джефф",
+        "cover": "https://remanga.org/media/card-item/cover_6c44159f6905409b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/196457"
+      },
+      {
+        "id": 191331,
+        "title": "Цинь Шихуанди",
+        "cover": "https://remanga.org/media/card-item/cover_d491f675ffaa4a2e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/191331"
+      },
+      {
+        "id": 191233,
+        "title": "Цинь Шихуанди",
+        "cover": "https://remanga.org/media/card-item/cover_f99bd60c87fe4d14.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/191233"
+      },
+      {
+        "id": 191232,
+        "title": "Цинь Шихуанди",
+        "cover": "https://remanga.org/media/card-item/cover_0db57a183eb74a3b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/191232"
+      },
+      {
+        "id": 190900,
+        "title": "Риен",
+        "cover": "https://remanga.org/media/card-item/cover_0a22d02e415a49f6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/190900"
+      },
+      {
+        "id": 190786,
+        "title": "Вояджер",
+        "cover": "https://remanga.org/media/card-item/cover_a1370a82f6994e58.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/190786"
+      },
+      {
+        "id": 190785,
+        "title": "Вояджер",
+        "cover": "https://remanga.org/media/card-item/cover_d88c82a1e64b43b2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/190785"
+      },
+      {
+        "id": 190784,
+        "title": "Вояджер",
+        "cover": "https://remanga.org/media/card-item/cover_85ed8d42c9f3497b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/190784"
+      },
+      {
+        "id": 190495,
+        "title": "Риен",
+        "cover": "https://remanga.org/media/card-item/cover_dc1b39fe3f63452c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/190495"
+      },
+      {
+        "id": 190195,
+        "title": "Озимандий",
+        "cover": "https://remanga.org/media/card-item/cover_9f123f9968874fd0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/190195"
+      },
+      {
+        "id": 190193,
+        "title": "Озимандий",
+        "cover": "https://remanga.org/media/card-item/cover_540baccb76a14c75.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/190193"
+      },
+      {
+        "id": 190192,
+        "title": "Озимандий",
+        "cover": "https://remanga.org/media/card-item/cover_b0a0cf72f9154074.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/190192"
+      },
+      {
+        "id": 189786,
+        "title": "Григорий Распутин",
+        "cover": "https://remanga.org/media/card-item/cover_37b885699f434842.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/189786"
+      },
+      {
+        "id": 189785,
+        "title": "Григорий Распутин",
+        "cover": "https://remanga.org/media/card-item/cover_f155ea5bc88e4f6f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/189785"
+      },
+      {
+        "id": 189736,
+        "title": "Григорий Распутин",
+        "cover": "https://remanga.org/media/card-item/cover_94e30952c417433e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/189736"
+      },
+      {
+        "id": 189246,
+        "title": "Асия Доман",
+        "cover": "https://remanga.org/media/card-item/cover_b9f8d39b14034c14.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/189246"
+      },
+      {
+        "id": 189245,
+        "title": "Асия Доман",
+        "cover": "https://remanga.org/media/card-item/cover_8314785c69c240ef.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/189245"
+      },
+      {
+        "id": 189244,
+        "title": "Асия Доман",
+        "cover": "https://remanga.org/media/card-item/cover_9d4a756720484381.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/189244"
+      },
+      {
+        "id": 188856,
+        "title": "Харада Саносукэ",
+        "cover": "https://remanga.org/media/card-item/cover_15bcf8b0ff8b4245.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/188856"
+      },
+      {
+        "id": 188855,
+        "title": "Харада Саносукэ",
+        "cover": "https://remanga.org/media/card-item/cover_53854d9a74274183.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/188855"
+      },
+      {
+        "id": 188854,
+        "title": "Харада Саносукэ",
+        "cover": "https://remanga.org/media/card-item/cover_b1ae87c120e048bf.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/188854"
+      },
+      {
+        "id": 187589,
+        "title": "Кармен",
+        "cover": "https://remanga.org/media/card-item/cover_2f8698078e844e29.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/187589"
+      },
+      {
+        "id": 187268,
+        "title": "Бина",
+        "cover": "https://remanga.org/media/card-item/cover_fc141e2a9aaa4b6a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/187268"
+      },
+      {
+        "id": 187267,
+        "title": "Бина",
+        "cover": "https://remanga.org/media/card-item/cover_667d93f55846496c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/187267"
+      },
+      {
+        "id": 187206,
+        "title": "Кармен",
+        "cover": "https://remanga.org/media/card-item/cover_c41cde1da16c40da.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/187206"
+      },
+      {
+        "id": 187201,
+        "title": "Кармен",
+        "cover": "https://remanga.org/media/card-item/cover_97abb779c3bc42da.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/187201"
+      },
+      {
+        "id": 186870,
+        "title": "Кондо Исами",
+        "cover": "https://remanga.org/media/card-item/cover_3adced2e16e64db9.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186870"
+      },
+      {
+        "id": 186597,
+        "title": "Кондо Исами",
+        "cover": "https://remanga.org/media/card-item/cover_2ca5c56c65774ffe.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186597"
+      },
+      {
+        "id": 186596,
+        "title": "Кондо Исами",
+        "cover": "https://remanga.org/media/card-item/cover_462c38995dd14465.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186596"
+      },
+      {
+        "id": 186403,
+        "title": "Ход",
+        "cover": "https://remanga.org/media/card-item/cover_31db01624970459a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186403"
+      },
+      {
+        "id": 186361,
+        "title": "Ход",
+        "cover": "https://remanga.org/media/card-item/cover_851936c784864e69.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186361"
+      },
+      {
+        "id": 186187,
+        "title": "Каваками Гэнсай",
+        "cover": "https://remanga.org/media/card-item/cover_1e1c5770d77c42b5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186187"
+      },
+      {
+        "id": 186059,
+        "title": "Каваками Гэнсай",
+        "cover": "https://remanga.org/media/card-item/cover_0a8be7d429434edc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186059"
+      },
+      {
+        "id": 186058,
+        "title": "Каваками Гэнсай",
+        "cover": "https://remanga.org/media/card-item/cover_3804857b4c5c404c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186058"
+      },
+      {
+        "id": 185306,
+        "title": "Артурия Пендрагон",
+        "cover": "https://remanga.org/media/card-item/cover_e0c1409df9424cbf.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/185306"
+      },
+      {
+        "id": 185040,
+        "title": "Артурия Санта Альтер",
+        "cover": "https://remanga.org/media/card-item/cover_faef4189191c4e53.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/185040"
+      },
+      {
+        "id": 185039,
+        "title": "Артурия Санта Альтер",
+        "cover": "https://remanga.org/media/card-item/cover_8553fde6e9704849.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/185039"
+      },
+      {
+        "id": 185038,
+        "title": "Артурия Санта Альтер",
+        "cover": "https://remanga.org/media/card-item/cover_e1a4481a532846ea.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/185038"
+      },
+      {
+        "id": 184686,
+        "title": "Сяо",
+        "cover": "https://remanga.org/media/card-item/cover_e5f25619b8604aab.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/184686"
+      },
+      {
+        "id": 183035,
+        "title": "Ханасака но Окина",
+        "cover": "https://remanga.org/media/card-item/cover_d78f45117b6444b5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/183035"
+      },
+      {
+        "id": 182885,
+        "title": "Ханасака но Окина",
+        "cover": "https://remanga.org/media/card-item/cover_5b9319e405ab4bc6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/182885"
+      },
+      {
+        "id": 182880,
+        "title": "Ханасака но Окина",
+        "cover": "https://remanga.org/media/card-item/cover_42c180ceeea1492b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/182880"
+      },
+      {
+        "id": 174889,
+        "title": "Кирицугу Эмия",
+        "cover": "https://remanga.org/media/card-item/cover_a31a6c1e30c349a6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/174889"
+      },
+      {
+        "id": 174767,
+        "title": "Брюм",
+        "cover": "https://remanga.org/media/card-item/cover_3ae4816fa6e8461b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/174767"
+      },
+      {
+        "id": 173540,
+        "title": "Анжелика",
+        "cover": "https://remanga.org/media/card-item/cover_576a7092afe0475f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/173540"
+      },
+      {
+        "id": 171190,
+        "title": "День святого Валентина",
+        "cover": "https://remanga.org/media/card-item/cover_106aff0c0c734fd3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/171190"
+      },
+      {
+        "id": 171189,
+        "title": "День святого Валентина",
+        "cover": "https://remanga.org/media/card-item/cover_349af3cdd9bc446c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/171189"
+      },
+      {
+        "id": 171188,
+        "title": "День святого Валентина",
+        "cover": "https://remanga.org/media/card-item/cover_e0c8b58137cd4101.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/171188"
+      },
+      {
+        "id": 171187,
+        "title": "День святого Валентина",
+        "cover": "https://remanga.org/media/card-item/cover_b659a936dd2e456f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/171187"
+      },
+      {
+        "id": 171184,
+        "title": "День святого Валентина",
+        "cover": "https://remanga.org/media/card-item/cover_9bcaa0290c084447.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/171184"
+      },
+      {
+        "id": 164732,
+        "title": "Джеймс Мориарти",
+        "cover": "https://remanga.org/media/card-item/cover_6da213b64d5f4e10.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/164732"
+      },
+      {
+        "id": 164731,
+        "title": "Джеймс Мориарти",
+        "cover": "https://remanga.org/media/card-item/cover_335b6a8cee844d42.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/164731"
+      },
+      {
+        "id": 163956,
+        "title": "Лян Юэ",
+        "cover": "https://remanga.org/media/card-item/cover_2b2850ecca444d05.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/163956"
+      },
+      {
+        "id": 162182,
+        "title": "Лян Юэ",
+        "cover": "https://remanga.org/media/card-item/cover_8f479c64d5ce40ea.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/162182"
+      },
+      {
+        "id": 162181,
+        "title": "Лян Юэ",
+        "cover": "https://remanga.org/media/card-item/cover_bbd44c91b28f4967.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/162181"
+      },
+      {
+        "id": 154588,
+        "title": "Флаттерпейдж",
+        "cover": "https://remanga.org/media/card-item/cover_6227325cf4474aa4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/154588"
+      },
+      {
+        "id": 153498,
+        "title": "Новый Год",
+        "cover": "https://remanga.org/media/card-item/cover_38e35ea73e734757.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/153498"
+      },
+      {
+        "id": 153331,
+        "title": "Новый Год",
+        "cover": "https://remanga.org/media/card-item/cover_4c69968f802741db.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/153331"
+      },
+      {
+        "id": 153328,
+        "title": "Новый Год",
+        "cover": "https://remanga.org/media/card-item/cover_94f8969992044abb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/153328"
+      },
+      {
+        "id": 153318,
+        "title": "Новый Год",
+        "cover": "https://remanga.org/media/card-item/cover_52deb2de0f014776.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/153318"
+      },
+      {
+        "id": 153308,
+        "title": "Новый Год",
+        "cover": "https://remanga.org/media/card-item/cover_a13ea30d13e245ac.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/153308"
+      },
+      {
+        "id": 153307,
+        "title": "Новый Год",
+        "cover": "https://remanga.org/media/card-item/cover_8da3cda45d1544e1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/153307"
+      },
+      {
+        "id": 152195,
+        "title": "Зена",
+        "cover": "https://remanga.org/media/card-item/cover_dd06bc1fdad445c1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/152195"
+      },
+      {
+        "id": 152194,
+        "title": "Зена",
+        "cover": "https://remanga.org/media/card-item/cover_00a678f7153e4fa7.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/152194"
+      },
+      {
+        "id": 151255,
+        "title": "Даллок",
+        "cover": "https://remanga.org/media/card-item/cover_b44ca9c4fe5047cc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/151255"
+      },
+      {
+        "id": 150782,
+        "title": "Рубуска",
+        "cover": "https://remanga.org/media/card-item/cover_8f0ffb7d334541fc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/150782"
+      },
+      {
+        "id": 150536,
+        "title": "Анжелика",
+        "cover": "https://remanga.org/media/card-item/cover_d86163bef38a49cb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/150536"
+      },
+      {
+        "id": 150531,
+        "title": "Тенма",
+        "cover": "https://remanga.org/media/card-item/cover_e6b94ba4a13a47e2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/150531"
+      },
+      {
+        "id": 149933,
+        "title": "Роланд",
+        "cover": "https://remanga.org/media/card-item/cover_7760d6af18214f73.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/149933"
+      },
+      {
+        "id": 149931,
+        "title": "Роланд",
+        "cover": "https://remanga.org/media/card-item/cover_b4a3e9f1697a4c49.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/149931"
+      },
+      {
+        "id": 149226,
+        "title": "Ян Висмок",
+        "cover": "https://remanga.org/media/card-item/cover_91478da75e7f4f7a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/149226"
+      },
+      {
+        "id": 149225,
+        "title": "Ян Висмок",
+        "cover": "https://remanga.org/media/card-item/cover_6090f7fd4f484ba8.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/149225"
+      },
+      {
+        "id": 141632,
+        "title": "Сакума Рицу",
+        "cover": "https://remanga.org/media/card-item/cover_d9d6431def194079.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/141632"
+      },
+      {
+        "id": 141631,
+        "title": "Сакума Рицу",
+        "cover": "https://remanga.org/media/card-item/cover_757adadd9d3744c1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/141631"
+      },
+      {
+        "id": 141093,
+        "title": "Нито Надзуна",
+        "cover": "https://remanga.org/media/card-item/cover_b1b67b5a203c4ed2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/141093"
+      },
+      {
+        "id": 140638,
+        "title": "Ибара Саэгуса",
+        "cover": "https://remanga.org/media/card-item/cover_bcd6dbbc57a54d32.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/140638"
+      },
+      {
+        "id": 140637,
+        "title": "Ибара Саэгуса",
+        "cover": "https://remanga.org/media/card-item/cover_43cd668350614e42.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/140637"
+      },
+      {
+        "id": 140483,
+        "title": "Субару Акэхоси",
+        "cover": "https://remanga.org/media/card-item/cover_d8bb6c4055734c8f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/140483"
+      },
+      {
+        "id": 140481,
+        "title": "Субару Акэхоси",
+        "cover": "https://remanga.org/media/card-item/cover_4c9de4670ace47fe.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/140481"
+      },
+      {
+        "id": 139709,
+        "title": "Амаги Риннэ",
+        "cover": "https://remanga.org/media/card-item/cover_6a0d9b6fd8714c70.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/139709"
+      },
+      {
+        "id": 139707,
+        "title": "Амаги Риннэ",
+        "cover": "https://remanga.org/media/card-item/cover_c3bdaab2e341466b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/139707"
+      },
+      {
+        "id": 139527,
+        "title": "Амаги Риннэ",
+        "cover": "https://remanga.org/media/card-item/cover_0749bcda88f6477f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/139527"
+      },
+      {
+        "id": 139519,
+        "title": "Каору Хакадзэ",
+        "cover": "https://remanga.org/media/card-item/cover_d9d41a274f17453a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/139519"
+      },
+      {
+        "id": 138830,
+        "title": "Каору Хакадзэ",
+        "cover": "https://remanga.org/media/card-item/cover_cb78521102da45d6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/138830"
+      },
+      {
+        "id": 138824,
+        "title": "Каору Хакадзэ",
+        "cover": "https://remanga.org/media/card-item/cover_2b04c34f0d574f3f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/138824"
+      },
+      {
+        "id": 138278,
+        "title": "Сацуки",
+        "cover": "https://remanga.org/media/card-item/cover_de0563d0443f4f9b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/138278"
+      },
+      {
+        "id": 138245,
+        "title": "Сацуки",
+        "cover": "https://remanga.org/media/card-item/cover_af051959e3ce4ac6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/138245"
+      },
+      {
+        "id": 137824,
+        "title": "Молдир",
+        "cover": "https://remanga.org/media/card-item/cover_99935b444bbb495d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/137824"
+      },
+      {
+        "id": 137482,
+        "title": "Ан-Ан Ли",
+        "cover": "https://remanga.org/media/card-item/cover_0ca1c564dc284d86.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/137482"
+      },
+      {
+        "id": 137449,
+        "title": "Ан-Ан Ли",
+        "cover": "https://remanga.org/media/card-item/cover_83c3c89a518c45b6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/137449"
+      },
+      {
+        "id": 137338,
+        "title": "Ан-Ан Ли",
+        "cover": "https://remanga.org/media/card-item/cover_7469b2f418774dbe.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/137338"
+      },
+      {
+        "id": 137226,
+        "title": "Рёма Сакамото",
+        "cover": "https://remanga.org/media/card-item/cover_3e8e16918de942f4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/137226"
+      },
+      {
+        "id": 137015,
+        "title": "Рёма Сакамото",
+        "cover": "https://remanga.org/media/card-item/cover_4c70c29c7de34920.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/137015"
+      },
+      {
+        "id": 136875,
+        "title": "Сэйка Идзити",
+        "cover": "https://remanga.org/media/card-item/cover_419c8da1776747b3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/136875"
+      },
+      {
+        "id": 136280,
+        "title": "Лиля",
+        "cover": "https://remanga.org/media/card-item/cover_a40d1eb4e2ce4011.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/136280"
+      },
+      {
+        "id": 135995,
+        "title": "Лиля",
+        "cover": "https://remanga.org/media/card-item/cover_10d84da1cb614274.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/135995"
+      },
+      {
+        "id": 135989,
+        "title": "Лиля",
+        "cover": "https://remanga.org/media/card-item/cover_0648eb65503747d3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/135989"
+      },
+      {
+        "id": 135592,
+        "title": "Рыцарь",
+        "cover": "https://remanga.org/media/card-item/cover_f05fcfa22bef4f0a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/135592"
+      },
+      {
+        "id": 135450,
+        "title": "Некрологист",
+        "cover": "https://remanga.org/media/card-item/cover_c6882027d5294bd6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/135450"
+      },
+      {
+        "id": 134840,
+        "title": "Сентинел",
+        "cover": "https://remanga.org/media/card-item/cover_aef6e522491d4503.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/134840"
+      },
+      {
+        "id": 134835,
+        "title": "Сентинел",
+        "cover": "https://remanga.org/media/card-item/cover_3bc8fa619563481b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/134835"
+      },
+      {
+        "id": 134537,
+        "title": "Реколета",
+        "cover": "https://remanga.org/media/card-item/cover_642bb3c878b544b4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/134537"
+      },
+      {
+        "id": 134532,
+        "title": "Реколета",
+        "cover": "https://remanga.org/media/card-item/cover_6be784426be5424c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/134532"
+      },
+      {
+        "id": 134057,
+        "title": "Клод фон Риган",
+        "cover": "https://remanga.org/media/card-item/cover_dea629e6991944a4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/134057"
+      },
+      {
+        "id": 134052,
+        "title": "Клод фон Риган",
+        "cover": "https://remanga.org/media/card-item/cover_a2757bbf5e9248fd.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/134052"
+      },
+      {
+        "id": 133550,
+        "title": "Феликс Фралдариус",
+        "cover": "https://remanga.org/media/card-item/cover_a441d351e9624b4d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/133550"
+      },
+      {
+        "id": 133549,
+        "title": "Феликс Фралдариус",
+        "cover": "https://remanga.org/media/card-item/cover_b2b31a9fe5944153.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/133549"
+      },
+      {
+        "id": 133200,
+        "title": "Авксивий",
+        "cover": "https://remanga.org/media/card-item/cover_3101ffd039ab46ff.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/133200"
+      },
+      {
+        "id": 133199,
+        "title": "Авксивий",
+        "cover": "https://remanga.org/media/card-item/cover_ae444db5ce254e8f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/133199"
+      },
+      {
+        "id": 132875,
+        "title": "Уиллоу",
+        "cover": "https://remanga.org/media/card-item/cover_fdcc85d12abe4852.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/132875"
+      },
+      {
+        "id": 132378,
+        "title": "Уиллоу",
+        "cover": "https://remanga.org/media/card-item/cover_22f82e3be96e413f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/132378"
+      },
+      {
+        "id": 132030,
+        "title": "Хиссабет",
+        "cover": "https://remanga.org/media/card-item/cover_78f2ee34.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/132030"
+      },
+      {
+        "id": 131749,
+        "title": "Хиссабет",
+        "cover": "https://remanga.org/media/card-item/cover_715bb616.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/131749"
+      },
+      {
+        "id": 131541,
+        "title": "Сэйка Идзити",
+        "cover": "https://remanga.org/media/card-item/cover_c2961571.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/131541"
+      },
+      {
+        "id": 130865,
+        "title": "Дмитрий Бладуд",
+        "cover": "https://remanga.org/media/card-item/cover_cf89cbc9.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/130865"
+      },
+      {
+        "id": 130639,
+        "title": "Цзылу",
+        "cover": "https://remanga.org/media/card-item/cover_3d064f59.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/130639"
+      },
+      {
+        "id": 130398,
+        "title": "Дмитрий Бладуд",
+        "cover": "https://remanga.org/media/card-item/cover_66d5221f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/130398"
+      },
+      {
+        "id": 130286,
+        "title": "Дмитрий Бладуд",
+        "cover": "https://remanga.org/media/card-item/cover_93731f00.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/130286"
+      },
+      {
+        "id": 129992,
+        "title": "Линь Дайюй",
+        "cover": "https://remanga.org/media/card-item/cover_38bbd889.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/129992"
+      },
+      {
+        "id": 129829,
+        "title": "Линь Дайюй",
+        "cover": "https://remanga.org/media/card-item/cover_40f90689.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/129829"
+      },
+      {
+        "id": 129552,
+        "title": "Альфонс",
+        "cover": "https://remanga.org/media/card-item/cover_e01ca456.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/129552"
+      },
+      {
+        "id": 129273,
+        "title": "Цзя Хуань",
+        "cover": "https://remanga.org/media/card-item/cover_f953ea63.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/129273"
+      },
+      {
+        "id": 129088,
+        "title": "Цзылу",
+        "cover": "https://remanga.org/media/card-item/cover_916ab4a0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/129088"
+      },
+      {
+        "id": 128888,
+        "title": "Субару Ава",
+        "cover": "https://remanga.org/media/card-item/cover_b5f8c2be.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/128888"
+      },
+      {
+        "id": 128578,
+        "title": "Субару Ава",
+        "cover": "https://remanga.org/media/card-item/cover_ad162ca8.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/128578"
+      },
+      {
+        "id": 128175,
+        "title": "Момока Кавараги",
+        "cover": "https://remanga.org/media/card-item/cover_0dfa2296.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/128175"
+      },
+      {
+        "id": 127812,
+        "title": "Гуаньси",
+        "cover": "https://remanga.org/media/card-item/cover_1f968b881ff940de.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/127812"
+      },
+      {
+        "id": 127674,
+        "title": "Момока Кавараги",
+        "cover": "https://remanga.org/media/card-item/cover_c1f8df39.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/127674"
+      },
+      {
+        "id": 127266,
+        "title": "Рупа",
+        "cover": "https://remanga.org/media/card-item/cover_b4d4e86f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/127266"
+      },
+      {
+        "id": 126837,
+        "title": "Рупа",
+        "cover": "https://remanga.org/media/card-item/cover_d98e5fca.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/126837"
+      },
+      {
+        "id": 126529,
+        "title": "Вечная",
+        "cover": "https://remanga.org/media/card-item/cover_2a081efe.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/126529"
+      },
+      {
+        "id": 126504,
+        "title": "Вечная",
+        "cover": "https://remanga.org/media/card-item/cover_8b466671.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/126504"
+      },
+      {
+        "id": 125763,
+        "title": "Павия",
+        "cover": "https://remanga.org/media/card-item/cover_34f99e5d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/125763"
+      },
+      {
+        "id": 125632,
+        "title": "Павия",
+        "cover": "https://remanga.org/media/card-item/cover_df018203.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/125632"
+      },
+      {
+        "id": 125393,
+        "title": "Регулус",
+        "cover": "https://remanga.org/media/card-item/cover_d4d27fea.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/125393"
+      },
+      {
+        "id": 125085,
+        "title": "Регулус",
+        "cover": "https://remanga.org/media/card-item/cover_3e04d030.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/125085"
+      },
+      {
+        "id": 124878,
+        "title": "Енисей",
+        "cover": "https://remanga.org/media/card-item/cover_dd5e29cc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/124878"
+      },
+      {
+        "id": 124528,
+        "title": "Регулус",
+        "cover": "https://remanga.org/media/card-item/cover_927cad59.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/124528"
+      },
+      {
+        "id": 124517,
+        "title": "Енисей",
+        "cover": "https://remanga.org/media/card-item/cover_d095aa4c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/124517"
+      },
+      {
+        "id": 124262,
+        "title": "Енисей",
+        "cover": "https://remanga.org/media/card-item/cover_d05d7bde.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/124262"
+      },
+      {
+        "id": 123929,
+        "title": "APPLe",
+        "cover": "https://remanga.org/media/card-item/cover_bf8cdcd942df4813.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/123929"
+      },
+      {
+        "id": 123619,
+        "title": "APPLe",
+        "cover": "https://remanga.org/media/card-item/cover_a7fab8b1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/123619"
+      },
+      {
+        "id": 123466,
+        "title": "Кромер",
+        "cover": "https://remanga.org/media/card-item/cover_3283789f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/123466"
+      },
+      {
+        "id": 123379,
+        "title": "APPLe",
+        "cover": "https://remanga.org/media/card-item/cover_8c8d179c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/123379"
+      },
+      {
+        "id": 123032,
+        "title": "Данте Алигьери",
+        "cover": "https://remanga.org/media/card-item/cover_522fb8a19c1c45f5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/123032"
+      },
+      {
+        "id": 122946,
+        "title": "Данте Алигьери",
+        "cover": "https://remanga.org/media/card-item/cover_e51388b329f647fc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/122946"
+      },
+      {
+        "id": 122669,
+        "title": "Константин XI",
+        "cover": "https://remanga.org/media/card-item/cover_4a85c71836344dea.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/122669"
+      },
+      {
+        "id": 122338,
+        "title": "Данте Алигьери",
+        "cover": "https://remanga.org/media/card-item/cover_8179ba22a24c4402.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/122338"
+      },
+      {
+        "id": 121806,
+        "title": "Константин XI",
+        "cover": "https://remanga.org/media/card-item/cover_8389f11ffdf4459f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/121806"
+      },
+      {
+        "id": 121804,
+        "title": "Константин XI",
+        "cover": "https://remanga.org/media/card-item/cover_8fafe74ec9d94ddb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/121804"
+      },
+      {
+        "id": 121352,
+        "title": "Тайгун Ван",
+        "cover": "https://remanga.org/media/card-item/cover_32fc61498fbc4eae.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/121352"
+      },
+      {
+        "id": 120771,
+        "title": "Тайгун Ван",
+        "cover": "https://remanga.org/media/card-item/cover_712e3d7a1b8e492f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/120771"
+      },
+      {
+        "id": 120404,
+        "title": "Нагао Кагэтора",
+        "cover": "https://remanga.org/media/card-item/cover_791bd0d62f964afe.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/120404"
+      },
+      {
+        "id": 120161,
+        "title": "Тайгун Ван",
+        "cover": "https://remanga.org/media/card-item/cover_1b0b94c83c8041e4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/120161"
+      },
+      {
+        "id": 119816,
+        "title": "Нагао Кагэтора",
+        "cover": "https://remanga.org/media/card-item/cover_91794016154e4104.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/119816"
+      },
+      {
+        "id": 119276,
+        "title": "Нагао Кагэтора",
+        "cover": "https://remanga.org/media/card-item/cover_cf9bea17ceed4ec0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/119276"
+      },
+      {
+        "id": 118943,
+        "title": "Сетанта",
+        "cover": "https://remanga.org/media/card-item/cover_9f8c3711e93e4bf9.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/118943"
+      },
+      {
+        "id": 118183,
+        "title": "Сетанта",
+        "cover": "https://remanga.org/media/card-item/cover_ae35b64079e745c1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/118183"
+      },
+      {
+        "id": 117876,
+        "title": "Сетанта",
+        "cover": "https://remanga.org/media/card-item/cover_e100d3412d9749cf.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/117876"
+      },
+      {
+        "id": 117361,
+        "title": "Медуза Сэйбер",
+        "cover": "https://remanga.org/media/card-item/cover_e8f5929a94c2483b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/117361"
+      },
+      {
+        "id": 116909,
+        "title": "Хьюберт",
+        "cover": "https://remanga.org/media/card-item/cover_c58edcd0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/116909"
+      },
+      {
+        "id": 116904,
+        "title": "Медуза Сэйбер",
+        "cover": "https://remanga.org/media/card-item/cover_8399ec55023146db.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/116904"
+      },
+      {
+        "id": 116450,
+        "title": "Медуза Сэйбер",
+        "cover": "https://remanga.org/media/card-item/cover_4ec2cef4e5a84a1b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/116450"
+      },
+      {
+        "id": 116043,
+        "title": "Хьюберт",
+        "cover": "https://remanga.org/media/card-item/cover_3fb93a9b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/116043"
+      },
+      {
+        "id": 116038,
+        "title": "Уэсуги Кэнсин",
+        "cover": "https://remanga.org/media/card-item/cover_361826647dcb4dd5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/116038"
+      },
+      {
+        "id": 115331,
+        "title": "Уэсуги Кэнсин",
+        "cover": "https://remanga.org/media/card-item/cover_8a52e1b7dbf24b9f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/115331"
+      },
+      {
+        "id": 114967,
+        "title": "Донбэк",
+        "cover": "https://remanga.org/media/card-item/cover_9836d57399424450.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/114967"
+      },
+      {
+        "id": 114962,
+        "title": "Уэсуги Кэнсин",
+        "cover": "https://remanga.org/media/card-item/cover_f0b44d02267f4118.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/114962"
+      },
+      {
+        "id": 114089,
+        "title": "Донбэк",
+        "cover": "https://remanga.org/media/card-item/cover_7c601419.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/114089"
+      },
+      {
+        "id": 114087,
+        "title": "Донбэк",
+        "cover": "https://remanga.org/media/card-item/cover_58ae03b3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/114087"
+      },
+      {
+        "id": 114027,
+        "title": "Джун",
+        "cover": "https://remanga.org/media/card-item/cover_f3c6187c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/114027"
+      },
+      {
+        "id": 113181,
+        "title": "Джун",
+        "cover": "https://remanga.org/media/card-item/cover_793cfc25.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/113181"
+      },
+      {
+        "id": 113173,
+        "title": "Сми",
+        "cover": "https://remanga.org/media/card-item/cover_59cf6e9e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/113173"
+      },
+      {
+        "id": 112446,
+        "title": "Сюэ Пан",
+        "cover": "https://remanga.org/media/card-item/cover_ff0d0cce.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/112446"
+      },
+      {
+        "id": 111776,
+        "title": "Цзылу",
+        "cover": "https://remanga.org/media/card-item/cover_592102d3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/111776"
+      },
+      {
+        "id": 111771,
+        "title": "Сми",
+        "cover": "https://remanga.org/media/card-item/cover_985b8ed6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/111771"
+      },
+      {
+        "id": 110902,
+        "title": "Демиан",
+        "cover": "https://remanga.org/media/card-item/cover_a3c60104.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/110902"
+      },
+      {
+        "id": 110897,
+        "title": "Лэй Хэн",
+        "cover": "https://remanga.org/media/card-item/cover_a6f77097a0944104.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/110897"
+      },
+      {
+        "id": 109919,
+        "title": "Бари",
+        "cover": "https://remanga.org/media/card-item/cover_60191a821ae04b9a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109919"
+      },
+      {
+        "id": 109918,
+        "title": "Бари",
+        "cover": "https://remanga.org/media/card-item/cover_0a9e659e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109918"
+      },
+      {
+        "id": 109809,
+        "title": "Дон Кихот",
+        "cover": "https://remanga.org/media/card-item/cover_7d195eb2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109809"
+      },
+      {
+        "id": 109735,
+        "title": "Цзя Хуань",
+        "cover": "https://remanga.org/media/card-item/cover_803f6a16.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109735"
+      },
+      {
+        "id": 109647,
+        "title": "Цзя Хуань",
+        "cover": "https://remanga.org/media/card-item/cover_5f124b64.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109647"
+      },
+      {
+        "id": 109626,
+        "title": "Лэй Хэн",
+        "cover": "https://remanga.org/media/card-item/cover_c1d99638e7ba4679.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109626"
+      },
+      {
+        "id": 109550,
+        "title": "Самджо",
+        "cover": "https://remanga.org/media/card-item/cover_ceeea10c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109550"
+      },
+      {
+        "id": 109457,
+        "title": "Самджо",
+        "cover": "https://remanga.org/media/card-item/cover_405c0723.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109457"
+      },
+      {
+        "id": 109450,
+        "title": "Самджо",
+        "cover": "https://remanga.org/media/card-item/cover_8fa419f9.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109450"
+      },
+      {
+        "id": 109328,
+        "title": "Соня",
+        "cover": "https://remanga.org/media/card-item/cover_63e2c6f6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109328"
+      },
+      {
+        "id": 109242,
+        "title": "Кубо",
+        "cover": "https://remanga.org/media/card-item/cover_3b410583.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109242"
+      },
+      {
+        "id": 109177,
+        "title": "Эш",
+        "cover": "https://remanga.org/media/card-item/cover_4779672d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/109177"
+      },
+      {
+        "id": 108829,
+        "title": "Сауд",
+        "cover": "https://remanga.org/media/card-item/cover_c7e793481cfb4cfb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/108829"
+      },
+      {
+        "id": 108828,
+        "title": "Эффи",
+        "cover": "https://remanga.org/media/card-item/cover_9a40d4f462e942cc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/108828"
+      },
+      {
+        "id": 108597,
+        "title": "Сауд",
+        "cover": "https://remanga.org/media/card-item/cover_79da192f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/108597"
+      },
+      {
+        "id": 107991,
+        "title": "Соня",
+        "cover": "https://remanga.org/media/card-item/cover_21dc9e6e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/107991"
+      },
+      {
+        "id": 107160,
+        "title": "Цзя Цю",
+        "cover": "https://remanga.org/media/card-item/cover_ab54393d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/107160"
+      },
+      {
+        "id": 107125,
+        "title": "Цзя Цю",
+        "cover": "https://remanga.org/media/card-item/cover_861bb04c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/107125"
+      },
+      {
+        "id": 107063,
+        "title": "Валькирия",
+        "cover": "https://remanga.org/media/card-item/cover_5020175a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/107063"
+      },
+      {
+        "id": 106737,
+        "title": "Валькирия",
+        "cover": "https://remanga.org/media/card-item/cover_6285affe.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/106737"
+      },
+      {
+        "id": 106405,
+        "title": "Валькирия",
+        "cover": "https://remanga.org/media/card-item/cover_e369a245d8674647.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/106405"
+      },
+      {
+        "id": 106053,
+        "title": "Фьюз",
+        "cover": "https://remanga.org/media/card-item/cover_70990817.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/106053"
+      },
+      {
+        "id": 105838,
+        "title": "Фьюз",
+        "cover": "https://remanga.org/media/card-item/cover_2de7eeb7.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/105838"
+      },
+      {
+        "id": 105553,
+        "title": "Риза Хоукай",
+        "cover": "https://remanga.org/media/card-item/cover_05847feb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/105553"
+      },
+      {
+        "id": 105143,
+        "title": "Риза Хоукай",
+        "cover": "https://remanga.org/media/card-item/cover_72f474a2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/105143"
+      },
+      {
+        "id": 104924,
+        "title": "Алеф",
+        "cover": "https://remanga.org/media/card-item/cover_4168f33c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/104924"
+      },
+      {
+        "id": 104634,
+        "title": "Алеф",
+        "cover": "https://remanga.org/media/card-item/cover_a100e453.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/104634"
+      },
+      {
+        "id": 104109,
+        "title": "Алеф",
+        "cover": "https://remanga.org/media/card-item/cover_bd9531c3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/104109"
+      },
+      {
+        "id": 103886,
+        "title": "Маркус",
+        "cover": "https://remanga.org/media/card-item/cover_a481faf4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/103886"
+      },
+      {
+        "id": 103847,
+        "title": "Маркус",
+        "cover": "https://remanga.org/media/card-item/cover_b0206e59.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/103847"
+      },
+      {
+        "id": 103221,
+        "title": "Маркус",
+        "cover": "https://remanga.org/media/card-item/cover_f92e8714.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/103221"
+      },
+      {
+        "id": 103089,
+        "title": "Мелания",
+        "cover": "https://remanga.org/media/card-item/cover_5b39d313.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/103089"
+      },
+      {
+        "id": 103032,
+        "title": "Мелания",
+        "cover": "https://remanga.org/media/card-item/cover_ed7d3d93.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/103032"
+      },
+      {
+        "id": 102647,
+        "title": "Мелания",
+        "cover": "https://remanga.org/media/card-item/cover_008b776d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/102647"
+      },
+      {
+        "id": 102268,
+        "title": "Виндсонг",
+        "cover": "https://remanga.org/media/card-item/cover_8fd95005.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/102268"
+      },
+      {
+        "id": 102250,
+        "title": "Виндсонг",
+        "cover": "https://remanga.org/media/card-item/cover_50a450c0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/102250"
+      },
+      {
+        "id": 101640,
+        "title": "Виндсонг",
+        "cover": "https://remanga.org/media/card-item/cover_300c0943.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/101640"
+      },
+      {
+        "id": 101598,
+        "title": "Меркурия",
+        "cover": "https://remanga.org/media/card-item/cover_4e1965ca.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/101598"
+      },
+      {
+        "id": 101560,
+        "title": "Меркурия",
+        "cover": "https://remanga.org/media/card-item/cover_274624fe.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/101560"
+      },
+      {
+        "id": 101176,
+        "title": "Меркурия",
+        "cover": "https://remanga.org/media/card-item/cover_7ef71fcb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/101176"
+      },
+      {
+        "id": 100988,
+        "title": "Альфонс",
+        "cover": "https://remanga.org/media/card-item/cover_43bc1203.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/100988"
+      },
+      {
+        "id": 100808,
+        "title": "Альфонс",
+        "cover": "https://remanga.org/media/card-item/cover_70e0f18e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/100808"
+      },
+      {
+        "id": 100191,
+        "title": "Герман",
+        "cover": "https://remanga.org/media/card-item/cover_66d09130.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/100191"
+      },
+      {
+        "id": 99982,
+        "title": "Кэтрин",
+        "cover": "https://remanga.org/media/card-item/cover_81cb20f8.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/99982"
+      },
+      {
+        "id": 99973,
+        "title": "Сяо",
+        "cover": "https://remanga.org/media/card-item/cover_c9351253a9bd4f21.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/99973"
+      },
+      {
+        "id": 99214,
+        "title": "Сяо",
+        "cover": "https://remanga.org/media/card-item/cover_45cdad7ca7064d9f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/99214"
+      },
+      {
+        "id": 98543,
+        "title": "Цзя Сичунь",
+        "cover": "https://remanga.org/media/card-item/cover_8d89b7d8f57d49fa.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/98543"
+      },
+      {
+        "id": 98264,
+        "title": "Кэтрин",
+        "cover": "https://remanga.org/media/card-item/cover_bf0745d1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/98264"
+      },
+      {
+        "id": 97647,
+        "title": "Кэтрин",
+        "cover": "https://remanga.org/media/card-item/cover_b999c092.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/97647"
+      },
+      {
+        "id": 97221,
+        "title": "Цзя Сичунь",
+        "cover": "https://remanga.org/media/card-item/cover_33bcb07520524975.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/97221"
+      },
+      {
+        "id": 96872,
+        "title": "Цзя Сичунь",
+        "cover": "https://remanga.org/media/card-item/cover_d49d53be3dbb4c90.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/96872"
+      },
+      {
+        "id": 96623,
+        "title": "Аргалия",
+        "cover": "https://remanga.org/media/card-item/cover_bf69ebc19a96458f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/96623"
+      },
+      {
+        "id": 96379,
+        "title": "Аргалия",
+        "cover": "https://remanga.org/media/card-item/cover_2eb208050464469b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/96379"
+      },
+      {
+        "id": 96014,
+        "title": "Малхут",
+        "cover": "https://remanga.org/media/card-item/cover_3c8fc9a343ab4048.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/96014"
+      },
+      {
+        "id": 95928,
+        "title": "Аргалия",
+        "cover": "https://remanga.org/media/card-item/cover_fd279403285046be.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/95928"
+      },
+      {
+        "id": 95466,
+        "title": "Данте",
+        "cover": "https://remanga.org/media/card-item/cover_03d0da996aa2464f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/95466"
+      },
+      {
+        "id": 95365,
+        "title": "Грегор",
+        "cover": "https://remanga.org/media/card-item/cover_dbc1b161.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/95365"
+      },
+      {
+        "id": 95263,
+        "title": "Грегор",
+        "cover": "https://remanga.org/media/card-item/cover_3337389105ec4ae5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/95263"
+      },
+      {
+        "id": 94433,
+        "title": "Юри",
+        "cover": "https://remanga.org/media/card-item/cover_0b867b7d806e45e6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/94433"
+      },
+      {
+        "id": 93734,
+        "title": "Юри",
+        "cover": "https://remanga.org/media/card-item/cover_52522ef5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/93734"
+      },
+      {
+        "id": 93488,
+        "title": "Юри",
+        "cover": "https://remanga.org/media/card-item/cover_6eea4597.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/93488"
+      },
+      {
+        "id": 93286,
+        "title": "Отис",
+        "cover": "https://remanga.org/media/card-item/cover_83b1350e8cfa4359.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/93286"
+      },
+      {
+        "id": 93033,
+        "title": "Хун Лу",
+        "cover": "https://remanga.org/media/card-item/cover_ce0f3e15.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/93033"
+      },
+      {
+        "id": 92641,
+        "title": "Отис",
+        "cover": "https://remanga.org/media/card-item/cover_83b579c4a4f74c52.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/92641"
+      },
+      {
+        "id": 92626,
+        "title": "Отис",
+        "cover": "https://remanga.org/media/card-item/cover_bd23720b1ac1484f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/92626"
+      },
+      {
+        "id": 90956,
+        "title": "Измаил",
+        "cover": "https://remanga.org/media/card-item/cover_d653f512.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/90956"
+      },
+      {
+        "id": 90763,
+        "title": "Измаил",
+        "cover": "https://remanga.org/media/card-item/cover_f7ff7536bc9e47ee.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/90763"
+      },
+      {
+        "id": 90638,
+        "title": "Измаил",
+        "cover": "https://remanga.org/media/card-item/cover_d01c7533.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/90638"
+      },
+      {
+        "id": 90210,
+        "title": "Фауст",
+        "cover": "https://remanga.org/media/card-item/cover_25baed34c7e94e99.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/90210"
+      },
+      {
+        "id": 89958,
+        "title": "Фауст",
+        "cover": "https://remanga.org/media/card-item/cover_f3d80674.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/89958"
+      },
+      {
+        "id": 89871,
+        "title": "Фауст",
+        "cover": "https://remanga.org/media/card-item/cover_9fd7faadfe1e4a7f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/89871"
+      },
+      {
+        "id": 89032,
+        "title": "Родион",
+        "cover": "https://remanga.org/media/card-item/cover_8a7eea21.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/89032"
+      },
+      {
+        "id": 88767,
+        "title": "Родион",
+        "cover": "https://remanga.org/media/card-item/cover_56c105fc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/88767"
+      },
+      {
+        "id": 88120,
+        "title": "Родион",
+        "cover": "https://remanga.org/media/card-item/cover_ff1868c0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/88120"
+      },
+      {
+        "id": 87773,
+        "title": "Ли Сан",
+        "cover": "https://remanga.org/media/card-item/cover_78078719.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/87773"
+      },
+      {
+        "id": 86860,
+        "title": "Ли Сан",
+        "cover": "https://remanga.org/media/card-item/cover_000eae66df474227.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/86860"
+      },
+      {
+        "id": 86855,
+        "title": "Ли Сан",
+        "cover": "https://remanga.org/media/card-item/cover_363e7605.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/86855"
+      },
+      {
+        "id": 85780,
+        "title": "Йесод",
+        "cover": "https://remanga.org/media/card-item/cover_dbc60698.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/85780"
+      },
+      {
+        "id": 85779,
+        "title": "Йесод",
+        "cover": "https://remanga.org/media/card-item/cover_4a895200.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/85779"
+      },
+      {
+        "id": 85149,
+        "title": "Йесод",
+        "cover": "https://remanga.org/media/card-item/cover_19d892cc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/85149"
+      },
+      {
+        "id": 85144,
+        "title": "Дон Кихот",
+        "cover": "https://remanga.org/media/card-item/cover_48a78e2f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/85144"
+      },
+      {
+        "id": 84478,
+        "title": "Гебура",
+        "cover": "https://remanga.org/media/card-item/cover_1f6173db34c140a9.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/84478"
+      },
+      {
+        "id": 84477,
+        "title": "Гебура",
+        "cover": "https://remanga.org/media/card-item/cover_16af961ae23841de.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/84477"
+      },
+      {
+        "id": 84476,
+        "title": "Гебура",
+        "cover": "https://remanga.org/media/card-item/cover_fb75540d44224cce.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/84476"
+      },
+      {
+        "id": 84286,
+        "title": "Нацумэ Такаси",
+        "cover": "https://remanga.org/media/card-item/cover_146ef2a90a5d4e03.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/84286"
+      },
+      {
+        "id": 83263,
+        "title": "Дон Кихот",
+        "cover": "https://remanga.org/media/card-item/cover_8a7fa828827b4bce.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/83263"
+      },
+      {
+        "id": 83194,
+        "title": "Дон Кихот",
+        "cover": "https://remanga.org/media/card-item/cover_4feed9d5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/83194"
+      },
+      {
+        "id": 82634,
+        "title": "Хесед",
+        "cover": "https://remanga.org/media/card-item/cover_9876778e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/82634"
+      },
+      {
+        "id": 81820,
+        "title": "Хесед",
+        "cover": "https://remanga.org/media/card-item/cover_adc6f3d4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/81820"
+      },
+      {
+        "id": 81819,
+        "title": "Хесед",
+        "cover": "https://remanga.org/media/card-item/cover_ad5ca7a3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/81819"
+      },
+      {
+        "id": 81205,
+        "title": "Иори",
+        "cover": "https://remanga.org/media/card-item/cover_531f0dd7.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/81205"
+      },
+      {
+        "id": 80828,
+        "title": "Нецах",
+        "cover": "https://remanga.org/media/card-item/cover_c968b0f3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/80828"
+      },
+      {
+        "id": 80529,
+        "title": "Нецах",
+        "cover": "https://remanga.org/media/card-item/cover_11768fde.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/80529"
+      },
+      {
+        "id": 80292,
+        "title": "Бина",
+        "cover": "https://remanga.org/media/card-item/cover_b57d30fb47ff4b5c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/80292"
+      },
+      {
+        "id": 79787,
+        "title": "Нецах",
+        "cover": "https://remanga.org/media/card-item/cover_75e5f5f6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/79787"
+      },
+      {
+        "id": 79636,
+        "title": "O-01-73",
+        "cover": "https://remanga.org/media/card-item/cover_3c10fa43.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/79636"
+      },
+      {
+        "id": 79158,
+        "title": "Йору",
+        "cover": "https://remanga.org/media/card-item/cover_62d32a5d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/79158"
+      },
+      {
+        "id": 78709,
+        "title": "Йоми",
+        "cover": "https://remanga.org/media/card-item/cover_e6202d00.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/78709"
+      },
+      {
+        "id": 78348,
+        "title": "O-01-73",
+        "cover": "https://remanga.org/media/card-item/cover_b4593bb8.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/78348"
+      },
+      {
+        "id": 77829,
+        "title": "Рёсю",
+        "cover": "https://remanga.org/media/card-item/cover_9fabbbcb0dea4dbf.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/77829"
+      },
+      {
+        "id": 77826,
+        "title": "Рёсю",
+        "cover": "https://remanga.org/media/card-item/cover_ce90feaf6ea84c28.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/77826"
+      },
+      {
+        "id": 76825,
+        "title": "Кирицугу Эмия",
+        "cover": "https://remanga.org/media/card-item/cover_418540398f3346ed.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/76825"
+      },
+      {
+        "id": 76556,
+        "title": "Кирицугу Эмия",
+        "cover": "https://remanga.org/media/card-item/cover_1b054c9309774599.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/76556"
+      },
+      {
+        "id": 75992,
+        "title": "Хайнэ",
+        "cover": "https://remanga.org/media/card-item/cover_748a7c6d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/75992"
+      },
+      {
+        "id": 75562,
+        "title": "Zas M21",
+        "cover": "https://remanga.org/media/card-item/cover_b7d1bc32.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/75562"
+      },
+      {
+        "id": 74949,
+        "title": "Zas M21",
+        "cover": "https://remanga.org/media/card-item/cover_19571ba9.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/74949"
+      },
+      {
+        "id": 74687,
+        "title": "Элеонора Тристан",
+        "cover": "https://remanga.org/media/card-item/cover_c728d63b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/74687"
+      },
+      {
+        "id": 74115,
+        "title": "Дауд Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_943d17f6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/74115"
+      },
+      {
+        "id": 73954,
+        "title": "Аталанта Свансонг",
+        "cover": "https://remanga.org/media/card-item/cover_a48ff525.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/73954"
+      },
+      {
+        "id": 73456,
+        "title": "Юриа Грейхончер",
+        "cover": "https://remanga.org/media/card-item/cover_cc42f378.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/73456"
+      },
+      {
+        "id": 73358,
+        "title": "Элия Криксанакс",
+        "cover": "https://remanga.org/media/card-item/cover_5ddcb448.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/73358"
+      },
+      {
+        "id": 72757,
+        "title": "Иори",
+        "cover": "https://remanga.org/media/card-item/cover_c6e52294.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/72757"
+      },
+      {
+        "id": 71017,
+        "title": "Хайнэ",
+        "cover": "https://remanga.org/media/card-item/cover_a6eeabc8.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/71017"
+      },
+      {
+        "id": 71011,
+        "title": "Шинпей Адзиро",
+        "cover": "https://remanga.org/media/card-item/cover_219a48cb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/71011"
+      },
+      {
+        "id": 70336,
+        "title": "Вергилий",
+        "cover": "https://remanga.org/media/card-item/cover_7129002779af4da3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/70336"
+      },
+      {
+        "id": 70330,
+        "title": "Вергилий",
+        "cover": "https://remanga.org/media/card-item/cover_cf0fdf29.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/70330"
+      },
+      {
+        "id": 68632,
+        "title": "Юн Сыль",
+        "cover": "https://remanga.org/media/card-item/cover_2ced2ab3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/68632"
+      },
+      {
+        "id": 68630,
+        "title": "Сэ Бёк",
+        "cover": "https://remanga.org/media/card-item/cover_25c98c1f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/68630"
+      },
+      {
+        "id": 68014,
+        "title": "Вергилий",
+        "cover": "https://remanga.org/media/card-item/cover_ecc29aae.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/68014"
+      },
+      {
+        "id": 67464,
+        "title": "Юн Сыль",
+        "cover": "https://remanga.org/media/card-item/cover_f4174243d82745ae.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/67464"
+      },
+      {
+        "id": 67446,
+        "title": "Сэ Бёк",
+        "cover": "https://remanga.org/media/card-item/cover_ef22aba2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/67446"
+      },
+      {
+        "id": 67353,
+        "title": "Сэ Бёк",
+        "cover": "https://remanga.org/media/card-item/cover_daedba37.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/67353"
+      },
+      {
+        "id": 67350,
+        "title": "Юн Сыль",
+        "cover": "https://remanga.org/media/card-item/cover_a4e9c048.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/67350"
+      },
+      {
+        "id": 65723,
+        "title": "Лука Винтервальд",
+        "cover": "https://remanga.org/media/card-item/cover_3bbbeccb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/65723"
+      },
+      {
+        "id": 64994,
+        "title": "Лука Винтервальд",
+        "cover": "https://remanga.org/media/card-item/cover_e364bd3b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/64994"
+      },
+      {
+        "id": 64993,
+        "title": "Лука Винтервальд",
+        "cover": "https://remanga.org/media/card-item/cover_c99edf03.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/64993"
+      },
+      {
+        "id": 64597,
+        "title": "Рюдигер Винтервальд",
+        "cover": "https://remanga.org/media/card-item/cover_e1e1d717.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/64597"
+      },
+      {
+        "id": 64596,
+        "title": "Рюдигер Винтервальд",
+        "cover": "https://remanga.org/media/card-item/cover_7a09ee92.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/64596"
+      },
+      {
+        "id": 64595,
+        "title": "Рюдигер Винтервальд",
+        "cover": "https://remanga.org/media/card-item/cover_4c2a18345d2447c7.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/64595"
+      },
+      {
+        "id": 64223,
+        "title": "Ниджика Идзити",
+        "cover": "https://remanga.org/media/card-item/cover_4ac4cad2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/64223"
+      },
+      {
+        "id": 63438,
+        "title": "Шан Фэн",
+        "cover": "https://remanga.org/media/card-item/cover_d1a6d78d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/63438"
+      },
+      {
+        "id": 63169,
+        "title": "Юдит Майбаум",
+        "cover": "https://remanga.org/media/card-item/cover_86ec15d3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/63169"
+      },
+      {
+        "id": 63168,
+        "title": "Юдит Майбаум",
+        "cover": "https://remanga.org/media/card-item/cover_b77572f2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/63168"
+      },
+      {
+        "id": 63167,
+        "title": "Юдит Майбаум",
+        "cover": "https://remanga.org/media/card-item/cover_6afcd472.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/63167"
+      },
+      {
+        "id": 62356,
+        "title": "Икуё Кита",
+        "cover": "https://remanga.org/media/card-item/cover_c2af8d97.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/62356"
+      },
+      {
+        "id": 62355,
+        "title": "Икуё Кита",
+        "cover": "https://remanga.org/media/card-item/cover_c46d9967.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/62355"
+      },
+      {
+        "id": 62353,
+        "title": "Икуё Кита",
+        "cover": "https://remanga.org/media/card-item/cover_8d0c425d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/62353"
+      },
+      {
+        "id": 62332,
+        "title": "Ней Кейджи",
+        "cover": "https://remanga.org/media/card-item/cover_574cb0b2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/62332"
+      },
+      {
+        "id": 61756,
+        "title": "Сасаки",
+        "cover": "https://remanga.org/media/card-item/cover_8f311ac2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/61756"
+      },
+      {
+        "id": 61753,
+        "title": "Алма",
+        "cover": "https://remanga.org/media/card-item/cover_a11d44ec.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/61753"
+      },
+      {
+        "id": 61567,
+        "title": "Элия Криксанакс",
+        "cover": "https://remanga.org/media/card-item/cover_1bac96cc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/61567"
+      },
+      {
+        "id": 61023,
+        "title": "Алма",
+        "cover": "https://remanga.org/media/card-item/cover_06689c75.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/61023"
+      },
+      {
+        "id": 60704,
+        "title": "Элеонора Тристан",
+        "cover": "https://remanga.org/media/card-item/cover_d334c7fb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/60704"
+      },
+      {
+        "id": 59868,
+        "title": "Мелина",
+        "cover": "https://remanga.org/media/card-item/cover_0883e75c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/59868"
+      },
+      {
+        "id": 59781,
+        "title": "Нань Хао",
+        "cover": "https://remanga.org/media/card-item/cover_38faf992.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/59781"
+      },
+      {
+        "id": 58852,
+        "title": "Худорг",
+        "cover": "https://remanga.org/media/card-item/cover_3745924d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58852"
+      },
+      {
+        "id": 58851,
+        "title": "Нань Хао",
+        "cover": "https://remanga.org/media/card-item/cover_8747164f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58851"
+      },
+      {
+        "id": 58849,
+        "title": "Худорг",
+        "cover": "https://remanga.org/media/card-item/cover_1fcdb42d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58849"
+      },
+      {
+        "id": 58848,
+        "title": "Шан Фэн",
+        "cover": "https://remanga.org/media/card-item/cover_44a825ce.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58848"
+      },
+      {
+        "id": 58608,
+        "title": "Председатель",
+        "cover": "https://remanga.org/media/card-item/cover_e86d3194.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58608"
+      },
+      {
+        "id": 58607,
+        "title": "Цзи",
+        "cover": "https://remanga.org/media/card-item/cover_25e914bb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58607"
+      },
+      {
+        "id": 58606,
+        "title": "Хуэй",
+        "cover": "https://remanga.org/media/card-item/cover_d0af9dbb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58606"
+      },
+      {
+        "id": 58605,
+        "title": "Сюэ",
+        "cover": "https://remanga.org/media/card-item/cover_cf8baa4a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58605"
+      },
+      {
+        "id": 58273,
+        "title": "Председатель",
+        "cover": "https://remanga.org/media/card-item/cover_77e938c0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58273"
+      },
+      {
+        "id": 58060,
+        "title": "Элия Криксанакс",
+        "cover": "https://remanga.org/media/card-item/cover_e3ebfc40.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/58060"
+      },
+      {
+        "id": 57736,
+        "title": "Шан Фэн",
+        "cover": "https://remanga.org/media/card-item/cover_73a53240.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/57736"
+      },
+      {
+        "id": 57569,
+        "title": "Худорг",
+        "cover": "https://remanga.org/media/card-item/cover_d05de953.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/57569"
+      },
+      {
+        "id": 57497,
+        "title": "Ней Кейджи",
+        "cover": "https://remanga.org/media/card-item/cover_25b44d04.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/57497"
+      },
+      {
+        "id": 57448,
+        "title": "Элеонора Тристан",
+        "cover": "https://remanga.org/media/card-item/cover_baf2486f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/57448"
+      },
+      {
+        "id": 57062,
+        "title": "Председатель",
+        "cover": "https://remanga.org/media/card-item/cover_b65c41fa.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/57062"
+      },
+      {
+        "id": 57058,
+        "title": "Нань Хао",
+        "cover": "https://remanga.org/media/card-item/cover_00606a4f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/57058"
+      },
+      {
+        "id": 57014,
+        "title": "Дядя Лу Синь",
+        "cover": "https://remanga.org/media/card-item/cover_0aeb4f4b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/57014"
+      },
+      {
+        "id": 56702,
+        "title": "Тао",
+        "cover": "https://remanga.org/media/card-item/cover_b47c5b76.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/56702"
+      },
+      {
+        "id": 56416,
+        "title": "Лин Шуа",
+        "cover": "https://remanga.org/media/card-item/cover_d8a79d4e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/56416"
+      },
+      {
+        "id": 54823,
+        "title": "Сасаки",
+        "cover": "https://remanga.org/media/card-item/cover_65b2016ef76d4242.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/54823"
+      },
+      {
+        "id": 54738,
+        "title": "Обата",
+        "cover": "https://remanga.org/media/card-item/cover_dc0710e4e91c466d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/54738"
+      },
+      {
+        "id": 54736,
+        "title": "Гото",
+        "cover": "https://remanga.org/media/card-item/cover_43fe93942e964115.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/54736"
+      },
+      {
+        "id": 52163,
+        "title": "Мисака Микото",
+        "cover": "https://remanga.org/media/card-item/cover_d98e1d78.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/52163"
+      },
+      {
+        "id": 44613,
+        "title": "Ямада",
+        "cover": "https://remanga.org/media/card-item/cover_e1245907de0f4aef.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/44613"
+      },
+      {
+        "id": 44356,
+        "title": "Сасаки",
+        "cover": "https://remanga.org/media/card-item/cover_a0ffa493343b4ce1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/44356"
+      },
+      {
+        "id": 43029,
+        "title": "Итэр",
+        "cover": "https://remanga.org/media/card-item/cover_94bf2a5d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/43029"
+      },
+      {
+        "id": 42344,
+        "title": "Круш Карстен",
+        "cover": "https://remanga.org/media/card-item/cover_195d336a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/42344"
+      },
+      {
+        "id": 37892,
+        "title": "Нана Осаки",
+        "cover": "https://remanga.org/media/card-item/cover_2269d02cf8184424.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/37892"
+      },
+      {
+        "id": 37623,
+        "title": "Донкихот Росинант",
+        "cover": "https://remanga.org/media/card-item/cover_acb9f4e23cd442e7.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/37623"
+      },
+      {
+        "id": 36131,
+        "title": "Уолтер Кум Дорнез",
+        "cover": "https://remanga.org/media/card-item/cover_0002badef8274f54.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/36131"
+      },
+      {
+        "id": 36125,
+        "title": "Уолтер Кум Дорнез",
+        "cover": "https://remanga.org/media/card-item/cover_bbff2f0d125a497e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/36125"
+      },
+      {
+        "id": 36102,
+        "title": "Реви",
+        "cover": "https://remanga.org/media/card-item/cover_f0e136b406a64741.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/36102"
+      },
+      {
+        "id": 35921,
+        "title": "Уолтер Кум Дорнез",
+        "cover": "https://remanga.org/media/card-item/cover_424f06c3780544eb.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/35921"
+      },
+      {
+        "id": 29100,
+        "title": "Такина Иноуэ",
+        "cover": "https://remanga.org/media/card-item/cover_b059d9ed.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/29100"
+      },
+      {
+        "id": 29099,
+        "title": "Такина Иноуэ",
+        "cover": "https://remanga.org/media/card-item/cover_c6ce49a5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/29099"
+      },
+      {
+        "id": 29098,
+        "title": "Такина Иноуэ",
+        "cover": "https://remanga.org/media/card-item/cover_88a9e980.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/29098"
+      },
+      {
+        "id": 29077,
+        "title": "Чисато Нисикиги",
+        "cover": "https://remanga.org/media/card-item/cover_78cca5ed.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/29077"
+      },
+      {
+        "id": 29076,
+        "title": "Чисато Нисикиги",
+        "cover": "https://remanga.org/media/card-item/cover_52b3556b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/29076"
+      },
+      {
+        "id": 29075,
+        "title": "Чисато Нисикиги",
+        "cover": "https://remanga.org/media/card-item/cover_2a8684a0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/29075"
+      },
+      {
+        "id": 25139,
+        "title": "Хитори Гото",
+        "cover": "https://remanga.org/media/card-item/cover_825b9e90ac6e4fa3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/25139"
+      },
+      {
+        "id": 25138,
+        "title": "Хитори Гото",
+        "cover": "https://remanga.org/media/card-item/cover_5085aead.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/25138"
+      },
+      {
+        "id": 22914,
+        "title": "Эдвард Элрик",
+        "cover": "https://remanga.org/media/card-item/cover_680d7037.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/22914"
+      },
+      {
+        "id": 22913,
+        "title": "Эдвард Элрик",
+        "cover": "https://remanga.org/media/card-item/cover_cc67309b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/22913"
+      },
+      {
+        "id": 22891,
+        "title": "Эдвард Элрик",
+        "cover": "https://remanga.org/media/card-item/cover_a66b5512.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/22891"
+      },
+      {
+        "id": 19671,
+        "title": "Онидзука Эйкити",
+        "cover": "https://remanga.org/media/card-item/cover_796cfec6d5614db0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/19671"
+      },
+      {
+        "id": 17123,
+        "title": "Резе",
+        "cover": "https://remanga.org/media/card-item/cover_f1113c91.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/17123"
+      },
+      {
+        "id": 17122,
+        "title": "Резе",
+        "cover": "https://remanga.org/media/card-item/cover_b6c3c43f6ba04dc5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/17122"
+      },
+      {
+        "id": 16919,
+        "title": "Киётака Аянокоджи",
+        "cover": "https://remanga.org/media/card-item/cover_6602208e.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/16919"
+      },
+      {
+        "id": 16314,
+        "title": "Резе",
+        "cover": "https://remanga.org/media/card-item/cover_d7a6d5f5.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/16314"
+      },
+      {
+        "id": 16084,
+        "title": "Гинко",
+        "cover": "https://remanga.org/media/card-item/cover_518e42b2fcdd4ee8.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/16084"
+      },
+      {
+        "id": 15892,
+        "title": "Гуаньси",
+        "cover": "https://remanga.org/media/card-item/cover_6413492a59504e29.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/15892"
+      },
+      {
+        "id": 14506,
+        "title": "Канеширо Такеда",
+        "cover": "https://remanga.org/media/card-item/cover_6b977360.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/14506"
+      },
+      {
+        "id": 13368,
+        "title": "Йона",
+        "cover": "https://remanga.org/media/card-item/cover_49e19f1ccc5340e3.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/13368"
+      },
+      {
+        "id": 13367,
+        "title": "Йона",
+        "cover": "https://remanga.org/media/card-item/cover_a5be7142961b4512.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/13367"
+      },
+      {
+        "id": 13366,
+        "title": "Йона",
+        "cover": "https://remanga.org/media/card-item/cover_c6d2c2c96c65445b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/13366"
+      },
+      {
+        "id": 13006,
+        "title": "Ноа Остин",
+        "cover": "https://remanga.org/media/card-item/cover_7bfc67d0.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/13006"
+      },
+      {
+        "id": 3309,
+        "title": "Юрий Леклерк",
+        "cover": "https://remanga.org/media/card-item/cover_85de012618694f43.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/3309"
+      },
+      {
+        "id": 1494,
+        "title": "Дзюнпэй Есино",
+        "cover": "https://remanga.org/media/card-item/cover_620aae68.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/1494"
+      },
+      {
+        "id": 155,
+        "title": "Юрий Леклерк",
+        "cover": "https://remanga.org/media/card-item/cover_4f6ab34e0ee94883.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/155"
       }
     ]
   },
@@ -137647,6 +140776,1413 @@
         "cover": "https://remanga.org/media/card-item/cover_683b9f2df8b04d9e.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/169140"
+      },
+      {
+        "id": 164415,
+        "title": "Грейс Мирцеа Луслек",
+        "cover": "https://remanga.org/media/card-item/cover_f8175a1550e2412f.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/164415"
+      },
+      {
+        "id": 164325,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_0a01d4a1daf04764.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/164325"
+      },
+      {
+        "id": 164323,
+        "title": "Кун Марко Асенсио",
+        "cover": "https://remanga.org/media/card-item/cover_54ee2cc3458d42ea.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/164323"
+      },
+      {
+        "id": 163667,
+        "title": "Грейс Мирцеа Луслек",
+        "cover": "https://remanga.org/media/card-item/cover_2bc77f0f4cc44e24.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/163667"
+      },
+      {
+        "id": 163330,
+        "title": "Чхон Мён",
+        "cover": "https://remanga.org/media/card-item/cover_a9bdb562b1984a4f.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/163330"
+      },
+      {
+        "id": 163199,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_acc30b2a1dec42e7.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/163199"
+      },
+      {
+        "id": 160484,
+        "title": "Тодзи Зенин",
+        "cover": "https://remanga.org/media/card-item/cover_b2ec34b1b2084ed6.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/160484"
+      },
+      {
+        "id": 160035,
+        "title": "Кун Эдван",
+        "cover": "https://remanga.org/media/card-item/cover_d616d68fbaf74ac0.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/160035"
+      },
+      {
+        "id": 159295,
+        "title": "Энрю",
+        "cover": "https://remanga.org/media/card-item/cover_972579325b4e4235.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/159295"
+      },
+      {
+        "id": 157328,
+        "title": "Мана Уолкер",
+        "cover": "https://remanga.org/media/card-item/cover_8a202903d80041f9.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/157328"
+      },
+      {
+        "id": 157327,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_36284e699cb84beb.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/157327"
+      },
+      {
+        "id": 156615,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_e43c8bf85cca484e.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/156615"
+      },
+      {
+        "id": 155422,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_bf154a82df8248ce.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/155422"
+      },
+      {
+        "id": 154983,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_fed239ab11a14696.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/154983"
+      },
+      {
+        "id": 154406,
+        "title": "Роад Камелот",
+        "cover": "https://remanga.org/media/card-item/cover_7b0c9adaf90d483a.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/154406"
+      },
+      {
+        "id": 153992,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_13de3164ed87421b.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/153992"
+      },
+      {
+        "id": 153464,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_9a8c073ea8614f66.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/153464"
+      },
+      {
+        "id": 194115,
+        "title": "Хакари Киндзи",
+        "cover": "https://remanga.org/media/card-item/cover_fff83c09c3344c13.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/194115"
+      },
+      {
+        "id": 186972,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_c354c25d06274ef1.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/186972"
+      },
+      {
+        "id": 186629,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_57524356215e4075.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/186629"
+      },
+      {
+        "id": 184838,
+        "title": "Тэтте Суэхиро",
+        "cover": "https://remanga.org/media/card-item/cover_95440f3e3ceb41ce.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/184838"
+      },
+      {
+        "id": 184531,
+        "title": "Дзёно Сайгику",
+        "cover": "https://remanga.org/media/card-item/cover_058b7d5f0808479d.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/184531"
+      },
+      {
+        "id": 183989,
+        "title": "Дзёно Сайгику",
+        "cover": "https://remanga.org/media/card-item/cover_498d415c16824ed7.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/183989"
+      },
+      {
+        "id": 183730,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_1056cc31f9664c6c.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/183730"
+      },
+      {
+        "id": 183729,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_b9fb78984d8c4710.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/183729"
+      },
+      {
+        "id": 183293,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_8116b04f1f5c4d37.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/183293"
+      },
+      {
+        "id": 183292,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_d0fe9d6042cf4664.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/183292"
+      },
+      {
+        "id": 182890,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_8af70ae0fd4849ce.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/182890"
+      },
+      {
+        "id": 182728,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_03656b74e3e54ded.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/182728"
+      },
+      {
+        "id": 182096,
+        "title": "Огай Мори",
+        "cover": "https://remanga.org/media/card-item/cover_bd23192d483e4aa8.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/182096"
+      },
+      {
+        "id": 182044,
+        "title": "Огай Мори",
+        "cover": "https://remanga.org/media/card-item/cover_a78567a10f4f4c2e.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/182044"
+      },
+      {
+        "id": 181664,
+        "title": "Сакуноске Ода",
+        "cover": "https://remanga.org/media/card-item/cover_7d967a4e496148b0.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/181664"
+      },
+      {
+        "id": 181212,
+        "title": "Сакуноске Ода",
+        "cover": "https://remanga.org/media/card-item/cover_bc3e276730514551.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/181212"
+      },
+      {
+        "id": 180497,
+        "title": "Стинг Эвклиф",
+        "cover": "https://remanga.org/media/card-item/cover_15fb144ca9ab4d14.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/180497"
+      },
+      {
+        "id": 178579,
+        "title": "Роуг Чени",
+        "cover": "https://remanga.org/media/card-item/cover_70acc8ab38824164.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/178579"
+      },
+      {
+        "id": 178436,
+        "title": "Каллабан",
+        "cover": "https://remanga.org/media/card-item/cover_dc64521352ae45fe.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/178436"
+      },
+      {
+        "id": 178434,
+        "title": "Гарам Захард",
+        "cover": "https://remanga.org/media/card-item/cover_919c02b5b7124301.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/178434"
+      },
+      {
+        "id": 178433,
+        "title": "Гарам Захард",
+        "cover": "https://remanga.org/media/card-item/cover_76c847e797754ea7.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/178433"
+      },
+      {
+        "id": 177221,
+        "title": "Вайзли",
+        "cover": "https://remanga.org/media/card-item/cover_5356245e71b8473a.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/177221"
+      },
+      {
+        "id": 176986,
+        "title": "Дюма",
+        "cover": "https://remanga.org/media/card-item/cover_4948c5dd6f0148ab.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/176986"
+      },
+      {
+        "id": 176542,
+        "title": "По Бидоу Тиара",
+        "cover": "https://remanga.org/media/card-item/cover_e27aaeff1e194616.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/176542"
+      },
+      {
+        "id": 175529,
+        "title": "Энрю",
+        "cover": "https://remanga.org/media/card-item/cover_92bb83af51cc42dd.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/175529"
+      },
+      {
+        "id": 174950,
+        "title": "Ви",
+        "cover": "https://remanga.org/media/card-item/cover_af2f45c1404f4b49.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/174950"
+      },
+      {
+        "id": 172171,
+        "title": "Ран",
+        "cover": "https://remanga.org/media/card-item/cover_d24841d400754d28.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/172171"
+      },
+      {
+        "id": 170096,
+        "title": "Арье Иньета",
+        "cover": "https://remanga.org/media/card-item/cover_dbd1ae76b7e74f63.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/170096"
+      },
+      {
+        "id": 168904,
+        "title": "Аста",
+        "cover": "https://remanga.org/media/card-item/cover_7d27f8d51c9340ce.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/168904"
+      },
+      {
+        "id": 164124,
+        "title": "Кун Марко Асенсио",
+        "cover": "https://remanga.org/media/card-item/cover_1995eeef9b3a4fc8.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/164124"
+      },
+      {
+        "id": 164119,
+        "title": "Грейс Мирцеа Луслек",
+        "cover": "https://remanga.org/media/card-item/cover_11f34438c78f4388.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/164119"
+      },
+      {
+        "id": 163975,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_021ade2ee8e341ae.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/163975"
+      },
+      {
+        "id": 163198,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_4f506ad9ed6740bb.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/163198"
+      },
+      {
+        "id": 162566,
+        "title": "Грейс Мирцеа Луслек",
+        "cover": "https://remanga.org/media/card-item/cover_3a66ca175f9f4305.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/162566"
+      },
+      {
+        "id": 160483,
+        "title": "Тодзи Зенин",
+        "cover": "https://remanga.org/media/card-item/cover_ee9248a38f9b4ff3.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/160483"
+      },
+      {
+        "id": 159924,
+        "title": "Кун Эдван",
+        "cover": "https://remanga.org/media/card-item/cover_78ee0791e7774aef.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/159924"
+      },
+      {
+        "id": 159293,
+        "title": "Энрю",
+        "cover": "https://remanga.org/media/card-item/cover_608eb5705a82469e.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/159293"
+      },
+      {
+        "id": 157239,
+        "title": "Мана Уолкер",
+        "cover": "https://remanga.org/media/card-item/cover_249b7b75eccf40aa.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/157239"
+      },
+      {
+        "id": 157238,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_1a7db394921747b5.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/157238"
+      },
+      {
+        "id": 156347,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_df382f282a3047eb.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/156347"
+      },
+      {
+        "id": 155262,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_0cc5bfea6abf4441.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/155262"
+      },
+      {
+        "id": 154910,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_2342af6c92d24008.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/154910"
+      },
+      {
+        "id": 154111,
+        "title": "Роад Камелот",
+        "cover": "https://remanga.org/media/card-item/cover_b70691d5e75a430b.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/154111"
+      },
+      {
+        "id": 153810,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_87675588504843a3.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/153810"
+      },
+      {
+        "id": 186536,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_888d3b4bae98477f.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/186536"
+      },
+      {
+        "id": 186535,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_0252643d32e54abf.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/186535"
+      },
+      {
+        "id": 186339,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_bbb540e2d93b41a9.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/186339"
+      },
+      {
+        "id": 184821,
+        "title": "Тэтте Суэхиро",
+        "cover": "https://remanga.org/media/card-item/cover_a39bd2f8d1c8490c.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/184821"
+      },
+      {
+        "id": 184434,
+        "title": "Дзёно Сайгику",
+        "cover": "https://remanga.org/media/card-item/cover_eaa1e81951064fa5.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/184434"
+      },
+      {
+        "id": 183988,
+        "title": "Дзёно Сайгику",
+        "cover": "https://remanga.org/media/card-item/cover_5dad7a707bdb4807.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/183988"
+      },
+      {
+        "id": 183586,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_2ace1f6bf69240fd.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/183586"
+      },
+      {
+        "id": 183585,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_fbfd92bdc95044bb.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/183585"
+      },
+      {
+        "id": 183137,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_57fe447c747d4040.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/183137"
+      },
+      {
+        "id": 183136,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_f2bb15418b7e4b26.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/183136"
+      },
+      {
+        "id": 182548,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_0d388816d23342e0.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/182548"
+      },
+      {
+        "id": 182453,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_f528614933ab4d3a.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/182453"
+      },
+      {
+        "id": 182027,
+        "title": "Огай Мори",
+        "cover": "https://remanga.org/media/card-item/cover_852f6782b9544076.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/182027"
+      },
+      {
+        "id": 181736,
+        "title": "Огай Мори",
+        "cover": "https://remanga.org/media/card-item/cover_abae2ef4fcb34487.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/181736"
+      },
+      {
+        "id": 181214,
+        "title": "Сакуноске Ода",
+        "cover": "https://remanga.org/media/card-item/cover_caa4c143b9194cc9.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/181214"
+      },
+      {
+        "id": 180777,
+        "title": "Сакуноске Ода",
+        "cover": "https://remanga.org/media/card-item/cover_5589a60d67ab4510.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/180777"
+      },
+      {
+        "id": 180666,
+        "title": "Стинг Эвклиф",
+        "cover": "https://remanga.org/media/card-item/cover_9ba4e1d052814629.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/180666"
+      },
+      {
+        "id": 180460,
+        "title": "Стинг Эвклиф",
+        "cover": "https://remanga.org/media/card-item/cover_3291665d92a14706.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/180460"
+      },
+      {
+        "id": 179207,
+        "title": "Мадара Учиха",
+        "cover": "https://remanga.org/media/card-item/cover_b18e768a365148cd.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/179207"
+      },
+      {
+        "id": 178578,
+        "title": "Роуг Чени",
+        "cover": "https://remanga.org/media/card-item/cover_9ef34f684fb841b8.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/178578"
+      },
+      {
+        "id": 178432,
+        "title": "Гарам Захард",
+        "cover": "https://remanga.org/media/card-item/cover_68cb76032a654080.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/178432"
+      },
+      {
+        "id": 178301,
+        "title": "Каллабан",
+        "cover": "https://remanga.org/media/card-item/cover_a3eccbbea0ec42a6.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/178301"
+      },
+      {
+        "id": 178300,
+        "title": "Гарам Захард",
+        "cover": "https://remanga.org/media/card-item/cover_fc4582da59a54e14.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/178300"
+      },
+      {
+        "id": 177076,
+        "title": "Вайзли",
+        "cover": "https://remanga.org/media/card-item/cover_06e1dd8bb4d544d4.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/177076"
+      },
+      {
+        "id": 176539,
+        "title": "По Бидоу Тиара",
+        "cover": "https://remanga.org/media/card-item/cover_4eb6f5d8aaa74a32.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/176539"
+      },
+      {
+        "id": 176526,
+        "title": "Дюма",
+        "cover": "https://remanga.org/media/card-item/cover_4466b1df338b4585.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/176526"
+      },
+      {
+        "id": 175698,
+        "title": "По Бидоу Тиара",
+        "cover": "https://remanga.org/media/card-item/cover_d8915fb043e94bb8.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/175698"
+      },
+      {
+        "id": 174956,
+        "title": "Энрю",
+        "cover": "https://remanga.org/media/card-item/cover_dc96f8cd028f4740.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/174956"
+      },
+      {
+        "id": 174717,
+        "title": "Ви",
+        "cover": "https://remanga.org/media/card-item/cover_e2f9730c88ac4a1c.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/174717"
+      },
+      {
+        "id": 171828,
+        "title": "Ран",
+        "cover": "https://remanga.org/media/card-item/cover_4345e384d07f4bb2.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/171828"
+      },
+      {
+        "id": 169911,
+        "title": "Арье Иньета",
+        "cover": "https://remanga.org/media/card-item/cover_1ee32ed1c21145bc.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/169911"
+      },
+      {
+        "id": 168762,
+        "title": "Аста",
+        "cover": "https://remanga.org/media/card-item/cover_c64b4bb984504162.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/168762"
+      },
+      {
+        "id": 163995,
+        "title": "Грейс Мирцеа Луслек",
+        "cover": "https://remanga.org/media/card-item/cover_eea52d5a40eb4ca9.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/163995"
+      },
+      {
+        "id": 163668,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_5c32a01c6cf54085.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/163668"
+      },
+      {
+        "id": 162987,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_91c69b06fadd4e0c.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/162987"
+      },
+      {
+        "id": 162565,
+        "title": "Грейс Мирцеа Луслек",
+        "cover": "https://remanga.org/media/card-item/cover_a42b0fb4e6ec412f.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/162565"
+      },
+      {
+        "id": 160482,
+        "title": "Тодзи Зенин",
+        "cover": "https://remanga.org/media/card-item/cover_8b9fc12fbd404c8b.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/160482"
+      },
+      {
+        "id": 159923,
+        "title": "Кун Эдван",
+        "cover": "https://remanga.org/media/card-item/cover_29f3bd6cc9a04f6f.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/159923"
+      },
+      {
+        "id": 159157,
+        "title": "Энрю",
+        "cover": "https://remanga.org/media/card-item/cover_96d4fd36816a4cc8.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/159157"
+      },
+      {
+        "id": 157157,
+        "title": "Мана Уолкер",
+        "cover": "https://remanga.org/media/card-item/cover_6b1330192f994985.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/157157"
+      },
+      {
+        "id": 157001,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_ec377815190e46ff.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/157001"
+      },
+      {
+        "id": 155971,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_162bae99230241a5.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/155971"
+      },
+      {
+        "id": 155261,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_d7e2a81b1c014f96.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/155261"
+      },
+      {
+        "id": 154549,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_ea0a43e66128447d.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/154549"
+      },
+      {
+        "id": 153863,
+        "title": "Роад Камелот",
+        "cover": "https://remanga.org/media/card-item/cover_e3cf27e40f254c63.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/153863"
+      },
+      {
+        "id": 153263,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_70fe9abb49754c80.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/153263"
+      },
+      {
+        "id": 153262,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_58e1f812595c4fe5.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/153262"
+      },
+      {
+        "id": 186534,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_d22c222e81144be3.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/186534"
+      },
+      {
+        "id": 186338,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_9b03d7c5af774ef7.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/186338"
+      },
+      {
+        "id": 186337,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_1d67a502c1f14ca7.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/186337"
+      },
+      {
+        "id": 184817,
+        "title": "Тэтте Суэхиро",
+        "cover": "https://remanga.org/media/card-item/cover_5ca0b13b08ba4ef1.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/184817"
+      },
+      {
+        "id": 184196,
+        "title": "Дзёно Сайгику",
+        "cover": "https://remanga.org/media/card-item/cover_ca730746c6394aac.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/184196"
+      },
+      {
+        "id": 183987,
+        "title": "Дзёно Сайгику",
+        "cover": "https://remanga.org/media/card-item/cover_a1bdee0828374962.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/183987"
+      },
+      {
+        "id": 183488,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_8953829aed6b48a8.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/183488"
+      },
+      {
+        "id": 183135,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_091c1a26f9fc4d27.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/183135"
+      },
+      {
+        "id": 183133,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_dbea109012ed4a0f.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/183133"
+      },
+      {
+        "id": 182536,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_9d76ec8d5b54414c.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/182536"
+      },
+      {
+        "id": 182534,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_8ca93f83018946b3.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/182534"
+      },
+      {
+        "id": 182168,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_65baafcf56dc46ae.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/182168"
+      },
+      {
+        "id": 181924,
+        "title": "Огай Мори",
+        "cover": "https://remanga.org/media/card-item/cover_d3a563268ae14ea9.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/181924"
+      },
+      {
+        "id": 181130,
+        "title": "Сакуноске Ода",
+        "cover": "https://remanga.org/media/card-item/cover_31f43856ee804c5b.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/181130"
+      },
+      {
+        "id": 180769,
+        "title": "Сакуноске Ода",
+        "cover": "https://remanga.org/media/card-item/cover_048add86b8f2425d.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/180769"
+      },
+      {
+        "id": 180455,
+        "title": "Стинг Эвклиф",
+        "cover": "https://remanga.org/media/card-item/cover_849e3cdf5dd347b2.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/180455"
+      },
+      {
+        "id": 180454,
+        "title": "Стинг Эвклиф",
+        "cover": "https://remanga.org/media/card-item/cover_5911f3f9056a4ddc.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/180454"
+      },
+      {
+        "id": 179205,
+        "title": "Мадара Учиха",
+        "cover": "https://remanga.org/media/card-item/cover_ca14f7987f5041ae.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/179205"
+      },
+      {
+        "id": 178577,
+        "title": "Роуг Чени",
+        "cover": "https://remanga.org/media/card-item/cover_0ec647d26b7040f6.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/178577"
+      },
+      {
+        "id": 178299,
+        "title": "Гарам Захард",
+        "cover": "https://remanga.org/media/card-item/cover_8b4e43217fc74e25.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/178299"
+      },
+      {
+        "id": 178099,
+        "title": "Каллабан",
+        "cover": "https://remanga.org/media/card-item/cover_2a1a4ca18a2d453a.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/178099"
+      },
+      {
+        "id": 178098,
+        "title": "Гарам Захард",
+        "cover": "https://remanga.org/media/card-item/cover_50b3083e3b784ea1.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/178098"
+      },
+      {
+        "id": 176758,
+        "title": "Вайзли",
+        "cover": "https://remanga.org/media/card-item/cover_dcd73c3d06d5413b.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/176758"
+      },
+      {
+        "id": 176525,
+        "title": "Дюма",
+        "cover": "https://remanga.org/media/card-item/cover_6fb061463d5941c2.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/176525"
+      },
+      {
+        "id": 175697,
+        "title": "По Бидоу Тиара",
+        "cover": "https://remanga.org/media/card-item/cover_7abbcda4547746d7.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/175697"
+      },
+      {
+        "id": 175696,
+        "title": "По Бидоу Тиара",
+        "cover": "https://remanga.org/media/card-item/cover_2a57ffcb820f4e80.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/175696"
+      },
+      {
+        "id": 174707,
+        "title": "Ви",
+        "cover": "https://remanga.org/media/card-item/cover_bb79603873844397.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/174707"
+      },
+      {
+        "id": 174323,
+        "title": "Энрю",
+        "cover": "https://remanga.org/media/card-item/cover_6760be598b984e69.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/174323"
+      },
+      {
+        "id": 171827,
+        "title": "Ран",
+        "cover": "https://remanga.org/media/card-item/cover_9c120e4c51954c0a.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/171827"
+      },
+      {
+        "id": 169910,
+        "title": "Арье Иньета",
+        "cover": "https://remanga.org/media/card-item/cover_a10947718f0d4557.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/169910"
+      },
+      {
+        "id": 169909,
+        "title": "Арье Иньета",
+        "cover": "https://remanga.org/media/card-item/cover_93319e5217db4fb3.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/169909"
+      },
+      {
+        "id": 163735,
+        "title": "Грейс Мирцеа Луслек",
+        "cover": "https://remanga.org/media/card-item/cover_c8e38be210954cef.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/163735"
+      },
+      {
+        "id": 163197,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_69e2ac9a9ca24e16.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/163197"
+      },
+      {
+        "id": 162986,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_97c4128e6afd42c7.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/162986"
+      },
+      {
+        "id": 160478,
+        "title": "Тодзи Зенин",
+        "cover": "https://remanga.org/media/card-item/cover_80eaf92e0c644bef.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/160478"
+      },
+      {
+        "id": 159656,
+        "title": "Кун Эдван",
+        "cover": "https://remanga.org/media/card-item/cover_5f20fccb69d04d6d.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/159656"
+      },
+      {
+        "id": 159156,
+        "title": "Энрю",
+        "cover": "https://remanga.org/media/card-item/cover_fd5ace1d1f2c4999.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/159156"
+      },
+      {
+        "id": 157040,
+        "title": "Мана Уолкер",
+        "cover": "https://remanga.org/media/card-item/cover_448c702436fd46ec.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/157040"
+      },
+      {
+        "id": 156727,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_e099ead5bbfe45b1.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/156727"
+      },
+      {
+        "id": 155744,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_e0c45e4bce81408c.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/155744"
+      },
+      {
+        "id": 154988,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_1e3ed993180f4471.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/154988"
+      },
+      {
+        "id": 154226,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_671a46459bfb4a8a.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/154226"
+      },
+      {
+        "id": 153811,
+        "title": "Роад Камелот",
+        "cover": "https://remanga.org/media/card-item/cover_b8df56160fac48cf.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/153811"
+      },
+      {
+        "id": 153106,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_7d5be5780d5d4a1e.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/153106"
+      },
+      {
+        "id": 153052,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_fe0972a153a8439f.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/153052"
+      },
+      {
+        "id": 186336,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_cb09afb9d8c94f15.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186336"
+      },
+      {
+        "id": 186335,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_1ef90b022b424faa.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186335"
+      },
+      {
+        "id": 186334,
+        "title": "Теруко Оокура",
+        "cover": "https://remanga.org/media/card-item/cover_80fd42ec17f84ba4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/186334"
+      },
+      {
+        "id": 184816,
+        "title": "Тэтте Суэхиро",
+        "cover": "https://remanga.org/media/card-item/cover_fcb5614a2d53437c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/184816"
+      },
+      {
+        "id": 184815,
+        "title": "Тэтте Суэхиро",
+        "cover": "https://remanga.org/media/card-item/cover_a896b4c96e82473d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/184815"
+      },
+      {
+        "id": 184195,
+        "title": "Дзёно Сайгику",
+        "cover": "https://remanga.org/media/card-item/cover_a86aeee33fb74767.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/184195"
+      },
+      {
+        "id": 183945,
+        "title": "Дзёно Сайгику",
+        "cover": "https://remanga.org/media/card-item/cover_8f572c6f660e4e79.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/183945"
+      },
+      {
+        "id": 183116,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_fb34d4b2222443b2.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/183116"
+      },
+      {
+        "id": 183115,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_0f2bc7680e7a4449.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/183115"
+      },
+      {
+        "id": 183114,
+        "title": "Артюр Рэмбо",
+        "cover": "https://remanga.org/media/card-item/cover_0f05668ca6e046f1.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/183114"
+      },
+      {
+        "id": 182452,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_324c28a1411c464a.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/182452"
+      },
+      {
+        "id": 182451,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_1eaeb54c5c3345c4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/182451"
+      },
+      {
+        "id": 182167,
+        "title": "Юкичи Фукудзава",
+        "cover": "https://remanga.org/media/card-item/cover_60b4bb80666f420c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/182167"
+      },
+      {
+        "id": 181685,
+        "title": "Огай Мори",
+        "cover": "https://remanga.org/media/card-item/cover_7d3ea70af3e3424c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/181685"
+      },
+      {
+        "id": 181119,
+        "title": "Сакуноске Ода",
+        "cover": "https://remanga.org/media/card-item/cover_5f3dff39ee164a3f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/181119"
+      },
+      {
+        "id": 180698,
+        "title": "Сакуноске Ода",
+        "cover": "https://remanga.org/media/card-item/cover_96d3e5319ffd4fbd.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/180698"
+      },
+      {
+        "id": 180357,
+        "title": "Стинг Эвклиф",
+        "cover": "https://remanga.org/media/card-item/cover_049c2b15ecf642a4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/180357"
+      },
+      {
+        "id": 180356,
+        "title": "Стинг Эвклиф",
+        "cover": "https://remanga.org/media/card-item/cover_34bc285692f14b35.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/180356"
+      },
+      {
+        "id": 179196,
+        "title": "Мадара Учиха",
+        "cover": "https://remanga.org/media/card-item/cover_18c4ef1f630f407c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/179196"
+      },
+      {
+        "id": 178576,
+        "title": "Роуг Чени",
+        "cover": "https://remanga.org/media/card-item/cover_a752c486dc1a41f4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/178576"
+      },
+      {
+        "id": 178097,
+        "title": "Гарам Захард",
+        "cover": "https://remanga.org/media/card-item/cover_56a4a2517e9647ee.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/178097"
+      },
+      {
+        "id": 178096,
+        "title": "Гарам Захард",
+        "cover": "https://remanga.org/media/card-item/cover_cb7be49842794da4.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/178096"
+      },
+      {
+        "id": 178036,
+        "title": "Каллабан",
+        "cover": "https://remanga.org/media/card-item/cover_37b6f6c314bc4dfc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/178036"
+      },
+      {
+        "id": 176757,
+        "title": "Вайзли",
+        "cover": "https://remanga.org/media/card-item/cover_503cc0deecef4a55.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/176757"
+      },
+      {
+        "id": 176522,
+        "title": "Дюма",
+        "cover": "https://remanga.org/media/card-item/cover_d608394892174eed.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/176522"
+      },
+      {
+        "id": 175695,
+        "title": "По Бидоу Тиара",
+        "cover": "https://remanga.org/media/card-item/cover_232e170300ae4a56.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/175695"
+      },
+      {
+        "id": 175694,
+        "title": "По Бидоу Тиара",
+        "cover": "https://remanga.org/media/card-item/cover_93acadd1bf44491f.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/175694"
+      },
+      {
+        "id": 174635,
+        "title": "Ви",
+        "cover": "https://remanga.org/media/card-item/cover_8531da4714c84c1b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/174635"
+      },
+      {
+        "id": 174322,
+        "title": "Энрю",
+        "cover": "https://remanga.org/media/card-item/cover_71b0618d41354832.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/174322"
+      },
+      {
+        "id": 171826,
+        "title": "Ран",
+        "cover": "https://remanga.org/media/card-item/cover_95a2e74837154841.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/171826"
+      },
+      {
+        "id": 169300,
+        "title": "Арье Иньета",
+        "cover": "https://remanga.org/media/card-item/cover_d112dbd76785477c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/169300"
+      },
+      {
+        "id": 169299,
+        "title": "Арье Иньета",
+        "cover": "https://remanga.org/media/card-item/cover_2b791dd09ce843db.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/169299"
+      },
+      {
+        "id": 168756,
+        "title": "Аста",
+        "cover": "https://remanga.org/media/card-item/cover_712a6970a7f140f6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/168756"
+      },
+      {
+        "id": 163669,
+        "title": "Грейс Мирцеа Луслек",
+        "cover": "https://remanga.org/media/card-item/cover_4bd7a130a312431c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/163669"
+      },
+      {
+        "id": 163322,
+        "title": "Чхон Мён",
+        "cover": "https://remanga.org/media/card-item/cover_993a40fd77f84e56.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/163322"
+      },
+      {
+        "id": 162676,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_4b0607d0595c462d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/162676"
+      },
+      {
+        "id": 162675,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_8fe3851ef2b44c00.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/162675"
+      },
+      {
+        "id": 162674,
+        "title": "Ю Хан-Сон",
+        "cover": "https://remanga.org/media/card-item/cover_07aae9505e2d4d7d.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/162674"
+      },
+      {
+        "id": 160477,
+        "title": "Тодзи Зенин",
+        "cover": "https://remanga.org/media/card-item/cover_1868d763080d4111.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/160477"
+      },
+      {
+        "id": 160476,
+        "title": "Тодзи Зенин",
+        "cover": "https://remanga.org/media/card-item/cover_f9201efe8aae471b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/160476"
+      },
+      {
+        "id": 159646,
+        "title": "Кун Эдван",
+        "cover": "https://remanga.org/media/card-item/cover_b977883427a84b72.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/159646"
+      },
+      {
+        "id": 156768,
+        "title": "Мана Уолкер",
+        "cover": "https://remanga.org/media/card-item/cover_45da54de81204f7c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/156768"
+      },
+      {
+        "id": 156716,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_a93fbb7e6a8848d6.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/156716"
+      },
+      {
+        "id": 154987,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_cd66d45b6941412b.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/154987"
+      },
+      {
+        "id": 154985,
+        "title": "Говард Линк",
+        "cover": "https://remanga.org/media/card-item/cover_f2c2e082a7f84556.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/154985"
+      },
+      {
+        "id": 154225,
+        "title": "Неа Д. Кэмпбелл",
+        "cover": "https://remanga.org/media/card-item/cover_e452fa3e91df4cf8.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/154225"
+      },
+      {
+        "id": 152933,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_a542b06337194d19.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/152933"
+      },
+      {
+        "id": 152180,
+        "title": "Кросс Мариан",
+        "cover": "https://remanga.org/media/card-item/cover_c359a5f83646402c.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/152180"
       }
     ]
   },
