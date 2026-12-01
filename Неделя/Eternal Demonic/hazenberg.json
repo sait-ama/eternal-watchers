@@ -846,14 +846,14 @@
       "end_key": "2026-12-07_0025",
       "baseline": 65000,
       "min_seen": 65000,
-      "current": 65000,
+      "current": 9000,
       "weekly": 0,
       "period_ru": "с 30.11 по 07.12",
       "guild": "Eternal Demonic",
       "display": "Hazenberg",
-      "profile": "https://remanga.org/user/612259/about",
-      "avatar": "avatars/hazenberg.jpg",
-      "ts": "2026-12-01T13:44:12.500581+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-01T13:50:08.946949+03:00"
     }
   ]
 }
