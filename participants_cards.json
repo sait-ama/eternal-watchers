@@ -43198,6 +43198,13 @@
         "url": "https://remanga.org/card/1104"
       },
       {
+        "id": 243734,
+        "title": "Винтер",
+        "cover": "https://remanga.org/media/card-item/cover_0a44ca89ba6e4a0b.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243734"
+      },
+      {
         "id": 242690,
         "title": "Карина",
         "cover": "https://remanga.org/media/card-item/cover_b2ac03de9dd847b4.webp",
@@ -44834,6 +44841,13 @@
         "cover": "https://remanga.org/media/card-item/cover_6be1d807dc224ffe.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/3385"
+      },
+      {
+        "id": 243732,
+        "title": "Винтер",
+        "cover": "https://remanga.org/media/card-item/cover_8083562df9b546b7.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243732"
       },
       {
         "id": 242689,
@@ -46474,6 +46488,13 @@
         "url": "https://remanga.org/card/309"
       },
       {
+        "id": 243731,
+        "title": "Винтер",
+        "cover": "https://remanga.org/media/card-item/cover_9485c2ef48b8424d.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243731"
+      },
+      {
         "id": 242688,
         "title": "Карина",
         "cover": "https://remanga.org/media/card-item/cover_f106f379fa414510.webp",
@@ -47991,6 +48012,13 @@
         "cover": "https://remanga.org/media/card-item/cover_e9c6c171882941d8.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/1090"
+      },
+      {
+        "id": 243729,
+        "title": "Винтер",
+        "cover": "https://remanga.org/media/card-item/cover_33960bfdccdb4384.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/243729"
       },
       {
         "id": 243093,
