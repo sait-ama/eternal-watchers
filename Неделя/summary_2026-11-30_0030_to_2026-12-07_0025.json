@@ -1417,6 +1417,15 @@
           "weekly": 0,
           "baseline": 70500
         },
+        "jacksaifer": {
+          "display": "JackSaifer",
+          "profile": "https://remanga.org/user/349030/about",
+          "avatar": "avatars/jacksaifer.jpg",
+          "initial": 0,
+          "current": 62528,
+          "weekly": 1000,
+          "baseline": 61528
+        },
         "sas47": {
           "display": "Sas47",
           "profile": "https://remanga.org/user/2044615/about",
@@ -1425,15 +1434,6 @@
           "current": 76161,
           "weekly": 0,
           "baseline": 76161
-        },
-        "jacksaifer": {
-          "display": "JackSaifer",
-          "profile": "https://remanga.org/user/349030/about",
-          "avatar": "avatars/jacksaifer.jpg",
-          "initial": 0,
-          "current": 61528,
-          "weekly": 0,
-          "baseline": 61528
         },
         "fox94": {
           "display": "Fox94",
