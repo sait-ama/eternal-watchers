@@ -1462,6 +1462,15 @@
           "weekly": 0,
           "baseline": 70500
         },
+        "hazenberg": {
+          "display": "Hazenberg",
+          "profile": "https://remanga.org/user/612259/about",
+          "avatar": "avatars/hazenberg.jpg",
+          "initial": 9000,
+          "current": 67000,
+          "weekly": 2000,
+          "baseline": 65000
+        },
         "ckckck": {
           "display": "CKCKCK",
           "profile": "https://remanga.org/user/172319/about",
@@ -1470,15 +1479,6 @@
           "current": 67981,
           "weekly": 0,
           "baseline": 67981
-        },
-        "hazenberg": {
-          "display": "Hazenberg",
-          "profile": "https://remanga.org/user/612259/about",
-          "avatar": "avatars/hazenberg.jpg",
-          "initial": 9000,
-          "current": 65000,
-          "weekly": 0,
-          "baseline": 65000
         },
         "axper00": {
           "display": "𝑨𝑿𝑷𝑬𝑹_𝟎𝟎",
