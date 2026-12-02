@@ -84759,6 +84759,34 @@
     "author_id": 1339341,
     "cards": [
       {
+        "id": 243856,
+        "title": "Арахна",
+        "cover": "https://remanga.org/media/card-item/cover_e394e5b3307444f5.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/243856"
+      },
+      {
+        "id": 243849,
+        "title": "Робо Форчун",
+        "cover": "https://remanga.org/media/card-item/cover_4e792e19e9ed4e1d.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/243849"
+      },
+      {
+        "id": 243810,
+        "title": "SCP-096",
+        "cover": "https://remanga.org/media/card-item/cover_9b36eb268a344d78.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/243810"
+      },
+      {
+        "id": 243809,
+        "title": "SCP-953",
+        "cover": "https://remanga.org/media/card-item/cover_2fa6e3881b1b4412.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/243809"
+      },
+      {
         "id": 243428,
         "title": "Меченый",
         "cover": "https://remanga.org/media/card-item/cover_68baa3206d494bd2.webp",
@@ -88469,6 +88497,20 @@
         "url": "https://remanga.org/card/134526"
       },
       {
+        "id": 243855,
+        "title": "Арахна",
+        "cover": "https://remanga.org/media/card-item/cover_50d4333b88434c98.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243855"
+      },
+      {
+        "id": 243817,
+        "title": "Робо Форчун",
+        "cover": "https://remanga.org/media/card-item/cover_9de31974f1434512.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243817"
+      },
+      {
         "id": 243759,
         "title": "SCP-953",
         "cover": "https://remanga.org/media/card-item/cover_3e5f8d09c1cf4bf7.webp",
@@ -92149,6 +92191,20 @@
         "cover": "https://remanga.org/media/card-item/cover_d92419408046496b.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/51589"
+      },
+      {
+        "id": 243859,
+        "title": "Меченый",
+        "cover": "https://remanga.org/media/card-item/cover_7e891151985e46c7.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243859"
+      },
+      {
+        "id": 243850,
+        "title": "Арахна",
+        "cover": "https://remanga.org/media/card-item/cover_7b635e10d10a4e9e.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243850"
       },
       {
         "id": 243766,
@@ -95894,6 +95950,20 @@
         "cover": "https://remanga.org/media/card-item/cover_50608ffa14234e28.webp",
         "rarity": "rank_d",
         "url": "https://remanga.org/card/57540"
+      },
+      {
+        "id": 243857,
+        "title": "Меченый",
+        "cover": "https://remanga.org/media/card-item/cover_2369594202d946c0.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243857"
+      },
+      {
+        "id": 243811,
+        "title": "Арахна",
+        "cover": "https://remanga.org/media/card-item/cover_d155392f3f604b33.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243811"
       },
       {
         "id": 243539,
