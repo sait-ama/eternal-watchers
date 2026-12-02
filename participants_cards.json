@@ -31206,13 +31206,6 @@
         "url": "https://remanga.org/card/68397"
       },
       {
-        "id": 66557,
-        "title": "Эксия",
-        "cover": "https://remanga.org/media/card-item/cover_fef0ab82.webp",
-        "rarity": "rank_e",
-        "url": "https://remanga.org/card/66557"
-      },
-      {
         "id": 66543,
         "title": "Амия",
         "cover": "https://remanga.org/media/card-item/cover_4e932615.webp",
@@ -35453,7 +35446,7 @@
       {
         "id": 82319,
         "title": "Хоу Сяомэй",
-        "cover": "https://remanga.org/media/card-item/cover_a3a2200e.webp",
+        "cover": "https://remanga.org/media/card-item/cover_4fced8d0c905460b.webp",
         "rarity": "rank_f",
         "url": "https://remanga.org/card/82319"
       },
@@ -88476,6 +88469,20 @@
         "url": "https://remanga.org/card/134526"
       },
       {
+        "id": 243759,
+        "title": "SCP-953",
+        "cover": "https://remanga.org/media/card-item/cover_3e5f8d09c1cf4bf7.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243759"
+      },
+      {
+        "id": 243758,
+        "title": "SCP-096",
+        "cover": "https://remanga.org/media/card-item/cover_7a64facc92184483.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243758"
+      },
+      {
         "id": 243421,
         "title": "SCP-2747",
         "cover": "https://remanga.org/media/card-item/cover_58e4c7f030c64134.webp",
@@ -92142,6 +92149,13 @@
         "cover": "https://remanga.org/media/card-item/cover_d92419408046496b.webp",
         "rarity": "rank_c",
         "url": "https://remanga.org/card/51589"
+      },
+      {
+        "id": 243766,
+        "title": "Робо Форчун",
+        "cover": "https://remanga.org/media/card-item/cover_9561bfc475544fc0.webp",
+        "rarity": "rank_d",
+        "url": "https://remanga.org/card/243766"
       },
       {
         "id": 243568,
@@ -99613,6 +99627,20 @@
         "url": "https://remanga.org/card/56452"
       },
       {
+        "id": 243765,
+        "title": "Меченый",
+        "cover": "https://remanga.org/media/card-item/cover_0e08a51329b24adc.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/243765"
+      },
+      {
+        "id": 243760,
+        "title": "Арахна",
+        "cover": "https://remanga.org/media/card-item/cover_d353f9460c814ffa.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/243760"
+      },
+      {
         "id": 243538,
         "title": "Робо Форчун",
         "cover": "https://remanga.org/media/card-item/cover_01e27dea8e9341b6.webp",
@@ -105405,13 +105433,6 @@
         "url": "https://remanga.org/card/76731"
       },
       {
-        "id": 76728,
-        "title": "Ли Кён Бок",
-        "cover": "https://remanga.org/media/card-item/cover_13cf1150.webp",
-        "rarity": "rank_e",
-        "url": "https://remanga.org/card/76728"
-      },
-      {
         "id": 76727,
         "title": "Ли Кён Бок",
         "cover": "https://remanga.org/media/card-item/cover_507b1146.webp",
@@ -107218,13 +107239,6 @@
         "cover": "https://remanga.org/media/card-item/cover_0c19b48e.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/109402"
-      },
-      {
-        "id": 108896,
-        "title": "Нагиса Шиота",
-        "cover": "https://remanga.org/media/card-item/cover_450b7364.webp",
-        "rarity": "rank_b",
-        "url": "https://remanga.org/card/108896"
       },
       {
         "id": 107786,
@@ -113916,13 +113930,6 @@
         "url": "https://remanga.org/card/63430"
       },
       {
-        "id": 62754,
-        "title": "Ву До Хи",
-        "cover": "https://remanga.org/media/card-item/cover_05161477.webp",
-        "rarity": "rank_c",
-        "url": "https://remanga.org/card/62754"
-      },
-      {
         "id": 62146,
         "title": "Ли Хён",
         "cover": "https://remanga.org/media/card-item/cover_232ef88c.webp",
@@ -114803,13 +114810,6 @@
         "cover": "https://remanga.org/media/card-item/cover_9c551eca.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/69175"
-      },
-      {
-        "id": 68573,
-        "title": "Сон Хва",
-        "cover": "https://remanga.org/media/card-item/cover_0450dc30.webp",
-        "rarity": "rank_e",
-        "url": "https://remanga.org/card/68573"
       },
       {
         "id": 64887,
@@ -118867,13 +118867,6 @@
         "cover": "https://remanga.org/media/card-item/cover_6aa584a8b35a46e4.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/165382"
-      },
-      {
-        "id": 142360,
-        "title": "Отто Апокалипсис",
-        "cover": "https://remanga.org/media/card-item/cover_e1cfcfe0505c4cca.webp",
-        "rarity": "rank_b",
-        "url": "https://remanga.org/card/142360"
       },
       {
         "id": 138444,
@@ -145300,6 +145293,13 @@
     "display": "tenofmoses",
     "author_id": 3176212,
     "cards": [
+      {
+        "id": 243745,
+        "title": "Card 243745",
+        "cover": "https://remanga.org/media/card-item/cover_dbeb72e097c5480e.webp",
+        "rarity": "rank_re",
+        "url": "https://remanga.org/card/243745"
+      },
       {
         "id": 242738,
         "title": "Card 242738",
