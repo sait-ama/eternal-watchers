@@ -40797,6 +40797,13 @@
     "author_id": 2253672,
     "cards": [
       {
+        "id": 243863,
+        "title": "Card 243863",
+        "cover": "https://remanga.org/media/card-item/cover_31bc5fb090e34497.webp",
+        "rarity": "rank_re",
+        "url": "https://remanga.org/card/243863"
+      },
+      {
         "id": 241102,
         "title": "Card 241102",
         "cover": "https://remanga.org/media/card-item/cover_6236a7dd83774053.webp",
@@ -40895,9 +40902,16 @@
         "url": "https://remanga.org/card/201582"
       },
       {
+        "id": 243891,
+        "title": "Винтер",
+        "cover": "https://remanga.org/media/card-item/cover_f0453a4b2c1047ca.webp",
+        "rarity": "rank_b",
+        "url": "https://remanga.org/card/243891"
+      },
+      {
         "id": 242691,
         "title": "Карина",
-        "cover": "https://remanga.org/media/card-item/cover_4e9486535fac4f23.webp",
+        "cover": "https://remanga.org/media/card-item/cover_a0134dd564f84151.webp",
         "rarity": "rank_b",
         "url": "https://remanga.org/card/242691"
       },
@@ -88497,6 +88511,13 @@
         "url": "https://remanga.org/card/134526"
       },
       {
+        "id": 243874,
+        "title": "Меченый",
+        "cover": "https://remanga.org/media/card-item/cover_a6df7bcf314d42ff.webp",
+        "rarity": "rank_c",
+        "url": "https://remanga.org/card/243874"
+      },
+      {
         "id": 243855,
         "title": "Арахна",
         "cover": "https://remanga.org/media/card-item/cover_50d4333b88434c98.webp",
@@ -95952,6 +95973,13 @@
         "url": "https://remanga.org/card/57540"
       },
       {
+        "id": 243907,
+        "title": "Мастер",
+        "cover": "https://remanga.org/media/card-item/cover_5dcb305c57de4d51.webp",
+        "rarity": "rank_e",
+        "url": "https://remanga.org/card/243907"
+      },
+      {
         "id": 243857,
         "title": "Меченый",
         "cover": "https://remanga.org/media/card-item/cover_2369594202d946c0.webp",
@@ -99695,6 +99723,13 @@
         "cover": "https://remanga.org/media/card-item/cover_3e934d27049840b7.webp",
         "rarity": "rank_e",
         "url": "https://remanga.org/card/56452"
+      },
+      {
+        "id": 243906,
+        "title": "Мастер",
+        "cover": "https://remanga.org/media/card-item/cover_6f4485401b8b4740.webp",
+        "rarity": "rank_f",
+        "url": "https://remanga.org/card/243906"
       },
       {
         "id": 243765,
