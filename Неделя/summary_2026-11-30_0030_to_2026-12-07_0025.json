@@ -81,6 +81,15 @@
           "weekly": 0,
           "baseline": 203940
         },
+        "widding": {
+          "display": "WidDing",
+          "profile": "https://remanga.org/user/888106/about",
+          "avatar": "avatars/widding.jpg",
+          "initial": 30600,
+          "current": 129230,
+          "weekly": 69730,
+          "baseline": 59500
+        },
         "kaiden": {
           "display": "Кайден",
           "profile": "https://remanga.org/user/439629/about",
@@ -368,15 +377,6 @@
           "current": 81012,
           "weekly": 0,
           "baseline": 81012
-        },
-        "widding": {
-          "display": "WidDing",
-          "profile": "https://remanga.org/user/888106/about",
-          "avatar": "avatars/widding.jpg",
-          "initial": 30600,
-          "current": 59500,
-          "weekly": 0,
-          "baseline": 59500
         },
         "souzerend": {
           "display": "SouZeRenD",
