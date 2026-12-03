@@ -242,6 +242,15 @@
       "weekly": 0,
       "baseline": 75945
     },
+    "kim5+": {
+      "display": "Kim_5+",
+      "profile": "https://remanga.org/user/880531/about",
+      "avatar": "avatars/kim5+.jpg",
+      "initial": 10000,
+      "current": 77000,
+      "weekly": 1000,
+      "baseline": 76000
+    },
     "stas211242": {
       "display": "stas211242",
       "profile": "https://remanga.org/user/269608/about",
@@ -250,15 +259,6 @@
       "current": 79497,
       "weekly": 0,
       "baseline": 79497
-    },
-    "kim5+": {
-      "display": "Kim_5+",
-      "profile": "https://remanga.org/user/880531/about",
-      "avatar": "avatars/kim5+.jpg",
-      "initial": 10000,
-      "current": 76000,
-      "weekly": 0,
-      "baseline": 76000
     },
     "llikojioma": {
       "display": "LLIKoJIoma",
