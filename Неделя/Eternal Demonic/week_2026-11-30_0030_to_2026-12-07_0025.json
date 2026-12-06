@@ -13,8 +13,8 @@
       "profile": "https://remanga.org/user/3503844/about",
       "avatar": "avatars/maksimbybnov.jpg",
       "initial": 0,
-      "current": 218260,
-      "weekly": 0,
+      "current": 220260,
+      "weekly": 2000,
       "baseline": 218260
     },
     "flammenoire": {
@@ -22,8 +22,8 @@
       "profile": "https://remanga.org/user/2384260/about",
       "avatar": "avatars/flammenoire.jpg",
       "initial": 42130,
-      "current": 223263,
-      "weekly": 1098,
+      "current": 223810,
+      "weekly": 1645,
       "baseline": 222165
     },
     "akashi550": {
@@ -58,8 +58,8 @@
       "profile": "https://remanga.org/user/207200/about",
       "avatar": "avatars/trillo.jpg",
       "initial": 9320,
-      "current": 156001,
-      "weekly": 0,
+      "current": 158001,
+      "weekly": 2000,
       "baseline": 156001
     },
     "яшtyg": {
@@ -260,6 +260,15 @@
       "weekly": 0,
       "baseline": 79497
     },
+    "aggressive": {
+      "display": "-AGGRESSIVE-",
+      "profile": "https://remanga.org/user/1939125/about",
+      "avatar": "avatars/aggressive.jpg",
+      "initial": 7750,
+      "current": 73000,
+      "weekly": 2500,
+      "baseline": 70500
+    },
     "llikojioma": {
       "display": "LLIKoJIoma",
       "profile": "https://remanga.org/user/938430/about",
@@ -269,6 +278,15 @@
       "weekly": 0,
       "baseline": 75010
     },
+    "dpygчitatelei": {
+      "display": "Друг_Читателей",
+      "profile": "https://remanga.org/user/616372/about",
+      "avatar": "avatars/dpygчitatelei.jpg",
+      "initial": 10000,
+      "current": 73001,
+      "weekly": 3000,
+      "baseline": 70001
+    },
     "samurai": {
       "display": "S.a.m.u.r.a.i.",
       "profile": "https://remanga.org/user/396925/about",
@@ -277,15 +295,6 @@
       "current": 74000,
       "weekly": 0,
       "baseline": 74000
-    },
-    "aggressive": {
-      "display": "-AGGRESSIVE-",
-      "profile": "https://remanga.org/user/1939125/about",
-      "avatar": "avatars/aggressive.jpg",
-      "initial": 7750,
-      "current": 70500,
-      "weekly": 0,
-      "baseline": 70500
     },
     "jacksaifer": {
       "display": "JackSaifer",
@@ -313,15 +322,6 @@
       "current": 71100,
       "weekly": 750,
       "baseline": 70350
-    },
-    "dpygчitatelei": {
-      "display": "Друг_Читателей",
-      "profile": "https://remanga.org/user/616372/about",
-      "avatar": "avatars/dpygчitatelei.jpg",
-      "initial": 10000,
-      "current": 70001,
-      "weekly": 0,
-      "baseline": 70001
     },
     "samurafs": {
       "display": "SamuraFs",

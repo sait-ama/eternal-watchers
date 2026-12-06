@@ -117,6 +117,15 @@
           "weekly": 0,
           "baseline": 232007
         },
+        "maksimbybnov": {
+          "display": "МаксимБубнов",
+          "profile": "https://remanga.org/user/3503844/about",
+          "avatar": "avatars/maksimbybnov.jpg",
+          "initial": 0,
+          "current": 75300,
+          "weekly": 2000,
+          "baseline": 73300
+        },
         "akiram": {
           "display": "Aki_Ram",
           "profile": "https://remanga.org/user/3307870/about",
@@ -125,15 +134,6 @@
           "current": 102007,
           "weekly": 0,
           "baseline": 102007
-        },
-        "maksimbybnov": {
-          "display": "МаксимБубнов",
-          "profile": "https://remanga.org/user/3503844/about",
-          "avatar": "avatars/maksimbybnov.jpg",
-          "initial": 0,
-          "current": 73300,
-          "weekly": 0,
-          "baseline": 73300
         },
         "ewtaya": {
           "display": "EW_Taya_",
@@ -1143,8 +1143,8 @@
           "profile": "https://remanga.org/user/3503844/about",
           "avatar": "avatars/maksimbybnov.jpg",
           "initial": 0,
-          "current": 218260,
-          "weekly": 0,
+          "current": 220260,
+          "weekly": 2000,
           "baseline": 218260
         },
         "flammenoire": {
@@ -1152,8 +1152,8 @@
           "profile": "https://remanga.org/user/2384260/about",
           "avatar": "avatars/flammenoire.jpg",
           "initial": 42130,
-          "current": 223263,
-          "weekly": 1098,
+          "current": 223810,
+          "weekly": 1645,
           "baseline": 222165
         },
         "akashi550": {
@@ -1188,8 +1188,8 @@
           "profile": "https://remanga.org/user/207200/about",
           "avatar": "avatars/trillo.jpg",
           "initial": 9320,
-          "current": 156001,
-          "weekly": 0,
+          "current": 158001,
+          "weekly": 2000,
           "baseline": 156001
         },
         "яшtyg": {
@@ -1390,6 +1390,15 @@
           "weekly": 0,
           "baseline": 79497
         },
+        "aggressive": {
+          "display": "-AGGRESSIVE-",
+          "profile": "https://remanga.org/user/1939125/about",
+          "avatar": "avatars/aggressive.jpg",
+          "initial": 7750,
+          "current": 73000,
+          "weekly": 2500,
+          "baseline": 70500
+        },
         "llikojioma": {
           "display": "LLIKoJIoma",
           "profile": "https://remanga.org/user/938430/about",
@@ -1399,6 +1408,15 @@
           "weekly": 0,
           "baseline": 75010
         },
+        "dpygчitatelei": {
+          "display": "Друг_Читателей",
+          "profile": "https://remanga.org/user/616372/about",
+          "avatar": "avatars/dpygчitatelei.jpg",
+          "initial": 10000,
+          "current": 73001,
+          "weekly": 3000,
+          "baseline": 70001
+        },
         "samurai": {
           "display": "S.a.m.u.r.a.i.",
           "profile": "https://remanga.org/user/396925/about",
@@ -1407,15 +1425,6 @@
           "current": 74000,
           "weekly": 0,
           "baseline": 74000
-        },
-        "aggressive": {
-          "display": "-AGGRESSIVE-",
-          "profile": "https://remanga.org/user/1939125/about",
-          "avatar": "avatars/aggressive.jpg",
-          "initial": 7750,
-          "current": 70500,
-          "weekly": 0,
-          "baseline": 70500
         },
         "jacksaifer": {
           "display": "JackSaifer",
@@ -1443,15 +1452,6 @@
           "current": 71100,
           "weekly": 750,
           "baseline": 70350
-        },
-        "dpygчitatelei": {
-          "display": "Друг_Читателей",
-          "profile": "https://remanga.org/user/616372/about",
-          "avatar": "avatars/dpygчitatelei.jpg",
-          "initial": 10000,
-          "current": 70001,
-          "weekly": 0,
-          "baseline": 70001
         },
         "samurafs": {
           "display": "SamuraFs",
@@ -2011,8 +2011,8 @@
           "profile": "https://remanga.org/user/267997/about",
           "avatar": "avatars/globus136.jpg",
           "initial": 60460,
-          "current": 210000,
-          "weekly": 0,
+          "current": 220000,
+          "weekly": 10000,
           "baseline": 210000
         },
         "luksis": {
@@ -2041,6 +2041,15 @@
           "current": 71522,
           "weekly": 0,
           "baseline": 71522
+        },
+        "attri": {
+          "display": "Attri",
+          "profile": "https://remanga.org/user/46078/about",
+          "avatar": "avatars/attri.jpg",
+          "initial": 50000,
+          "current": 86554,
+          "weekly": 25870,
+          "baseline": 60684
         },
         "he1emont": {
           "display": "He1emont",
@@ -2105,14 +2114,14 @@
           "weekly": 0,
           "baseline": 35294
         },
-        "attri": {
-          "display": "Attri",
-          "profile": "https://remanga.org/user/46078/about",
-          "avatar": "avatars/attri.jpg",
-          "initial": 50000,
-          "current": 60684,
-          "weekly": 0,
-          "baseline": 60684
+        "zeev": {
+          "display": "Zeev",
+          "profile": "https://remanga.org/user/93443/about",
+          "avatar": "avatars/zeev.jpg",
+          "initial": 11660,
+          "current": 20983,
+          "weekly": 4302,
+          "baseline": 16681
         },
         "strayker5421": {
           "display": "Strayker5421",
@@ -2149,15 +2158,6 @@
           "current": 9507,
           "weekly": 0,
           "baseline": 9507
-        },
-        "zeev": {
-          "display": "Zeev",
-          "profile": "https://remanga.org/user/93443/about",
-          "avatar": "avatars/zeev.jpg",
-          "initial": 11660,
-          "current": 16681,
-          "weekly": 0,
-          "baseline": 16681
         },
         "mыslь": {
           "display": "Мысль",
@@ -2222,6 +2222,15 @@
           "weekly": 0,
           "baseline": 1558
         },
+        "leda": {
+          "display": "Leda",
+          "profile": "https://remanga.org/user/282600/about",
+          "avatar": "avatars/leda.jpg",
+          "initial": 54940,
+          "current": 55327,
+          "weekly": 332,
+          "baseline": 54995
+        },
         "milыikoxai": {
           "display": "МилыйКохай",
           "profile": "https://remanga.org/user/45081/about",
@@ -2248,15 +2257,6 @@
           "current": 8958,
           "weekly": 0,
           "baseline": 8958
-        },
-        "leda": {
-          "display": "Leda",
-          "profile": "https://remanga.org/user/282600/about",
-          "avatar": "avatars/leda.jpg",
-          "initial": 54940,
-          "current": 54995,
-          "weekly": 0,
-          "baseline": 54995
         },
         "elduck": {
           "display": "El_Duck",
@@ -2404,8 +2404,8 @@
         },
         "bogoпodobnыiᅠssar": {
           "display": "БогоподобныйㅤSсаr",
-          "profile": "https://remanga.org/user/896759/about",
-          "avatar": "avatars/bogoпodobnыiᅠssar.jpg",
+          "profile": "https://remanga.org",
+          "avatar": "avatars/placeholder.jpg",
           "initial": 69,
           "current": 69,
           "weekly": 0,
@@ -2438,8 +2438,8 @@
           "profile": "https://remanga.org/user/372102/about",
           "avatar": "avatars/chitandael.jpg",
           "initial": 19750,
-          "current": 109797,
-          "weekly": 0,
+          "current": 113722,
+          "weekly": 3925,
           "baseline": 109797
         },
         "maksimbybnov": {
@@ -2447,8 +2447,8 @@
           "profile": "https://remanga.org/user/3503844/about",
           "avatar": "avatars/maksimbybnov.jpg",
           "initial": 4000,
-          "current": 89000,
-          "weekly": 0,
+          "current": 91000,
+          "weekly": 2000,
           "baseline": 89000
         },
         "ewobserver": {
@@ -2456,8 +2456,8 @@
           "profile": "https://remanga.org/user/141395/about",
           "avatar": "avatars/ewobserver.jpg",
           "initial": 155,
-          "current": 77609,
-          "weekly": 6742,
+          "current": 86065,
+          "weekly": 15198,
           "baseline": 70867
         },
         "saitama": {
@@ -2487,6 +2487,15 @@
           "weekly": 0,
           "baseline": 41006
         },
+        "akiragame": {
+          "display": "AkiraGame",
+          "profile": "https://remanga.org/user/1714962/about",
+          "avatar": "avatars/akiragame.jpg",
+          "initial": 2720,
+          "current": 22418,
+          "weekly": 4658,
+          "baseline": 17760
+        },
         "iopm": {
           "display": "Йорм",
           "profile": "https://remanga.org/user/208257/about",
@@ -2495,15 +2504,6 @@
           "current": 20172,
           "weekly": 0,
           "baseline": 20172
-        },
-        "akiragame": {
-          "display": "AkiraGame",
-          "profile": "https://remanga.org/user/1714962/about",
-          "avatar": "avatars/akiragame.jpg",
-          "initial": 2720,
-          "current": 17760,
-          "weekly": 0,
-          "baseline": 17760
         },
         "ronin74": {
           "display": "Ronin74",

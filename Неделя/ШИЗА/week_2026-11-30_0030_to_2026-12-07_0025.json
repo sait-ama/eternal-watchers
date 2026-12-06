@@ -13,8 +13,8 @@
       "profile": "https://remanga.org/user/267997/about",
       "avatar": "avatars/globus136.jpg",
       "initial": 60460,
-      "current": 210000,
-      "weekly": 0,
+      "current": 220000,
+      "weekly": 10000,
       "baseline": 210000
     },
     "luksis": {
@@ -43,6 +43,15 @@
       "current": 71522,
       "weekly": 0,
       "baseline": 71522
+    },
+    "attri": {
+      "display": "Attri",
+      "profile": "https://remanga.org/user/46078/about",
+      "avatar": "avatars/attri.jpg",
+      "initial": 50000,
+      "current": 86554,
+      "weekly": 25870,
+      "baseline": 60684
     },
     "he1emont": {
       "display": "He1emont",
@@ -107,14 +116,14 @@
       "weekly": 0,
       "baseline": 35294
     },
-    "attri": {
-      "display": "Attri",
-      "profile": "https://remanga.org/user/46078/about",
-      "avatar": "avatars/attri.jpg",
-      "initial": 50000,
-      "current": 60684,
-      "weekly": 0,
-      "baseline": 60684
+    "zeev": {
+      "display": "Zeev",
+      "profile": "https://remanga.org/user/93443/about",
+      "avatar": "avatars/zeev.jpg",
+      "initial": 11660,
+      "current": 20983,
+      "weekly": 4302,
+      "baseline": 16681
     },
     "strayker5421": {
       "display": "Strayker5421",
@@ -151,15 +160,6 @@
       "current": 9507,
       "weekly": 0,
       "baseline": 9507
-    },
-    "zeev": {
-      "display": "Zeev",
-      "profile": "https://remanga.org/user/93443/about",
-      "avatar": "avatars/zeev.jpg",
-      "initial": 11660,
-      "current": 16681,
-      "weekly": 0,
-      "baseline": 16681
     },
     "mыslь": {
       "display": "Мысль",
@@ -224,6 +224,15 @@
       "weekly": 0,
       "baseline": 1558
     },
+    "leda": {
+      "display": "Leda",
+      "profile": "https://remanga.org/user/282600/about",
+      "avatar": "avatars/leda.jpg",
+      "initial": 54940,
+      "current": 55327,
+      "weekly": 332,
+      "baseline": 54995
+    },
     "milыikoxai": {
       "display": "МилыйКохай",
       "profile": "https://remanga.org/user/45081/about",
@@ -250,15 +259,6 @@
       "current": 8958,
       "weekly": 0,
       "baseline": 8958
-    },
-    "leda": {
-      "display": "Leda",
-      "profile": "https://remanga.org/user/282600/about",
-      "avatar": "avatars/leda.jpg",
-      "initial": 54940,
-      "current": 54995,
-      "weekly": 0,
-      "baseline": 54995
     },
     "elduck": {
       "display": "El_Duck",
@@ -406,8 +406,8 @@
     },
     "bogoпodobnыiᅠssar": {
       "display": "БогоподобныйㅤSсаr",
-      "profile": "https://remanga.org/user/896759/about",
-      "avatar": "avatars/bogoпodobnыiᅠssar.jpg",
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
       "initial": 69,
       "current": 69,
       "weekly": 0,

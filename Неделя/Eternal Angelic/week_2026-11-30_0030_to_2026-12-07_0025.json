@@ -31,8 +31,8 @@
       "profile": "https://remanga.org/user/372102/about",
       "avatar": "avatars/chitandael.jpg",
       "initial": 19750,
-      "current": 109797,
-      "weekly": 0,
+      "current": 113722,
+      "weekly": 3925,
       "baseline": 109797
     },
     "maksimbybnov": {
@@ -40,8 +40,8 @@
       "profile": "https://remanga.org/user/3503844/about",
       "avatar": "avatars/maksimbybnov.jpg",
       "initial": 4000,
-      "current": 89000,
-      "weekly": 0,
+      "current": 91000,
+      "weekly": 2000,
       "baseline": 89000
     },
     "ewobserver": {
@@ -49,8 +49,8 @@
       "profile": "https://remanga.org/user/141395/about",
       "avatar": "avatars/ewobserver.jpg",
       "initial": 155,
-      "current": 77609,
-      "weekly": 6742,
+      "current": 86065,
+      "weekly": 15198,
       "baseline": 70867
     },
     "saitama": {
@@ -80,6 +80,15 @@
       "weekly": 0,
       "baseline": 41006
     },
+    "akiragame": {
+      "display": "AkiraGame",
+      "profile": "https://remanga.org/user/1714962/about",
+      "avatar": "avatars/akiragame.jpg",
+      "initial": 2720,
+      "current": 22418,
+      "weekly": 4658,
+      "baseline": 17760
+    },
     "iopm": {
       "display": "Йорм",
       "profile": "https://remanga.org/user/208257/about",
@@ -88,15 +97,6 @@
       "current": 20172,
       "weekly": 0,
       "baseline": 20172
-    },
-    "akiragame": {
-      "display": "AkiraGame",
-      "profile": "https://remanga.org/user/1714962/about",
-      "avatar": "avatars/akiragame.jpg",
-      "initial": 2720,
-      "current": 17760,
-      "weekly": 0,
-      "baseline": 17760
     },
     "ronin74": {
       "display": "Ronin74",
