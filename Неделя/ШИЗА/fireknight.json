@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/1280571/about",
       "avatar": "avatars/fireknight.jpg",
       "ts": "2026-12-07T00:29:13.391980+03:00"
+    },
+    {
+      "start_key": "2026-12-07_0030",
+      "end_key": "2026-12-14_0025",
+      "baseline": 48500,
+      "min_seen": 48500,
+      "current": 48500,
+      "weekly": 0,
+      "period_ru": "с 07.12 по 14.12",
+      "guild": "ШИЗА",
+      "display": "_Fire_Knight_",
+      "profile": "https://remanga.org/user/1280571/about",
+      "avatar": "avatars/fireknight.jpg",
+      "ts": "2026-12-07T00:34:13.384388+03:00"
     }
   ]
 }

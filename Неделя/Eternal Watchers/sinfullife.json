@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/1632223/about",
       "avatar": "avatars/sinfullife.jpg",
       "ts": "2026-12-07T00:29:10.669760+03:00"
+    },
+    {
+      "start_key": "2026-12-07_0030",
+      "end_key": "2026-12-14_0025",
+      "baseline": 31770,
+      "min_seen": 31770,
+      "current": 31770,
+      "weekly": 0,
+      "period_ru": "с 07.12 по 14.12",
+      "guild": "Eternal Watchers",
+      "display": "SinfulLife",
+      "profile": "https://remanga.org/user/1632223/about",
+      "avatar": "avatars/sinfullife.jpg",
+      "ts": "2026-12-07T00:34:10.665938+03:00"
     }
   ]
 }

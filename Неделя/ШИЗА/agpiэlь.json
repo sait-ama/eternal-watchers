@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/324581/about",
       "avatar": "avatars/agpiэlь.jpg",
       "ts": "2026-12-07T00:29:13.391980+03:00"
+    },
+    {
+      "start_key": "2026-12-07_0030",
+      "end_key": "2026-12-14_0025",
+      "baseline": 14002,
+      "min_seen": 14002,
+      "current": 14002,
+      "weekly": 0,
+      "period_ru": "с 07.12 по 14.12",
+      "guild": "ШИЗА",
+      "display": "Агриэль",
+      "profile": "https://remanga.org/user/324581/about",
+      "avatar": "avatars/agpiэlь.jpg",
+      "ts": "2026-12-07T00:34:13.384388+03:00"
     }
   ]
 }

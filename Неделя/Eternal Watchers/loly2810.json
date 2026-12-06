@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/732690/about",
       "avatar": "avatars/loly2810.jpg",
       "ts": "2026-12-07T00:29:10.669760+03:00"
+    },
+    {
+      "start_key": "2026-12-07_0030",
+      "end_key": "2026-12-14_0025",
+      "baseline": 36430,
+      "min_seen": 36430,
+      "current": 36430,
+      "weekly": 0,
+      "period_ru": "с 07.12 по 14.12",
+      "guild": "Eternal Watchers",
+      "display": "Loly2810",
+      "profile": "https://remanga.org/user/732690/about",
+      "avatar": "avatars/loly2810.jpg",
+      "ts": "2026-12-07T00:34:10.665938+03:00"
     }
   ]
 }

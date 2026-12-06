@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/133044/about",
       "avatar": "avatars/별팽귀.jpg",
       "ts": "2026-12-07T00:29:10.669760+03:00"
+    },
+    {
+      "start_key": "2026-12-07_0030",
+      "end_key": "2026-12-14_0025",
+      "baseline": 49398,
+      "min_seen": 49398,
+      "current": 49398,
+      "weekly": 0,
+      "period_ru": "с 07.12 по 14.12",
+      "guild": "Eternal Watchers",
+      "display": "별팽귀",
+      "profile": "https://remanga.org/user/133044/about",
+      "avatar": "avatars/별팽귀.jpg",
+      "ts": "2026-12-07T00:34:10.665938+03:00"
     }
   ]
 }
