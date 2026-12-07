@@ -2442,6 +2442,15 @@
           "weekly": 0,
           "baseline": 113722
         },
+        "ewobserver": {
+          "display": "EW_OBSERVER",
+          "profile": "https://remanga.org/user/141395/about",
+          "avatar": "avatars/ewobserver.jpg",
+          "initial": 155,
+          "current": 88179,
+          "weekly": 2114,
+          "baseline": 86065
+        },
         "maksimbybnov": {
           "display": "МаксимБубнов",
           "profile": "https://remanga.org/user/3503844/about",
@@ -2450,15 +2459,6 @@
           "current": 91000,
           "weekly": 0,
           "baseline": 91000
-        },
-        "ewobserver": {
-          "display": "EW_OBSERVER",
-          "profile": "https://remanga.org/user/141395/about",
-          "avatar": "avatars/ewobserver.jpg",
-          "initial": 155,
-          "current": 86065,
-          "weekly": 0,
-          "baseline": 86065
         },
         "saitama": {
           "display": "Сайтама",
