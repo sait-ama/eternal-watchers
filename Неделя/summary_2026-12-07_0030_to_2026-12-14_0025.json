@@ -1777,6 +1777,15 @@
           "weekly": 0,
           "baseline": 35711
         },
+        "alienate": {
+          "display": "Alienate",
+          "profile": "https://remanga.org/user/784489/about",
+          "avatar": "avatars/alienate.jpg",
+          "initial": 4000,
+          "current": 31800,
+          "weekly": 1800,
+          "baseline": 30000
+        },
         "bigmen07": {
           "display": "BigMen07",
           "profile": "https://remanga.org/user/486583/about",
@@ -1821,15 +1830,6 @@
           "current": 26500,
           "weekly": 0,
           "baseline": 26500
-        },
-        "alienate": {
-          "display": "Alienate",
-          "profile": "https://remanga.org/user/784489/about",
-          "avatar": "avatars/alienate.jpg",
-          "initial": 4000,
-          "current": 30000,
-          "weekly": 0,
-          "baseline": 30000
         },
         "kaizaki": {
           "display": "Kaizaki",
