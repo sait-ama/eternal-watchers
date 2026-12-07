@@ -1165,6 +1165,15 @@
           "weekly": 0,
           "baseline": 170995
         },
+        "nanash": {
+          "display": "NANASH",
+          "profile": "https://remanga.org/user/742164/about",
+          "avatar": "avatars/nanash.jpg",
+          "initial": 24000,
+          "current": 180003,
+          "weekly": 4000,
+          "baseline": 176003
+        },
         "so1omoon": {
           "display": "So1oMooN",
           "profile": "https://remanga.org/user/102035/about",
@@ -1173,15 +1182,6 @@
           "current": 163620,
           "weekly": 1089,
           "baseline": 162531
-        },
-        "nanash": {
-          "display": "NANASH",
-          "profile": "https://remanga.org/user/742164/about",
-          "avatar": "avatars/nanash.jpg",
-          "initial": 24000,
-          "current": 176003,
-          "weekly": 0,
-          "baseline": 176003
         },
         "trillo": {
           "display": "Trillo",
