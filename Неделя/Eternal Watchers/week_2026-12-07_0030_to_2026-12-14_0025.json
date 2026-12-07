@@ -278,6 +278,15 @@
       "weekly": 0,
       "baseline": 44619
     },
+    "midwey": {
+      "display": "Midwey",
+      "profile": "https://remanga.org/user/349055/about",
+      "avatar": "avatars/midwey.jpg",
+      "initial": 13000,
+      "current": 51029,
+      "weekly": 10000,
+      "baseline": 41029
+    },
     "darqee": {
       "display": "DarQee",
       "profile": "https://remanga.org/user/2234201/about",
@@ -394,15 +403,6 @@
       "current": 60820,
       "weekly": 0,
       "baseline": 60820
-    },
-    "midwey": {
-      "display": "Midwey",
-      "profile": "https://remanga.org/user/349055/about",
-      "avatar": "avatars/midwey.jpg",
-      "initial": 13000,
-      "current": 41029,
-      "weekly": 0,
-      "baseline": 41029
     },
     "dergauss": {
       "display": "Dergauss",
