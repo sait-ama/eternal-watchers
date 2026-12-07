@@ -860,14 +860,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 95486,
       "min_seen": 95486,
-      "current": 95486,
-      "weekly": 0,
+      "current": 96486,
+      "weekly": 1000,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Demonic",
       "display": "Nirol",
       "profile": "https://remanga.org/user/1450372/about",
       "avatar": "avatars/nirol.jpg",
-      "ts": "2026-12-07T16:09:12.813652+03:00"
+      "ts": "2026-12-07T16:14:12.878181+03:00"
     }
   ]
 }
