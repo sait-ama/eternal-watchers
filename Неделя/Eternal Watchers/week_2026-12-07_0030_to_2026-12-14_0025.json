@@ -710,6 +710,15 @@
       "weekly": 0,
       "baseline": 61999
     },
+    "whiteflower": {
+      "display": "WhitеFlower",
+      "profile": "https://remanga.org/user/767041/about",
+      "avatar": "avatars/whiteflower.jpg",
+      "initial": 31000,
+      "current": 43995,
+      "weekly": 13000,
+      "baseline": 30995
+    },
     "vladsпididi": {
       "display": "Влад_Спидиди",
       "profile": "https://remanga.org/user/10999/about",
@@ -1078,15 +1087,6 @@
       "current": 4000,
       "weekly": 0,
       "baseline": 4000
-    },
-    "whiteflower": {
-      "display": "WhitеFlower",
-      "profile": "https://remanga.org/user/767041/about",
-      "avatar": "avatars/whiteflower.jpg",
-      "initial": 31000,
-      "current": 30995,
-      "weekly": 0,
-      "baseline": 30995
     },
     "reyrivman": {
       "display": "-ReyRivman-",
