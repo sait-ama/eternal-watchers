@@ -377,6 +377,15 @@
       "weekly": 0,
       "baseline": 69237
     },
+    "justea": {
+      "display": "Justea",
+      "profile": "https://remanga.org/user/911857/about",
+      "avatar": "avatars/justea.jpg",
+      "initial": 0,
+      "current": 53500,
+      "weekly": 1000,
+      "baseline": 52500
+    },
     "whitewold": {
       "display": "WhiteWold",
       "profile": "https://remanga.org/user/609928/about",
@@ -385,15 +394,6 @@
       "current": 53500,
       "weekly": 0,
       "baseline": 53500
-    },
-    "justea": {
-      "display": "Justea",
-      "profile": "https://remanga.org/user/911857/about",
-      "avatar": "avatars/justea.jpg",
-      "initial": 0,
-      "current": 52500,
-      "weekly": 0,
-      "baseline": 52500
     },
     "leyley": {
       "display": "Ley-Ley",
