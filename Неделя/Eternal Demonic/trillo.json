@@ -860,14 +860,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 158001,
       "min_seen": 158001,
-      "current": 158001,
-      "weekly": 0,
+      "current": 159001,
+      "weekly": 1000,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Demonic",
       "display": "Trillo",
       "profile": "https://remanga.org/user/207200/about",
       "avatar": "avatars/trillo.jpg",
-      "ts": "2026-12-09T23:54:14.660371+03:00"
+      "ts": "2026-12-09T23:59:16.047452+03:00"
     }
   ]
 }
