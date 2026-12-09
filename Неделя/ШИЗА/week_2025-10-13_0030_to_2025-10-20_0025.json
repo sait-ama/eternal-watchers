@@ -242,15 +242,6 @@
       "weekly": 0,
       "baseline": 6760
     },
-    "lionia": {
-      "display": "Lionia",
-      "profile": "https://remanga.org/user/3122198/about",
-      "avatar": "avatars/lionia.jpg",
-      "initial": 6490,
-      "current": 6490,
-      "weekly": 0,
-      "baseline": 6490
-    },
     "b@rmaley": {
       "display": "B@rmaley",
       "profile": "https://remanga.org/user/727624/about",
@@ -529,6 +520,15 @@
       "current": 12500,
       "weekly": 0,
       "baseline": 12500
+    },
+    "deleted312219867073e48f0e3410a": {
+      "display": "deleted_3122198_67073e48f0e3410a",
+      "profile": "https://remanga.org/user/3122198/about",
+      "avatar": "avatars/lionia.jpg",
+      "initial": 6490,
+      "current": 6490,
+      "weekly": 0,
+      "baseline": 6490
     }
   }
 }
