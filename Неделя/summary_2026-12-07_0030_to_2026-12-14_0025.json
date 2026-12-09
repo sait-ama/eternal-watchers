@@ -2177,15 +2177,6 @@
           "weekly": 0,
           "baseline": 8000
         },
-        "deleted312219867073e48f0e3410a": {
-          "display": "deleted_3122198_67073e48f0e3410a",
-          "profile": "https://remanga.org/user/3122198/about",
-          "avatar": "avatars/placeholder.jpg",
-          "initial": 6490,
-          "current": 8755,
-          "weekly": 0,
-          "baseline": 8755
-        },
         "yuvalt": {
           "display": "Yuval-T",
           "profile": "https://remanga.org/user/445257/about",
@@ -2365,6 +2356,15 @@
           "current": 57435,
           "weekly": 0,
           "baseline": 57435
+        },
+        "deleted312219867073e48f0e3410a": {
+          "display": "deleted_3122198_67073e48f0e3410a",
+          "profile": "https://remanga.org",
+          "avatar": "avatars/placeholder.jpg",
+          "initial": 6490,
+          "current": 6490,
+          "weekly": 0,
+          "baseline": 8755
         },
         "pepeopello": {
           "display": "Pepeopello",
