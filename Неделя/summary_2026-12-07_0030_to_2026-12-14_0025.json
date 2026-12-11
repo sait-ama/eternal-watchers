@@ -1255,6 +1255,15 @@
           "weekly": 0,
           "baseline": 100639
         },
+        "dolinapekisetynь": {
+          "display": "ДолинаРекиСетунь",
+          "profile": "https://remanga.org/user/24432/about",
+          "avatar": "avatars/dolinapekisetynь.jpg",
+          "initial": 21750,
+          "current": 106531,
+          "weekly": 5400,
+          "baseline": 101131
+        },
         "taпka66": {
           "display": "Тапка66",
           "profile": "https://remanga.org/user/1196239/about",
@@ -1263,15 +1272,6 @@
           "current": 84500,
           "weekly": 1500,
           "baseline": 83000
-        },
-        "dolinapekisetynь": {
-          "display": "ДолинаРекиСетунь",
-          "profile": "https://remanga.org/user/24432/about",
-          "avatar": "avatars/dolinapekisetynь.jpg",
-          "initial": 21750,
-          "current": 106031,
-          "weekly": 4900,
-          "baseline": 101131
         },
         "marlya": {
           "display": "MarLya",
