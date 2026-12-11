@@ -832,14 +832,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 2000,
       "min_seen": 2000,
-      "current": 2000,
+      "current": 0,
       "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Angelic",
       "display": "-Nix-",
-      "profile": "https://remanga.org/user/46754/about",
-      "avatar": "avatars/nix.jpg",
-      "ts": "2026-12-11T16:24:54.469312+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-11T16:35:14.520615+03:00"
     }
   ]
 }
