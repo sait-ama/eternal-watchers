@@ -860,14 +860,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 218636,
       "min_seen": 218636,
-      "current": 218636,
+      "current": 77750,
       "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Watchers",
       "display": "_festashka_",
-      "profile": "https://remanga.org/user/199911/about",
-      "avatar": "avatars/festashka.jpg",
-      "ts": "2026-12-11T15:09:17.690046+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-11T15:14:36.942978+03:00"
     }
   ]
 }
