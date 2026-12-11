@@ -538,14 +538,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 50000,
       "min_seen": 50000,
-      "current": 50000,
+      "current": 5500,
       "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Angelic",
       "display": "EW.DG_Ham021",
-      "profile": "https://remanga.org/user/27288/about",
-      "avatar": "avatars/ewdgham021.jpg",
-      "ts": "2026-12-11T18:59:24.887715+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-11T19:04:49.662932+03:00"
     }
   ]
 }
