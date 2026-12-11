@@ -860,14 +860,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 30995,
       "min_seen": 30995,
-      "current": 31000,
-      "weekly": 5,
+      "current": 44995,
+      "weekly": 14000,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Watchers",
       "display": "WhitеFlower",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-11T16:35:11.339880+03:00"
+      "profile": "https://remanga.org/user/767041/about",
+      "avatar": "avatars/whiteflower.jpg",
+      "ts": "2026-12-11T16:44:57.791469+03:00"
     }
   ]
 }

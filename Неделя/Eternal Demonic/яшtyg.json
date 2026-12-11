@@ -804,14 +804,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 145459,
       "min_seen": 145459,
-      "current": 145459,
+      "current": 0,
       "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Demonic",
       "display": "Яштуг",
-      "profile": "https://remanga.org/user/1317566/about",
-      "avatar": "avatars/яшtyg.jpg",
-      "ts": "2026-12-11T16:35:12.858309+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-11T16:44:59.091163+03:00"
     }
   ]
 }
