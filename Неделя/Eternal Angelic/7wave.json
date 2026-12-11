@@ -832,14 +832,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 6249,
       "min_seen": 6249,
-      "current": 6249,
+      "current": 3500,
       "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Angelic",
       "display": "7Wave",
-      "profile": "https://remanga.org/user/54424/about",
-      "avatar": "avatars/7wave.jpg",
-      "ts": "2026-12-11T20:14:22.252541+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-11T20:19:33.141717+03:00"
     }
   ]
 }
