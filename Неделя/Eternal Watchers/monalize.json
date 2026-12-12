@@ -860,14 +860,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 54703,
       "min_seen": 54703,
-      "current": 36700,
+      "current": 54703,
       "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Watchers",
       "display": "MonaLize",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-12T15:09:22.477339+03:00"
+      "profile": "https://remanga.org/user/809195/about",
+      "avatar": "avatars/monalize.jpg",
+      "ts": "2026-12-12T15:14:20.103113+03:00"
     }
   ]
 }
