@@ -860,14 +860,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 20672,
       "min_seen": 20672,
-      "current": 20672,
+      "current": 5000,
       "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Watchers",
       "display": "katsu_ew",
-      "profile": "https://remanga.org/user/3332888/about",
-      "avatar": "avatars/katsuew.jpg",
-      "ts": "2026-12-12T12:09:16.240251+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-12T12:14:56.817953+03:00"
     }
   ]
 }
