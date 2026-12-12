@@ -706,14 +706,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 23000,
       "min_seen": 23000,
-      "current": 23000,
+      "current": 0,
       "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Demonic",
       "display": "Dutif",
-      "profile": "https://remanga.org/user/1896012/about",
-      "avatar": "avatars/dutif.jpg",
-      "ts": "2026-12-12T13:54:23.537556+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-12T13:59:38.983819+03:00"
     }
   ]
 }
