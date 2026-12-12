@@ -860,14 +860,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 101131,
       "min_seen": 101131,
-      "current": 106531,
-      "weekly": 5400,
+      "current": 21750,
+      "weekly": 0,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Demonic",
       "display": "ДолинаРекиСетунь",
-      "profile": "https://remanga.org/user/24432/about",
-      "avatar": "avatars/dolinapekisetynь.jpg",
-      "ts": "2026-12-12T14:49:18.716687+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-12T14:54:49.693321+03:00"
     }
   ]
 }
