@@ -860,14 +860,14 @@
       "end_key": "2026-12-14_0025",
       "baseline": 11227,
       "min_seen": 11227,
-      "current": 11227,
-      "weekly": 0,
+      "current": 11230,
+      "weekly": 3,
       "period_ru": "с 07.12 по 14.12",
       "guild": "Eternal Watchers",
       "display": "Lesto",
-      "profile": "https://remanga.org/user/2909/about",
-      "avatar": "avatars/lesto.jpg",
-      "ts": "2026-12-12T10:04:17.906611+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-12T10:09:34.817616+03:00"
     }
   ]
 }
