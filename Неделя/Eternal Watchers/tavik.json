@@ -868,6 +868,20 @@
       "profile": "https://remanga.org/user/72974/about",
       "avatar": "avatars/tavik.jpg",
       "ts": "2026-12-14T00:29:12.053637+03:00"
+    },
+    {
+      "start_key": "2026-12-14_0030",
+      "end_key": "2026-12-21_0025",
+      "baseline": 61999,
+      "min_seen": 61999,
+      "current": 61999,
+      "weekly": 0,
+      "period_ru": "с 14.12 по 21.12",
+      "guild": "Eternal Watchers",
+      "display": "Tavik",
+      "profile": "https://remanga.org/user/72974/about",
+      "avatar": "avatars/tavik.jpg",
+      "ts": "2026-12-14T00:34:11.882443+03:00"
     }
   ]
 }

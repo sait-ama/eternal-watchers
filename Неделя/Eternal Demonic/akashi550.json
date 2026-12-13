@@ -868,6 +868,20 @@
       "profile": "https://remanga.org/user/617426/about",
       "avatar": "avatars/akashi550.jpg",
       "ts": "2026-12-14T00:29:14.335057+03:00"
+    },
+    {
+      "start_key": "2026-12-14_0030",
+      "end_key": "2026-12-21_0025",
+      "baseline": 174995,
+      "min_seen": 174995,
+      "current": 174995,
+      "weekly": 0,
+      "period_ru": "с 14.12 по 21.12",
+      "guild": "Eternal Demonic",
+      "display": "Akashi550",
+      "profile": "https://remanga.org/user/617426/about",
+      "avatar": "avatars/akashi550.jpg",
+      "ts": "2026-12-14T00:34:14.285432+03:00"
     }
   ]
 }

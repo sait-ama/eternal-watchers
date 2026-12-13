@@ -868,6 +868,20 @@
       "profile": "https://remanga.org/user/264468/about",
       "avatar": "avatars/bluefish.jpg",
       "ts": "2026-12-14T00:29:12.053637+03:00"
+    },
+    {
+      "start_key": "2026-12-14_0030",
+      "end_key": "2026-12-21_0025",
+      "baseline": 62505,
+      "min_seen": 62505,
+      "current": 62505,
+      "weekly": 0,
+      "period_ru": "с 14.12 по 21.12",
+      "guild": "Eternal Watchers",
+      "display": "Blue__fish",
+      "profile": "https://remanga.org/user/264468/about",
+      "avatar": "avatars/bluefish.jpg",
+      "ts": "2026-12-14T00:34:11.882443+03:00"
     }
   ]
 }

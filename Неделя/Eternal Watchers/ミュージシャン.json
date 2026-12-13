@@ -868,6 +868,20 @@
       "profile": "https://remanga.org/user/938359/about",
       "avatar": "avatars/ミュージシャン.jpg",
       "ts": "2026-12-14T00:29:12.053637+03:00"
+    },
+    {
+      "start_key": "2026-12-14_0030",
+      "end_key": "2026-12-21_0025",
+      "baseline": 200000,
+      "min_seen": 200000,
+      "current": 200000,
+      "weekly": 0,
+      "period_ru": "с 14.12 по 21.12",
+      "guild": "Eternal Watchers",
+      "display": "ミュージシャン",
+      "profile": "https://remanga.org/user/938359/about",
+      "avatar": "avatars/ミュージシャン.jpg",
+      "ts": "2026-12-14T00:34:11.882443+03:00"
     }
   ]
 }
