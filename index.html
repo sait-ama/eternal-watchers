@@ -131,7 +131,7 @@ header{text-align:center;padding:10px}
 <body>
 <header>
 <a href="https://eternal-watchers.com/" target="_blank" class="pixel-btn">⚔️ Пиксельбатл</a>
-<div>Последнее обновление: 13.12.2026 11:44 (МСК)</div>
+<div>Последнее обновление: 13.12.2026 11:49 (МСК)</div>
 </header>
 <div class="tabs">
   <button class="tab-btn active" data-target="tab1">Eternal Watchers</button>
@@ -4437,6 +4437,23 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
     return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   }
 
+  const RANK_ORDER = {
+    rank_re: 0,
+    rank_s: 1,
+    rank_a: 2,
+    rank_b: 3,
+    rank_c: 4,
+    rank_d: 5,
+    rank_e: 6,
+    rank_f: 7,
+    rank_ev: 8
+  };
+
+  function rankWeight(card){
+    const r = (card.rarity || '').toLowerCase();
+    return Object.prototype.hasOwnProperty.call(RANK_ORDER, r) ? RANK_ORDER[r] : 99;
+  }
+
   function matchesTitle(card, q){
     if(!q) return true;
     const m = (card.manga || '').toLowerCase();
@@ -4498,6 +4515,11 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
             found.push({card: c, owner: info.display || item.display || ''});
           }
         });
+      });
+      found.sort((a, b)=>{
+        const rw = rankWeight(a.card) - rankWeight(b.card);
+        if(rw !== 0) return rw;
+        return (Number(b.card.id) || 0) - (Number(a.card.id) || 0);
       });
       titleSearchCount.textContent = `Найдено: ${found.length}`;
       if(!found.length){
