@@ -170,6 +170,15 @@
       "weekly": 0,
       "baseline": 84019
     },
+    "kost9n": {
+      "display": "KOST9N",
+      "profile": "https://remanga.org/user/48794/about",
+      "avatar": "avatars/kost9n.jpg",
+      "initial": 11000,
+      "current": 82655,
+      "weekly": 1000,
+      "baseline": 81655
+    },
     "vallynor": {
       "display": "Vallynor",
       "profile": "https://remanga.org/user/876246/about",
@@ -187,15 +196,6 @@
       "current": 80000,
       "weekly": 0,
       "baseline": 80000
-    },
-    "kost9n": {
-      "display": "KOST9N",
-      "profile": "https://remanga.org/user/48794/about",
-      "avatar": "avatars/kost9n.jpg",
-      "initial": 11000,
-      "current": 81655,
-      "weekly": 0,
-      "baseline": 81655
     },
     "cracker7": {
       "display": "Cracker_7",

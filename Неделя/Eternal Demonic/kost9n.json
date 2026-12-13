@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 81655,
       "min_seen": 81655,
-      "current": 81655,
-      "weekly": 0,
+      "current": 82655,
+      "weekly": 1000,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Demonic",
       "display": "KOST9N",
       "profile": "https://remanga.org/user/48794/about",
       "avatar": "avatars/kost9n.jpg",
-      "ts": "2026-12-14T01:19:13.408204+03:00"
+      "ts": "2026-12-14T01:24:12.011982+03:00"
     }
   ]
 }
