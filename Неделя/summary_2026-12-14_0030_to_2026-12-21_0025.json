@@ -1246,6 +1246,15 @@
           "weekly": 0,
           "baseline": 105000
         },
+        "dolinapekisetynь": {
+          "display": "ДолинаРекиСетунь",
+          "profile": "https://remanga.org/user/24432/about",
+          "avatar": "avatars/dolinapekisetynь.jpg",
+          "initial": 21750,
+          "current": 107931,
+          "weekly": 700,
+          "baseline": 107231
+        },
         "izdatelь": {
           "display": "Издатель",
           "profile": "https://remanga.org/user/2439923/about",
@@ -1254,15 +1263,6 @@
           "current": 100639,
           "weekly": 0,
           "baseline": 100639
-        },
-        "dolinapekisetynь": {
-          "display": "ДолинаРекиСетунь",
-          "profile": "https://remanga.org/user/24432/about",
-          "avatar": "avatars/dolinapekisetynь.jpg",
-          "initial": 21750,
-          "current": 107231,
-          "weekly": 0,
-          "baseline": 107231
         },
         "taпka66": {
           "display": "Тапка66",
