@@ -107,6 +107,15 @@
       "weekly": 0,
       "baseline": 20600
     },
+    "zeev": {
+      "display": "Zeev",
+      "profile": "https://remanga.org/user/93443/about",
+      "avatar": "avatars/zeev.jpg",
+      "initial": 11660,
+      "current": 24797,
+      "weekly": 3814,
+      "baseline": 20983
+    },
     "lest": {
       "display": "Ле-Ст",
       "profile": "https://remanga.org/user/800159/about",
@@ -115,15 +124,6 @@
       "current": 35294,
       "weekly": 0,
       "baseline": 35294
-    },
-    "zeev": {
-      "display": "Zeev",
-      "profile": "https://remanga.org/user/93443/about",
-      "avatar": "avatars/zeev.jpg",
-      "initial": 11660,
-      "current": 20983,
-      "weekly": 0,
-      "baseline": 20983
     },
     "strayker5421": {
       "display": "Strayker5421",
