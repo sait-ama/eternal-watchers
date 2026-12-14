@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 1999,
       "min_seen": 1999,
-      "current": 1999,
-      "weekly": 0,
+      "current": 2000,
+      "weekly": 1,
       "period_ru": "с 14.12 по 21.12",
       "guild": "ШИЗА",
       "display": "Pepeopello",
-      "profile": "https://remanga.org/user/1111476/about",
-      "avatar": "avatars/pepeopello.jpg",
-      "ts": "2026-12-14T11:09:24.223172+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-14T11:15:17.259556+03:00"
     }
   ]
 }
