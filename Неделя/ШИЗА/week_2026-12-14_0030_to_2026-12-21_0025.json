@@ -161,6 +161,15 @@
       "weekly": 0,
       "baseline": 9507
     },
+    "leda": {
+      "display": "Leda",
+      "profile": "https://remanga.org/user/282600/about",
+      "avatar": "avatars/leda.jpg",
+      "initial": 54940,
+      "current": 60124,
+      "weekly": 4797,
+      "baseline": 55327
+    },
     "mыslь": {
       "display": "Мысль",
       "profile": "https://remanga.org/user/651106/about",
@@ -214,15 +223,6 @@
       "current": 1558,
       "weekly": 0,
       "baseline": 1558
-    },
-    "leda": {
-      "display": "Leda",
-      "profile": "https://remanga.org/user/282600/about",
-      "avatar": "avatars/leda.jpg",
-      "initial": 54940,
-      "current": 55327,
-      "weekly": 0,
-      "baseline": 55327
     },
     "milыikoxai": {
       "display": "МилыйКохай",
