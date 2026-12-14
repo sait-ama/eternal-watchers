@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 101500,
       "min_seen": 101500,
-      "current": 101500,
+      "current": 69500,
       "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Watchers",
       "display": "MARKUTTs",
-      "profile": "https://remanga.org/user/660145/about",
-      "avatar": "avatars/markutts.jpg",
-      "ts": "2026-12-14T16:20:04.694749+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-14T16:25:57.155950+03:00"
     }
   ]
 }
