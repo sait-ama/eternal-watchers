@@ -188,6 +188,15 @@
       "weekly": 1000,
       "baseline": 81655
     },
+    "nirol": {
+      "display": "Nirol",
+      "profile": "https://remanga.org/user/1450372/about",
+      "avatar": "avatars/nirol.jpg",
+      "initial": 26100,
+      "current": 97486,
+      "weekly": 1000,
+      "baseline": 96486
+    },
     "sunburst": {
       "display": "Sunburst",
       "profile": "https://remanga.org/user/34154/about",
@@ -205,15 +214,6 @@
       "current": 82550,
       "weekly": 0,
       "baseline": 82550
-    },
-    "nirol": {
-      "display": "Nirol",
-      "profile": "https://remanga.org/user/1450372/about",
-      "avatar": "avatars/nirol.jpg",
-      "initial": 26100,
-      "current": 96486,
-      "weekly": 0,
-      "baseline": 96486
     },
     "wertyservyt": {
       "display": "Werty-Servyt",
