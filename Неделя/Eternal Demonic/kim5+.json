@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 78000,
       "min_seen": 78000,
-      "current": 78000,
-      "weekly": 0,
+      "current": 79000,
+      "weekly": 1000,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Demonic",
       "display": "Kim_5+",
       "profile": "https://remanga.org/user/880531/about",
       "avatar": "avatars/kim5+.jpg",
-      "ts": "2026-12-14T12:54:12.846539+03:00"
+      "ts": "2026-12-14T12:59:13.071887+03:00"
     }
   ]
 }
