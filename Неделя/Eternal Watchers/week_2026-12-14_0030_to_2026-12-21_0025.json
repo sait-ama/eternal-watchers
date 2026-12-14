@@ -305,6 +305,15 @@
       "weekly": 0,
       "baseline": 37893
     },
+    "pupstv": {
+      "display": "PupsTv",
+      "profile": "https://remanga.org/user/117177/about",
+      "avatar": "avatars/pupstv.jpg",
+      "initial": 12000,
+      "current": 45000,
+      "weekly": 2000,
+      "baseline": 43000
+    },
     "strayker5421": {
       "display": "Strayker5421",
       "profile": "https://remanga.org/user/434820/about",
@@ -349,15 +358,6 @@
       "current": 48002,
       "weekly": 0,
       "baseline": 48002
-    },
-    "pupstv": {
-      "display": "PupsTv",
-      "profile": "https://remanga.org/user/117177/about",
-      "avatar": "avatars/pupstv.jpg",
-      "initial": 12000,
-      "current": 43000,
-      "weekly": 0,
-      "baseline": 43000
     },
     "thostriel": {
       "display": "Thostriel",
