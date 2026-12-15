@@ -1624,6 +1624,15 @@
           "weekly": 0,
           "baseline": 55332
         },
+        "sw1ty": {
+          "display": "Sw1ty",
+          "profile": "https://remanga.org/user/3154400/about",
+          "avatar": "avatars/sw1ty.jpg",
+          "initial": 11000,
+          "current": 55000,
+          "weekly": 800,
+          "baseline": 54200
+        },
         "strangled": {
           "display": "Strangled",
           "profile": "https://remanga.org/user/3263817/about",
@@ -1632,15 +1641,6 @@
           "current": 63997,
           "weekly": 0,
           "baseline": 63997
-        },
-        "sw1ty": {
-          "display": "Sw1ty",
-          "profile": "https://remanga.org/user/3154400/about",
-          "avatar": "avatars/sw1ty.jpg",
-          "initial": 11000,
-          "current": 54200,
-          "weekly": 0,
-          "baseline": 54200
         },
         "banshei": {
           "display": "BanShei",
