@@ -832,14 +832,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 62528,
       "min_seen": 62528,
-      "current": 62528,
+      "current": 0,
       "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Demonic",
       "display": "JackSaifer",
-      "profile": "https://remanga.org/user/349030/about",
-      "avatar": "avatars/jacksaifer.jpg",
-      "ts": "2026-12-15T12:39:12.987255+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-15T12:45:09.252915+03:00"
     }
   ]
 }
