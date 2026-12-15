@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 83000,
       "min_seen": 83000,
-      "current": 12000,
-      "weekly": 0,
+      "current": 84000,
+      "weekly": 1000,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Demonic",
       "display": "Vallynor",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-15T12:45:09.252915+03:00"
+      "profile": "https://remanga.org/user/876246/about",
+      "avatar": "avatars/vallynor.jpg",
+      "ts": "2026-12-15T12:49:12.766222+03:00"
     }
   ]
 }
