@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 40908,
       "min_seen": 40908,
-      "current": 40908,
+      "current": 40000,
       "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Watchers",
       "display": "EW_МанкиДиГлупый",
-      "profile": "https://remanga.org/user/155435/about",
-      "avatar": "avatars/ewmankidiglyпыi.jpg",
-      "ts": "2026-12-17T23:54:10.769952+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-18T00:00:07.278091+03:00"
     }
   ]
 }
