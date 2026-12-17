@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 84100,
       "min_seen": 84100,
-      "current": 45500,
+      "current": 84100,
       "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Watchers",
       "display": "Arbogastr",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-18T00:00:07.278091+03:00"
+      "profile": "https://remanga.org/user/993371/about",
+      "avatar": "avatars/arbogastr.jpg",
+      "ts": "2026-12-18T00:04:10.757452+03:00"
     }
   ]
 }
