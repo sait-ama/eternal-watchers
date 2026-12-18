@@ -269,6 +269,15 @@
       "weekly": 0,
       "baseline": 79497
     },
+    "dpygчitatelei": {
+      "display": "Друг_Читателей",
+      "profile": "https://remanga.org/user/616372/about",
+      "avatar": "avatars/dpygчitatelei.jpg",
+      "initial": 10000,
+      "current": 75001,
+      "weekly": 2000,
+      "baseline": 73001
+    },
     "llikojioma": {
       "display": "LLIKoJIoma",
       "profile": "https://remanga.org/user/938430/about",
@@ -277,15 +286,6 @@
       "current": 75010,
       "weekly": 0,
       "baseline": 75010
-    },
-    "dpygчitatelei": {
-      "display": "Друг_Читателей",
-      "profile": "https://remanga.org/user/616372/about",
-      "avatar": "avatars/dpygчitatelei.jpg",
-      "initial": 10000,
-      "current": 73001,
-      "weekly": 0,
-      "baseline": 73001
     },
     "samurai": {
       "display": "S.a.m.u.r.a.i.",
