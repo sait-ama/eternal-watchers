@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 180003,
       "min_seen": 180003,
-      "current": 180003,
+      "current": 24000,
       "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Demonic",
       "display": "NANASH",
-      "profile": "https://remanga.org/user/742164/about",
-      "avatar": "avatars/nanash.jpg",
-      "ts": "2026-12-19T10:24:35.930714+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-19T10:35:00.893575+03:00"
     }
   ]
 }

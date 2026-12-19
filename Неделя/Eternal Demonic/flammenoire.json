@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 223810,
       "min_seen": 223810,
-      "current": 228555,
-      "weekly": 4745,
+      "current": 42130,
+      "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Demonic",
       "display": "FlammeNoire",
-      "profile": "https://remanga.org/user/2384260/about",
-      "avatar": "avatars/flammenoire.jpg",
-      "ts": "2026-12-19T10:24:35.930714+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-19T10:35:00.893575+03:00"
     }
   ]
 }
