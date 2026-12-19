@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 73946,
       "min_seen": 73946,
-      "current": 73946,
+      "current": 43030,
       "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Watchers",
       "display": "Thostriel",
-      "profile": "https://remanga.org/user/1405392/about",
-      "avatar": "avatars/thostriel.jpg",
-      "ts": "2026-12-19T11:04:51.116551+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-19T11:10:14.162528+03:00"
     }
   ]
 }

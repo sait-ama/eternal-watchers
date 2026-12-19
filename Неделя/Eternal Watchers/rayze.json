@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 36019,
       "min_seen": 36019,
-      "current": 36019,
+      "current": 15730,
       "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Watchers",
       "display": "rayze",
-      "profile": "https://remanga.org/user/108995/about",
-      "avatar": "avatars/rayze.jpg",
-      "ts": "2026-12-19T11:04:51.116551+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-19T11:10:14.162528+03:00"
     }
   ]
 }

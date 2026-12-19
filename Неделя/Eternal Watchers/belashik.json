@@ -874,14 +874,14 @@
       "end_key": "2026-12-21_0025",
       "baseline": 232007,
       "min_seen": 232007,
-      "current": 232007,
+      "current": 149100,
       "weekly": 0,
       "period_ru": "с 14.12 по 21.12",
       "guild": "Eternal Watchers",
       "display": "Belashik",
-      "profile": "https://remanga.org/user/175047/about",
-      "avatar": "avatars/belashik.jpg",
-      "ts": "2026-12-19T11:04:51.116551+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-19T11:10:14.162528+03:00"
     }
   ]
 }
