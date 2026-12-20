@@ -798,6 +798,20 @@
       "profile": "https://remanga.org/user/390500/about",
       "avatar": "avatars/bepmud.jpg",
       "ts": "2026-12-21T00:29:12.347037+03:00"
+    },
+    {
+      "start_key": "2026-12-21_0030",
+      "end_key": "2026-12-28_0025",
+      "baseline": 26500,
+      "min_seen": 26500,
+      "current": 26500,
+      "weekly": 0,
+      "period_ru": "с 21.12 по 28.12",
+      "guild": "Eternal Demonic",
+      "display": "bepmud",
+      "profile": "https://remanga.org/user/390500/about",
+      "avatar": "avatars/bepmud.jpg",
+      "ts": "2026-12-21T00:34:12.173224+03:00"
     }
   ]
 }

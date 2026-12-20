@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/210114/about",
       "avatar": "avatars/rezord.jpg",
       "ts": "2026-12-21T00:29:14.188402+03:00"
+    },
+    {
+      "start_key": "2026-12-21_0030",
+      "end_key": "2026-12-28_0025",
+      "baseline": 41006,
+      "min_seen": 41006,
+      "current": 41006,
+      "weekly": 0,
+      "period_ru": "с 21.12 по 28.12",
+      "guild": "Eternal Angelic",
+      "display": "rezord",
+      "profile": "https://remanga.org/user/210114/about",
+      "avatar": "avatars/rezord.jpg",
+      "ts": "2026-12-21T00:34:13.775021+03:00"
     }
   ]
 }

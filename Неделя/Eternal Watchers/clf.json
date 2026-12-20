@@ -882,6 +882,20 @@
       "profile": "https://remanga.org/user/942689/about",
       "avatar": "avatars/clf.jpg",
       "ts": "2026-12-21T00:29:10.699400+03:00"
+    },
+    {
+      "start_key": "2026-12-21_0030",
+      "end_key": "2026-12-28_0025",
+      "baseline": 47100,
+      "min_seen": 47100,
+      "current": 47100,
+      "weekly": 0,
+      "period_ru": "с 21.12 по 28.12",
+      "guild": "Eternal Watchers",
+      "display": "Clf",
+      "profile": "https://remanga.org/user/942689/about",
+      "avatar": "avatars/clf.jpg",
+      "ts": "2026-12-21T00:34:10.742044+03:00"
     }
   ]
 }

@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/76998/about",
       "avatar": "avatars/ronin74.jpg",
       "ts": "2026-12-21T00:29:14.188402+03:00"
+    },
+    {
+      "start_key": "2026-12-21_0030",
+      "end_key": "2026-12-28_0025",
+      "baseline": 10376,
+      "min_seen": 10376,
+      "current": 10376,
+      "weekly": 0,
+      "period_ru": "с 21.12 по 28.12",
+      "guild": "Eternal Angelic",
+      "display": "Ronin74",
+      "profile": "https://remanga.org/user/76998/about",
+      "avatar": "avatars/ronin74.jpg",
+      "ts": "2026-12-21T00:34:13.775021+03:00"
     }
   ]
 }

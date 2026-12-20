@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/54424/about",
       "avatar": "avatars/7wave.jpg",
       "ts": "2026-12-21T00:29:14.188402+03:00"
+    },
+    {
+      "start_key": "2026-12-21_0030",
+      "end_key": "2026-12-28_0025",
+      "baseline": 6249,
+      "min_seen": 6249,
+      "current": 6249,
+      "weekly": 0,
+      "period_ru": "с 21.12 по 28.12",
+      "guild": "Eternal Angelic",
+      "display": "7Wave",
+      "profile": "https://remanga.org/user/54424/about",
+      "avatar": "avatars/7wave.jpg",
+      "ts": "2026-12-21T00:34:13.775021+03:00"
     }
   ]
 }

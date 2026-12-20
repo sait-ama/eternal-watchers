@@ -854,6 +854,20 @@
       "profile": "https://remanga.org/user/2895554/about",
       "avatar": "avatars/фanatytki.jpg",
       "ts": "2026-12-21T00:29:14.188402+03:00"
+    },
+    {
+      "start_key": "2026-12-21_0030",
+      "end_key": "2026-12-28_0025",
+      "baseline": 35722,
+      "min_seen": 35722,
+      "current": 35722,
+      "weekly": 0,
+      "period_ru": "с 21.12 по 28.12",
+      "guild": "Eternal Angelic",
+      "display": "Фанат_утки",
+      "profile": "https://remanga.org/user/2895554/about",
+      "avatar": "avatars/фanatytki.jpg",
+      "ts": "2026-12-21T00:34:13.775021+03:00"
     }
   ]
 }
