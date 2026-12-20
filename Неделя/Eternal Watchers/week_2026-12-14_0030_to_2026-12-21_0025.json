@@ -116,6 +116,15 @@
       "weekly": 0,
       "baseline": 232007
     },
+    "maksimbybnov": {
+      "display": "МаксимБубнов",
+      "profile": "https://remanga.org/user/3503844/about",
+      "avatar": "avatars/maksimbybnov.jpg",
+      "initial": 0,
+      "current": 79300,
+      "weekly": 2000,
+      "baseline": 77300
+    },
     "sallikrash": {
       "display": "SalliKrash",
       "profile": "https://remanga.org/user/73710/about",
@@ -124,15 +133,6 @@
       "current": 110000,
       "weekly": 0,
       "baseline": 110000
-    },
-    "maksimbybnov": {
-      "display": "МаксимБубнов",
-      "profile": "https://remanga.org/user/3503844/about",
-      "avatar": "avatars/maksimbybnov.jpg",
-      "initial": 0,
-      "current": 77300,
-      "weekly": 0,
-      "baseline": 77300
     },
     "akiram": {
       "display": "Aki_Ram",
