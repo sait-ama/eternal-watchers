@@ -549,6 +549,15 @@
           "weekly": 0,
           "baseline": 24010
         },
+        "whiteflower": {
+          "display": "WhitеFlower",
+          "profile": "https://remanga.org/user/767041/about",
+          "avatar": "avatars/whiteflower.jpg",
+          "initial": 31000,
+          "current": 49995,
+          "weekly": 1000,
+          "baseline": 48995
+        },
         "kaпitanzanyda": {
           "display": "Капитан-зануда",
           "profile": "https://remanga.org/user/1323051/about",
@@ -575,15 +584,6 @@
           "current": 54703,
           "weekly": 0,
           "baseline": 54703
-        },
-        "whiteflower": {
-          "display": "WhitеFlower",
-          "profile": "https://remanga.org/user/767041/about",
-          "avatar": "avatars/whiteflower.jpg",
-          "initial": 31000,
-          "current": 48995,
-          "weekly": 0,
-          "baseline": 48995
         },
         "loly2810": {
           "display": "Loly2810",
