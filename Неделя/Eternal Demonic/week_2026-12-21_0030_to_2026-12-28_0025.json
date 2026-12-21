@@ -359,6 +359,15 @@
       "weekly": 0,
       "baseline": 67981
     },
+    "justea": {
+      "display": "Justea",
+      "profile": "https://remanga.org/user/911857/about",
+      "avatar": "avatars/justea.jpg",
+      "initial": 0,
+      "current": 55500,
+      "weekly": 1000,
+      "baseline": 54500
+    },
     "hatin": {
       "display": "Hatin",
       "profile": "https://remanga.org/user/2797890/about",
@@ -367,15 +376,6 @@
       "current": 68342,
       "weekly": 0,
       "baseline": 68342
-    },
-    "justea": {
-      "display": "Justea",
-      "profile": "https://remanga.org/user/911857/about",
-      "avatar": "avatars/justea.jpg",
-      "initial": 0,
-      "current": 54500,
-      "weekly": 0,
-      "baseline": 54500
     },
     "kintownskiy": {
       "display": "kintownskiy",
