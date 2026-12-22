@@ -566,6 +566,15 @@
       "weekly": 0,
       "baseline": 30500
     },
+    "stapeiшinaчy": {
+      "display": "Старейшина-Чу",
+      "profile": "https://remanga.org/user/69640/about",
+      "avatar": "avatars/stapeiшinaчy.jpg",
+      "initial": 20700,
+      "current": 39079,
+      "weekly": 1080,
+      "baseline": 37999
+    },
     "misikira": {
       "display": "Misikira",
       "profile": "https://remanga.org/user/2350456/about",
@@ -592,15 +601,6 @@
       "current": 36430,
       "weekly": 0,
       "baseline": 36430
-    },
-    "stapeiшinaчy": {
-      "display": "Старейшина-Чу",
-      "profile": "https://remanga.org/user/69640/about",
-      "avatar": "avatars/stapeiшinaчy.jpg",
-      "initial": 20700,
-      "current": 37999,
-      "weekly": 0,
-      "baseline": 37999
     },
     "chitandael": {
       "display": "Chitandael",
