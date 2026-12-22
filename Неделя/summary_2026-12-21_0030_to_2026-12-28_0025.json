@@ -1345,6 +1345,15 @@
           "weekly": 0,
           "baseline": 82550
         },
+        "kim5+": {
+          "display": "Kim_5+",
+          "profile": "https://remanga.org/user/880531/about",
+          "avatar": "avatars/kim5+.jpg",
+          "initial": 10000,
+          "current": 80000,
+          "weekly": 1000,
+          "baseline": 79000
+        },
         "wertyservyt": {
           "display": "Werty-Servyt",
           "profile": "https://remanga.org/user/364625/about",
@@ -1362,15 +1371,6 @@
           "current": 100000,
           "weekly": 0,
           "baseline": 100000
-        },
-        "kim5+": {
-          "display": "Kim_5+",
-          "profile": "https://remanga.org/user/880531/about",
-          "avatar": "avatars/kim5+.jpg",
-          "initial": 10000,
-          "current": 79000,
-          "weekly": 0,
-          "baseline": 79000
         },
         "nix": {
           "display": "-Nix-",
