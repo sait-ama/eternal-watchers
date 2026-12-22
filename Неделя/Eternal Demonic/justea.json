@@ -748,14 +748,14 @@
       "end_key": "2026-12-28_0025",
       "baseline": 54500,
       "min_seen": 54500,
-      "current": 0,
-      "weekly": 0,
+      "current": 55500,
+      "weekly": 1000,
       "period_ru": "с 21.12 по 28.12",
       "guild": "Eternal Demonic",
       "display": "Justea",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-22T03:24:11.825778+03:00"
+      "profile": "https://remanga.org/user/911857/about",
+      "avatar": "avatars/justea.jpg",
+      "ts": "2026-12-22T03:29:12.161831+03:00"
     }
   ]
 }
