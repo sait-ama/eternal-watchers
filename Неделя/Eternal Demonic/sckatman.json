@@ -888,14 +888,14 @@
       "end_key": "2026-12-28_0025",
       "baseline": 103085,
       "min_seen": 103085,
-      "current": 103085,
-      "weekly": 0,
+      "current": 106085,
+      "weekly": 3000,
       "period_ru": "с 21.12 по 28.12",
       "guild": "Eternal Demonic",
       "display": "Sckat_Man",
       "profile": "https://remanga.org/user/136935/about",
       "avatar": "avatars/sckatman.jpg",
-      "ts": "2026-12-22T13:49:12.110007+03:00"
+      "ts": "2026-12-22T13:54:12.058001+03:00"
     }
   ]
 }
