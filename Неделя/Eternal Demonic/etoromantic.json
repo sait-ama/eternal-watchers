@@ -888,14 +888,14 @@
       "end_key": "2026-12-28_0025",
       "baseline": 84019,
       "min_seen": 84019,
-      "current": 84019,
+      "current": 11000,
       "weekly": 0,
       "period_ru": "с 21.12 по 28.12",
       "guild": "Eternal Demonic",
       "display": "etoRomantic",
-      "profile": "https://remanga.org/user/90646/about",
-      "avatar": "avatars/etoromantic.jpg",
-      "ts": "2026-12-23T15:49:13.421366+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-23T15:55:20.524650+03:00"
     }
   ]
 }
