@@ -197,6 +197,15 @@
       "weekly": 1000,
       "baseline": 97486
     },
+    "cracker7": {
+      "display": "Cracker_7",
+      "profile": "https://remanga.org/user/197380/about",
+      "avatar": "avatars/cracker7.jpg",
+      "initial": 12000,
+      "current": 83200,
+      "weekly": 650,
+      "baseline": 82550
+    },
     "sunburst": {
       "display": "Sunburst",
       "profile": "https://remanga.org/user/34154/about",
@@ -205,15 +214,6 @@
       "current": 80000,
       "weekly": 0,
       "baseline": 80000
-    },
-    "cracker7": {
-      "display": "Cracker_7",
-      "profile": "https://remanga.org/user/197380/about",
-      "avatar": "avatars/cracker7.jpg",
-      "initial": 12000,
-      "current": 82550,
-      "weekly": 0,
-      "baseline": 82550
     },
     "kim5+": {
       "display": "Kim_5+",
