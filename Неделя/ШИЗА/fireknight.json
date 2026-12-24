@@ -888,14 +888,14 @@
       "end_key": "2026-12-28_0025",
       "baseline": 49000,
       "min_seen": 49000,
-      "current": 49000,
-      "weekly": 0,
+      "current": 49200,
+      "weekly": 200,
       "period_ru": "с 21.12 по 28.12",
       "guild": "ШИЗА",
       "display": "_Fire_Knight_",
       "profile": "https://remanga.org/user/1280571/about",
       "avatar": "avatars/fireknight.jpg",
-      "ts": "2026-12-24T19:54:13.711686+03:00"
+      "ts": "2026-12-24T19:59:13.681154+03:00"
     }
   ]
 }
