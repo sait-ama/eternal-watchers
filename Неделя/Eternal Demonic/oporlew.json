@@ -896,6 +896,20 @@
       "profile": "https://remanga.org/user/2602/about",
       "avatar": "avatars/oporlew.jpg",
       "ts": "2026-12-28T00:29:13.213055+03:00"
+    },
+    {
+      "start_key": "2026-12-28_0030",
+      "end_key": "2027-01-04_0025",
+      "baseline": 26264,
+      "min_seen": 26264,
+      "current": 26264,
+      "weekly": 0,
+      "period_ru": "с 28.12 по 04.01",
+      "guild": "Eternal Demonic",
+      "display": "oporlew",
+      "profile": "https://remanga.org/user/2602/about",
+      "avatar": "avatars/oporlew.jpg",
+      "ts": "2026-12-28T00:34:13.171413+03:00"
     }
   ]
 }

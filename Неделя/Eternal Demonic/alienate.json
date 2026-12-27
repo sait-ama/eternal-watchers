@@ -490,6 +490,20 @@
       "profile": "https://remanga.org/user/784489/about",
       "avatar": "avatars/alienate.jpg",
       "ts": "2026-12-28T00:29:13.213055+03:00"
+    },
+    {
+      "start_key": "2026-12-28_0030",
+      "end_key": "2027-01-04_0025",
+      "baseline": 33800,
+      "min_seen": 33800,
+      "current": 33800,
+      "weekly": 0,
+      "period_ru": "с 28.12 по 04.01",
+      "guild": "Eternal Demonic",
+      "display": "Alienate",
+      "profile": "https://remanga.org/user/784489/about",
+      "avatar": "avatars/alienate.jpg",
+      "ts": "2026-12-28T00:34:13.171413+03:00"
     }
   ]
 }
