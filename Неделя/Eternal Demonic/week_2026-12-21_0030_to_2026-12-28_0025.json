@@ -287,6 +287,15 @@
       "weekly": 0,
       "baseline": 75010
     },
+    "fox94": {
+      "display": "Fox94",
+      "profile": "https://remanga.org/user/158404/about",
+      "avatar": "avatars/fox94.jpg",
+      "initial": 10750,
+      "current": 74100,
+      "weekly": 1500,
+      "baseline": 72600
+    },
     "samurai": {
       "display": "S.a.m.u.r.a.i.",
       "profile": "https://remanga.org/user/396925/about",
@@ -295,15 +304,6 @@
       "current": 74000,
       "weekly": 0,
       "baseline": 74000
-    },
-    "fox94": {
-      "display": "Fox94",
-      "profile": "https://remanga.org/user/158404/about",
-      "avatar": "avatars/fox94.jpg",
-      "initial": 10750,
-      "current": 73350,
-      "weekly": 750,
-      "baseline": 72600
     },
     "jacksaifer": {
       "display": "JackSaifer",
