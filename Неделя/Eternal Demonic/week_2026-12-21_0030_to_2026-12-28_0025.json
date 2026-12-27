@@ -233,6 +233,15 @@
       "weekly": 0,
       "baseline": 303297
     },
+    "aggressive": {
+      "display": "-AGGRESSIVE-",
+      "profile": "https://remanga.org/user/1939125/about",
+      "avatar": "avatars/aggressive.jpg",
+      "initial": 7750,
+      "current": 77500,
+      "weekly": 3000,
+      "baseline": 74500
+    },
     "ewdgham021": {
       "display": "EW.DG_Ham021",
       "profile": "https://remanga.org/user/27288/about",
@@ -250,15 +259,6 @@
       "current": 75945,
       "weekly": 0,
       "baseline": 75945
-    },
-    "aggressive": {
-      "display": "-AGGRESSIVE-",
-      "profile": "https://remanga.org/user/1939125/about",
-      "avatar": "avatars/aggressive.jpg",
-      "initial": 7750,
-      "current": 76000,
-      "weekly": 1500,
-      "baseline": 74500
     },
     "stas211242": {
       "display": "stas211242",
