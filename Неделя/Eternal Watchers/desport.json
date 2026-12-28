@@ -902,14 +902,14 @@
       "end_key": "2027-01-04_0025",
       "baseline": 115229,
       "min_seen": 115229,
-      "current": 60640,
+      "current": 115229,
       "weekly": 0,
       "period_ru": "с 28.12 по 04.01",
       "guild": "Eternal Watchers",
       "display": "desport",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-28T15:09:55.156860+03:00"
+      "profile": "https://remanga.org/user/216019/about",
+      "avatar": "avatars/desport.jpg",
+      "ts": "2026-12-28T15:14:11.821937+03:00"
     }
   ]
 }
