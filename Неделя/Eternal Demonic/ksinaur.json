@@ -748,14 +748,14 @@
       "end_key": "2027-01-04_0025",
       "baseline": 12800,
       "min_seen": 12800,
-      "current": 12800,
+      "current": 0,
       "weekly": 0,
       "period_ru": "с 28.12 по 04.01",
       "guild": "Eternal Demonic",
       "display": "KSinAur",
-      "profile": "https://remanga.org/user/3386416/about",
-      "avatar": "avatars/ksinaur.jpg",
-      "ts": "2026-12-29T01:59:12.814331+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-29T02:05:09.990692+03:00"
     }
   ]
 }
