@@ -832,14 +832,14 @@
       "end_key": "2027-01-04_0025",
       "baseline": 83000,
       "min_seen": 83000,
-      "current": 83000,
-      "weekly": 0,
+      "current": 84000,
+      "weekly": 1000,
       "period_ru": "с 28.12 по 04.01",
       "guild": "Eternal Demonic",
       "display": "MarLya",
       "profile": "https://remanga.org/user/209369/about",
       "avatar": "avatars/marlya.jpg",
-      "ts": "2026-12-28T18:54:12.843899+03:00"
+      "ts": "2026-12-28T18:59:14.212918+03:00"
     }
   ]
 }
