@@ -1291,6 +1291,15 @@
           "weekly": 0,
           "baseline": 90066
         },
+        "vallynor": {
+          "display": "Vallynor",
+          "profile": "https://remanga.org/user/876246/about",
+          "avatar": "avatars/vallynor.jpg",
+          "initial": 12000,
+          "current": 86000,
+          "weekly": 1000,
+          "baseline": 85000
+        },
         "etoromantic": {
           "display": "etoRomantic",
           "profile": "https://remanga.org/user/90646/about",
@@ -1299,15 +1308,6 @@
           "current": 84019,
           "weekly": 0,
           "baseline": 84019
-        },
-        "vallynor": {
-          "display": "Vallynor",
-          "profile": "https://remanga.org/user/876246/about",
-          "avatar": "avatars/vallynor.jpg",
-          "initial": 12000,
-          "current": 85000,
-          "weekly": 0,
-          "baseline": 85000
         },
         "kost9n": {
           "display": "KOST9N",
