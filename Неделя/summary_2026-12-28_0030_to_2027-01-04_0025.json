@@ -1336,20 +1336,20 @@
           "weekly": 0,
           "baseline": 83200
         },
-        "sunburst": {
-          "display": "Sunburst",
-          "profile": "https://remanga.org/user/34154/about",
-          "avatar": "avatars/sunburst.jpg",
-          "initial": 9000,
-          "current": 80000,
-          "weekly": 0,
-          "baseline": 80000
-        },
         "kim5+": {
           "display": "Kim_5+",
           "profile": "https://remanga.org/user/880531/about",
           "avatar": "avatars/kim5+.jpg",
           "initial": 10000,
+          "current": 81000,
+          "weekly": 1000,
+          "baseline": 80000
+        },
+        "sunburst": {
+          "display": "Sunburst",
+          "profile": "https://remanga.org/user/34154/about",
+          "avatar": "avatars/sunburst.jpg",
+          "initial": 9000,
           "current": 80000,
           "weekly": 0,
           "baseline": 80000
