@@ -902,14 +902,14 @@
       "end_key": "2027-01-04_0025",
       "baseline": 28500,
       "min_seen": 28500,
-      "current": 0,
+      "current": 28500,
       "weekly": 0,
       "period_ru": "с 28.12 по 04.01",
       "guild": "Eternal Watchers",
       "display": "SouZeRenD",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-29T22:54:11.185052+03:00"
+      "profile": "https://remanga.org/user/2230415/about",
+      "avatar": "avatars/souzerend.jpg",
+      "ts": "2026-12-29T22:59:11.745572+03:00"
     }
   ]
 }

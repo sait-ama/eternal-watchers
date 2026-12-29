@@ -902,14 +902,14 @@
       "end_key": "2027-01-04_0025",
       "baseline": 100000,
       "min_seen": 100000,
-      "current": 70240,
+      "current": 100000,
       "weekly": 0,
       "period_ru": "с 28.12 по 04.01",
       "guild": "Eternal Demonic",
       "display": "EW_OBSERVER",
-      "profile": "https://remanga.org",
-      "avatar": "avatars/placeholder.jpg",
-      "ts": "2026-12-29T22:54:12.712534+03:00"
+      "profile": "https://remanga.org/user/141395/about",
+      "avatar": "avatars/ewobserver.jpg",
+      "ts": "2026-12-29T22:59:13.466021+03:00"
     }
   ]
 }
