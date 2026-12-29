@@ -902,14 +902,14 @@
       "end_key": "2027-01-04_0025",
       "baseline": 111111,
       "min_seen": 111111,
-      "current": 111111,
+      "current": 111110,
       "weekly": 0,
       "period_ru": "с 28.12 по 04.01",
       "guild": "ШИЗА",
       "display": "anythingCosta",
-      "profile": "https://remanga.org/user/295434/about",
-      "avatar": "avatars/anythingcosta.jpg",
-      "ts": "2026-12-29T22:19:17.889407+03:00"
+      "profile": "https://remanga.org",
+      "avatar": "avatars/placeholder.jpg",
+      "ts": "2026-12-29T22:25:14.785168+03:00"
     }
   ]
 }
