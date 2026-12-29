@@ -1678,6 +1678,15 @@
           "weekly": 0,
           "baseline": 42103
         },
+        "drri": {
+          "display": "Dr.Rи",
+          "profile": "https://remanga.org/user/823934/about",
+          "avatar": "avatars/drri.jpg",
+          "initial": 11000,
+          "current": 51000,
+          "weekly": 1000,
+          "baseline": 50000
+        },
         "rwbylove": {
           "display": "RWBYLOVE",
           "profile": "https://remanga.org/user/740757/about",
@@ -1695,15 +1704,6 @@
           "current": 53795,
           "weekly": 0,
           "baseline": 53795
-        },
-        "drri": {
-          "display": "Dr.Rи",
-          "profile": "https://remanga.org/user/823934/about",
-          "avatar": "avatars/drri.jpg",
-          "initial": 11000,
-          "current": 50000,
-          "weekly": 0,
-          "baseline": 50000
         },
         "toktokareva": {
           "display": "toktokareva",
