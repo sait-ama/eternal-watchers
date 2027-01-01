@@ -902,14 +902,14 @@
       "end_key": "2027-01-04_0025",
       "baseline": 74100,
       "min_seen": 74100,
-      "current": 74100,
-      "weekly": 0,
+      "current": 74850,
+      "weekly": 750,
       "period_ru": "с 28.12 по 04.01",
       "guild": "Eternal Demonic",
       "display": "Fox94",
       "profile": "https://remanga.org/user/158404/about",
       "avatar": "avatars/fox94.jpg",
-      "ts": "2027-01-01T18:29:13.941489+03:00"
+      "ts": "2027-01-01T18:34:24.530261+03:00"
     }
   ]
 }
