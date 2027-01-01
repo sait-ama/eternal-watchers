@@ -902,14 +902,14 @@
       "end_key": "2027-01-04_0025",
       "baseline": 70109,
       "min_seen": 70109,
-      "current": 70109,
-      "weekly": 0,
+      "current": 70151,
+      "weekly": 42,
       "period_ru": "с 28.12 по 04.01",
       "guild": "Eternal Watchers",
       "display": "rezord",
       "profile": "https://remanga.org/user/210114/about",
       "avatar": "avatars/rezord.jpg",
-      "ts": "2027-01-01T13:54:10.914153+03:00"
+      "ts": "2027-01-01T13:59:11.152161+03:00"
     }
   ]
 }
