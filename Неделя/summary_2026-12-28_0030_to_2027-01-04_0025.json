@@ -90,6 +90,15 @@
           "weekly": 0,
           "baseline": 129230
         },
+        "sallikrash": {
+          "display": "SalliKrash",
+          "profile": "https://remanga.org/user/73710/about",
+          "avatar": "avatars/sallikrash.jpg",
+          "initial": 32500,
+          "current": 125000,
+          "weekly": 15000,
+          "baseline": 110000
+        },
         "kaiden": {
           "display": "Кайден",
           "profile": "https://remanga.org/user/439629/about",
@@ -125,15 +134,6 @@
           "current": 81300,
           "weekly": 0,
           "baseline": 81300
-        },
-        "sallikrash": {
-          "display": "SalliKrash",
-          "profile": "https://remanga.org/user/73710/about",
-          "avatar": "avatars/sallikrash.jpg",
-          "initial": 32500,
-          "current": 110000,
-          "weekly": 0,
-          "baseline": 110000
         },
         "akiram": {
           "display": "Aki_Ram",
